@@ -242,7 +242,7 @@ const faq = [
     {
         question: "Qual e a garantia da B&B?",
         answer:
-            "5 anos para postes pintados e 10 anos para galvanizados, cobrindo a integridade estrutural da peca. O acabamento e item de conservacao e, conforme o ambiente, pode exigir manutencao antes desse prazo. Em resumo: estrutura e garantia, acabamento e cuidado.",
+            "10 anos para postes galvanizados, com ou sem pintura, e 5 anos para os somente pintados, cobrindo a integridade estrutural da peca. Não cobre instalação nem uso inadequado. O acabamento e item de conservacao e, conforme o ambiente, pode exigir manutencao antes desse prazo. Em resumo: estrutura e garantia, acabamento e cuidado.",
     },
     {
         question: "Pintura eletrostatica serve para o litoral?",
@@ -493,8 +493,8 @@ export default function DurabilidadeDosPostesMetalicosPage() {
                             <div className="border border-industrial-200 bg-industrial-50 p-6 rounded-2xl">
                                 <p className="text-[11px] font-black uppercase tracking-[0.2em] text-accent-dark">Garantia B&B</p>
                                 <p className="mt-3 text-sm font-bold leading-relaxed text-industrial-800">
-                                    5 anos para postes pintados e 10 anos para galvanizados, cobrindo a integridade
-                                    estrutural da peca. O acabamento e item de conservacao: conforme o ambiente, pode pedir
+                                    10 anos para postes galvanizados, com ou sem pintura, e 5 anos para os somente pintados,
+                                    cobrindo a integridade estrutural da peca. Não cobre instalação nem uso inadequado. O acabamento e item de conservacao: conforme o ambiente, pode pedir
                                     manutencao antes desse prazo. Estrutura e garantia; acabamento e cuidado.
                                 </p>
                             </div>
