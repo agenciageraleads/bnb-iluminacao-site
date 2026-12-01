@@ -41,7 +41,7 @@ const faqs = [
     },
     {
         question: "Qual é a garantia estrutural dos produtos?",
-        answer: "Oferecemos garantia de fábrica contra defeitos de fabricação em toda a nossa linha. A durabilidade da estrutura galvanizada a fogo pode exceder 20 anos, dependendo da agressividade do ambiente (maresia, índices químicos)."
+        answer: "Garantia estrutural de fábrica, por escrito: 10 anos galvanizado, com ou sem pintura; 5 anos somente pintado. Não cobre instalação nem uso inadequado. A durabilidade da estrutura galvanizada a fogo pode exceder 20 anos, dependendo da agressividade do ambiente (maresia, índices químicos)."
     },
     {
         question: "O poste galvanizado exige algum tipo de manutenção?",
