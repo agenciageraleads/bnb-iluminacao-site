@@ -109,6 +109,7 @@ if [[ ! "${RUNNING_CONTAINER}" =~ ^[a-f0-9]{12,64}$ ]]; then
   exit 1
 fi
 ${SSH_CMD} "docker exec -i '${RUNNING_CONTAINER}' node" < "${SCRIPT_REPO_ROOT}/scripts/check-catalog-schema.cjs"
+${SSH_CMD} "docker exec -i '${RUNNING_CONTAINER}' node" < "${SCRIPT_REPO_ROOT}/scripts/check-publicador-schema.cjs"
 
 echo ""
 echo "▶ [3/5] Atualizando serviço Swarm..."

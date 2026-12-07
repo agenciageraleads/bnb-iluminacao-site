@@ -6,6 +6,7 @@ import * as migration_20260706_150000_add_versa_product_badges from './20260706_
 import * as migration_20260803_180000_add_catalog_lead_attribution from './20260803_180000_add_catalog_lead_attribution';
 import * as migration_20260804_230000_add_blog_quality_gate_fields from './20260804_230000_add_blog_quality_gate_fields';
 import * as migration_20260918_120000_catalog_lifecycle from './20260918_120000_catalog_lifecycle';
+import * as migration_20261207_180000_add_publicador_role from './20261207_180000_add_publicador_role';
 
 export const migrations = [
   {
@@ -44,4 +45,5 @@ export const migrations = [
     name: '20260804_230000_add_blog_quality_gate_fields'
   },
   { up: migration_20260918_120000_catalog_lifecycle.up, down: migration_20260918_120000_catalog_lifecycle.down, name: '20260918_120000_catalog_lifecycle' },
+  { up: migration_20261207_180000_add_publicador_role.up, down: migration_20261207_180000_add_publicador_role.down, name: '20261207_180000_add_publicador_role' },
 ];
