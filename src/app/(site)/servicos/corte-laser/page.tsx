@@ -7,7 +7,7 @@ import { withSocial } from "@/lib/seo/metadata"
 
 export const metadata: Metadata = withSocial("/servicos/corte-laser", {
     title: "Corte a Laser Industrial",
-    description: "Corte a laser de fibra em chapas e tubos de aço, sem rebarba. A partir de 10 peças por pedido, ou demanda programada e recorrente.",
+    description: "Corte a laser de fibra de 3 kW em chapas e tubos de aço, sem rebarba. A partir de 10 peças por pedido, ou demanda programada e recorrente.",
 })
 
 export default function CorteLaserPage() {
@@ -34,7 +34,7 @@ export default function CorteLaserPage() {
                             <span className="text-accent-premium">Industrial</span>
                         </h1>
                         <p className="text-industrial-400 text-xl max-w-2xl leading-relaxed mb-10">
-                            Laser de fibra para corte e furação em <strong className="text-white">tubos e chapas</strong> de aço, com mesa de 3×1,5 m e medida repetível. <strong className="text-white">Lote mínimo: 10 peças por pedido, ou demanda programada e recorrente.</strong>
+                            Laser de fibra de 3 kW para corte e furação em <strong className="text-white">tubos e chapas</strong> de aço, com mesa de 3×1,5 m e medida repetível. <strong className="text-white">Lote mínimo: 10 peças por pedido, ou demanda programada e recorrente.</strong>
                         </p>
                         <div className="flex flex-wrap gap-4">
                             <Link href="/contato" className="bg-accent-premium text-black h-16 px-10 flex items-center justify-center font-black uppercase tracking-widest text-xs rounded-lg hover:bg-white transition-all shadow-xl">
@@ -51,7 +51,7 @@ export default function CorteLaserPage() {
                     <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
                         {[
                             { value: "Tubos & Chapas", label: "Formatos Suportados" },
-                            { value: "Fibra", label: "Tipo de Laser" },
+                            { value: "Fibra 3 kW", label: "Tipo de laser" },
                             { value: "3×1,5 m", label: "Área de Mesa" },
                             { value: "Sem rebarba", label: "Acabamento do Corte" }
                         ].map((stat, i) => (
