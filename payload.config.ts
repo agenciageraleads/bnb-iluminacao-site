@@ -15,6 +15,7 @@ import Representatives from './src/collections/Representatives'
 import Clients from './src/collections/Clients'
 import Projects from './src/collections/Projects'
 import { Catalogs, CatalogLeads } from './src/collections/Catalogs'
+import { restrictPublicador } from './src/access/publicador'
 
 const filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(filename)
@@ -52,4 +53,4 @@ export default buildConfig({
         },
         push: process.env.PAYLOAD_NO_PUSH !== 'true', // Default to true, but disable if PAYLOAD_NO_PUSH=true
     }),
-})
+}).then(restrictPublicador)

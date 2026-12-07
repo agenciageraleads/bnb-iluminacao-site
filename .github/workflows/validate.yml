@@ -58,3 +58,8 @@ jobs:
         run: |
           node node_modules/tsx/dist/cli.mjs scripts/test-commercial-catalog.ts
           node node_modules/tsx/dist/cli.mjs scripts/test-catalog-migration.ts
+
+      - name: Test publicador access (REST API)
+        env:
+          TEST_PUBLICADOR_DATABASE_URL: postgres://catalog_test:catalog_test@127.0.0.1:5432/publicador_test
+        run: node node_modules/tsx/dist/cli.mjs scripts/test-publicador-access.ts
