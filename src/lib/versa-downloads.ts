@@ -69,3 +69,10 @@ export const VERSA_LUMINARIA = {
     nome: 'Luminária Girafa LED 50W',
     desenho: '/downloads/desenhos-tecnicos/DESENHO-TECNICO-BB-VRS-LG50.pdf',
 }
+
+// Módulo LED 50W (3000K / 4000K / 6000K) que equipa o Poste Girafa LED
+export const VERSA_MODULO_LED = {
+    codigo: 'BB-VRS-MLED50',
+    nome: 'Módulo LED 50W · 3000K / 4000K / 6000K',
+    datasheet: '/downloads/datasheets/DATASHEET-BB-VRS-MODULO-LED-50W.pdf',
+}

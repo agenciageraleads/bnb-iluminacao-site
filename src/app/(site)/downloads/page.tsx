@@ -9,7 +9,7 @@ import { getCatalogs } from "@/lib/data"
 import { DownloadGrid } from "./DownloadGrid"
 import { FileText, ShieldCheck, Download, Ruler, Wrench } from "lucide-react"
 import { URBAN_FAMILIES, desenhoTecnicoHref } from "@/lib/urban-downloads"
-import { VERSA_FAMILIES, VERSA_LUMINARIA, desenhoVersaHref, labelAlturaVersa } from "@/lib/versa-downloads"
+import { VERSA_FAMILIES, VERSA_LUMINARIA, VERSA_MODULO_LED, desenhoVersaHref, labelAlturaVersa } from "@/lib/versa-downloads"
 import { NEXO_DATASHEETS } from "@/lib/nexo-downloads"
 import { CIVIS_FAMILIES, desenhoMastroHref } from "@/lib/civis-downloads"
 import { FORZA_DATASHEETS } from "@/lib/forza-downloads"
@@ -311,6 +311,24 @@ export default async function DownloadsPage() {
                                     >
                                         <Download className="size-4" />
                                         Baixar Desenho Técnico
+                                    </a>
+                                </div>
+                            </div>
+                            <div className="bg-white border border-industrial-200 hover:border-accent-premium transition-all duration-300 shadow-sm hover:shadow-xl flex flex-col rounded-2xl">
+                                <div className="p-6 border-b border-industrial-100">
+                                    <div className="bg-accent-premium text-black inline-block px-3 py-1 text-[10px] font-black uppercase tracking-widest mb-3">
+                                        {VERSA_MODULO_LED.codigo}
+                                    </div>
+                                    <h3 className="font-black text-industrial-950 uppercase text-lg leading-tight">{VERSA_MODULO_LED.nome}</h3>
+                                </div>
+                                <div className="p-6 flex flex-col flex-1 justify-end">
+                                    <a
+                                        href={VERSA_MODULO_LED.datasheet}
+                                        download
+                                        className="w-full flex items-center justify-center gap-2 bg-industrial-950 text-white font-black uppercase text-xs tracking-widest py-4 hover:bg-industrial-800 transition-colors"
+                                    >
+                                        <Download className="size-4" />
+                                        Baixar Datasheet (PDF)
                                     </a>
                                 </div>
                             </div>
