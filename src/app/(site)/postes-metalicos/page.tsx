@@ -40,7 +40,7 @@ export const dynamic = "force-dynamic"
 const pageUrl = "https://bebiluminacao.com.br/postes-metalicos"
 const pageDescription =
     "Fábrica de postes metálicos galvanizados a fogo: retos, telecônicos, curvos e ornamentais, sob medida e conforme a NBR 14744. Peça orçamento."
-const whatsappMessage = "Ola, vim pela pagina de postes metalicos e quero solicitar um orcamento tecnico."
+const whatsappMessage = "Olá, vim pela página de postes metálicos e quero solicitar um orçamento técnico."
 const heroImage = "/images/seo/postes-metalicos/via-urbana-iluminada-postes.jpg"
 
 export const metadata: Metadata = {
@@ -61,7 +61,7 @@ export const metadata: Metadata = {
                 url: `https://bebiluminacao.com.br${heroImage}`,
                 width: 1200,
                 height: 630,
-                alt: "Postes metalicos para iluminacao urbana B&B",
+                alt: "Postes metálicos para iluminação urbana B&B",
             },
         ],
     },
@@ -70,128 +70,128 @@ export const metadata: Metadata = {
 const models = [
     {
         title: "Poste teleconico",
-        description: "Modelo versatil para vias, loteamentos, condominios, estacionamentos e iluminacao publica.",
-        use: "Iluminacao urbana e privada",
+        description: "Modelo versátil para vias, loteamentos, condomínios, estacionamentos e iluminação pública.",
+        use: "Iluminação urbana e privada",
         href: "/produtos/poste-teleconico",
     },
     {
-        title: "Poste reto metalico",
-        description: "Solucao objetiva para patios, galpoes, estacionamentos e areas com layout tecnico simples.",
-        use: "Patios, acessos e galpoes",
+        title: "Poste reto metálico",
+        description: "Solução objetiva para pátios, galpões, estacionamentos e áreas com layout técnico simples.",
+        use: "Pátios, acessos e galpões",
         href: "/produtos/poste-metalico-galvanizado",
     },
     {
         title: "Poste curvo simples",
-        description: "Indicado quando o projeto pede avanco unico da luminaria sobre ruas, acessos ou calcadas.",
+        description: "Indicado quando o projeto pede avanço único da luminária sobre ruas, acessos ou calcadas.",
         use: "Ruas, acessos e calcadas",
         href: "/produtos/poste-curvo-simples",
     },
     {
         title: "Poste curvo duplo",
-        description: "Aplicacao comum em avenidas, canteiros centrais e areas que precisam iluminar dois sentidos.",
+        description: "Aplicação comum em avenidas, canteiros centrais e áreas que precisam iluminar dois sentidos.",
         use: "Avenidas e canteiros",
         href: "/produtos/poste-curvo-duplo",
     },
     {
         title: "Poste ornamental",
-        description: "Alternativa para pracas, jardins, condominios e areas urbanas com exigencia visual.",
-        use: "Pracas e paisagismo",
+        description: "Alternativa para praças, jardins, condomínios e áreas urbanas com exigência visual.",
+        use: "Praças e paisagismo",
         href: "/postes-para-pracas",
     },
     {
-        title: "Bracos e suportes",
-        description: "Acessorios metalicos para compatibilizar luminarias, postes existentes e projetos especiais.",
-        use: "Luminarias publicas",
+        title: "Braços e suportes",
+        description: "Acessórios metálicos para compatibilizar luminárias, postes existentes e projetos especiais.",
+        use: "Luminárias públicas",
         href: "/produtos/braco-para-luminaria-publica",
     },
 ]
 
 const applications = [
     {
-        title: "Iluminacao publica",
-        description: "Postes para vias, avenidas, pracas e obras urbanas com especificacao tecnica.",
+        title: "Iluminação pública",
+        description: "Postes para vias, avenidas, praças e obras urbanas com especificação técnica.",
         href: "/postes-para-iluminacao-publica",
         icon: Landmark,
     },
     {
         title: "Loteamentos",
-        description: "Padronizacao visual, repetibilidade de fornecimento e apoio para definicao de modelos.",
+        description: "Padronização visual, repetibilidade de fornecimento e apoio para definição de modelos.",
         href: "/postes-para-loteamentos",
         icon: Building2,
     },
     {
-        title: "Condominios",
+        title: "Condomínios",
         description: "Modelos decorativos, retos ou teleconicos conforme arquitetura e necessidade luminotecnica.",
         href: "/postes-para-condominios",
         icon: ShieldCheck,
     },
     {
-        title: "Estacionamentos e areas industriais",
-        description: "Postes para patios, galpoes, docas, estacionamentos e circulacao interna.",
+        title: "Estacionamentos e áreas industriais",
+        description: "Postes para pátios, galpões, docas, estacionamentos e circulação interna.",
         href: "/postes-para-estacionamentos",
         icon: Factory,
     },
 ]
 
 const comparisonRows = [
-    ["Teleconico", "Vias, condominios e loteamentos", "Boa rigidez, visual limpo e ampla aplicacao"],
-    ["Reto metalico", "Patios, galpoes e estacionamentos", "Especificacao simples e instalacao objetiva"],
-    ["Curvo simples", "Ruas, acessos e calcadas", "Um avanco de luminaria para direcionamento lateral"],
-    ["Curvo duplo", "Avenidas e canteiros centrais", "Dois pontos de iluminacao para sentidos opostos"],
-    ["Ornamental", "Pracas, jardins e areas nobres", "Design urbano com acabamento visual mais relevante"],
-    ["Flangeado", "Bases, pisos e obras com chumbadores", "Facilita instalacao quando a fundacao ja esta preparada"],
-    ["Engastado", "Obras com fundacao direta no solo", "Depende de profundidade, solo, altura e memoriais da obra"],
-    ["Bracos e suportes", "Compatibilizacao de luminarias", "Adaptacao entre poste, luminaria e projeto"],
+    ["Teleconico", "Vias, condomínios e loteamentos", "Boa rigidez, visual limpo e ampla aplicação"],
+    ["Reto metálico", "Pátios, galpões e estacionamentos", "Especificação simples e instalação objetiva"],
+    ["Curvo simples", "Ruas, acessos e calcadas", "Um avanço de luminária para direcionamento lateral"],
+    ["Curvo duplo", "Avenidas e canteiros centrais", "Dois pontos de iluminação para sentidos opostos"],
+    ["Ornamental", "Praças, jardins e áreas nobres", "Design urbano com acabamento visual mais relevante"],
+    ["Flangeado", "Bases, pisos e obras com chumbadores", "Facilita instalação quando a fundação já está preparada"],
+    ["Engastado", "Obras com fundação direta no solo", "Depende de profundidade, solo, altura e memoriais da obra"],
+    ["Braços e suportes", "Compatibilização de luminárias", "Adaptação entre poste, luminária e projeto"],
 ]
 
 const buyerIntentRows = [
-    ["Poste metalico", "Hub pilar", "Comparar modelos, aplicacoes, acabamento e caminho de cotacao"],
-    ["Postes metalicos galvanizados", "Produto/acabamento", "Entender durabilidade, ambiente, galvanizacao e vida util"],
-    ["Poste de aco galvanizado", "Produto tecnico", "Validar material, protecao contra corrosao e uso em area externa"],
-    ["Poste metalico para iluminacao", "Aplicacao", "Relacionar modelo do poste com luminaria, altura e fixacao"],
-    ["Postes metalicos direto da fabrica", "Compra B2B", "Comprar com fabricante, nao apenas revenda ou marketplace"],
+    ["Poste metálico", "Hub pilar", "Comparar modelos, aplicações, acabamento e caminho de cotação"],
+    ["Postes metálicos galvanizados", "Produto/acabamento", "Entender durabilidade, ambiente, galvanização e vida útil"],
+    ["Poste de aço galvanizado", "Produto técnico", "Validar material, proteção contra corrosão e uso em área externa"],
+    ["Poste metálico para iluminação", "Aplicação", "Relacionar modelo do poste com luminária, altura e fixação"],
+    ["Postes metálicos direto da fabrica", "Compra B2B", "Comprar com fabricante, não apenas revenda ou marketplace"],
 ]
 
 const quoteRows = [
     ["Modelo", "Reto, teleconico, curvo simples, curvo duplo, ornamental, suporte ou estrutura especial."],
-    ["Dimensoes", "Altura, diametro, espessura, avanco, quantidade de luminarias e detalhes do projeto."],
-    ["Fixacao", "Engastado, flangeado, base, chumbadores ou definicao a partir da obra civil."],
-    ["Acabamento", "Galvanizacao a fogo, pintura eletrostatica ou acabamento conforme ambiente e memorial."],
-    ["Aplicacao", "Iluminacao publica, condominio, loteamento, estacionamento, patio, galpao, praca ou industria."],
-    ["Entrega", "Cidade, UF, quantidade, prazo desejado e documentos tecnicos disponiveis."],
+    ["Dimensões", "Altura, diâmetro, espessura, avanço, quantidade de luminárias e detalhes do projeto."],
+    ["Fixação", "Engastado, flangeado, base, chumbadores ou definição a partir da obra civil."],
+    ["Acabamento", "Galvanização a fogo, pintura eletrostática ou acabamento conforme ambiente e memorial."],
+    ["Aplicação", "Iluminação pública, condomínio, loteamento, estacionamento, pátio, galpão, praça ou industria."],
+    ["Entrega", "Cidade, UF, quantidade, prazo desejado e documentos técnicos disponíveis."],
 ]
 
 const finishOptions = [
     {
-        title: "Galvanizacao",
-        description: "Indicada quando o ambiente exige maior protecao contra corrosao e vida util prolongada, com referencia a NBR 6323 quando o memorial pedir galvanizacao a fogo.",
+        title: "Galvanização",
+        description: "Indicada quando o ambiente exige maior proteção contra corrosão e vida útil prolongada, com referencia a NBR 6323 quando o memorial pedir galvanização a fogo.",
         icon: ShieldCheck,
     },
     {
-        title: "Pintura eletrostatica",
-        description: "Acabamento para padronizacao visual, identidade do empreendimento e protecao adicional.",
+        title: "Pintura eletrostática",
+        description: "Acabamento para padronização visual, identidade do empreendimento e proteção adicional.",
         icon: Paintbrush,
     },
     {
-        title: "Sob especificacao",
-        description: "Definicao conforme memorial tecnico, ambiente, instalacao, quantidade e prazo do projeto.",
+        title: "Sob especificação",
+        description: "Definição conforme memorial técnico, ambiente, instalação, quantidade e prazo do projeto.",
         icon: Ruler,
     },
 ]
 
 const technicalDecisionRows = [
-    ["Material", "Poste de aco carbono com geometria e espessura definidas conforme modelo, altura e aplicacao."],
-    ["Acabamento galvanizado", "Usado quando a obra pede protecao anticorrosiva; confirmar processo, escopo e referencia do memorial."],
-    ["NBR 6323", "Referencia recorrente para galvanizacao a fogo em produtos de aco quando prevista no projeto."],
-    ["NBR 14744", "Referencia tecnica para postes de aco quando aplicavel ao produto, escopo e memoriais da obra."],
-    ["Fixacao", "Engastado, flangeado, base e chumbadores precisam ser definidos junto com altura e local de instalacao."],
-    ["Luminaria e braco", "Avanco, numero de pontos, carga, manutencao e compatibilidade visual interferem no conjunto."],
+    ["Material", "Poste de aço carbono com geometria e espessura definidas conforme modelo, altura e aplicação."],
+    ["Acabamento galvanizado", "Usado quando a obra pede proteção anticorrosiva; confirmar processo, escopo e referencia do memorial."],
+    ["NBR 6323", "Referencia recorrente para galvanização a fogo em produtos de aço quando prevista no projeto."],
+    ["NBR 14744", "Referencia técnica para postes de aço quando aplicável ao produto, escopo e memoriais da obra."],
+    ["Fixação", "Engastado, flangeado, base e chumbadores precisam ser definidos junto com altura e local de instalação."],
+    ["Luminária e braço", "Avanço, numero de pontos, carga, manutenção e compatibilidade visual interferem no conjunto."],
 ]
 
 const heroProofs = [
-    "Fabricacao propria",
-    "Galvanizacao e pintura sob especificacao",
-    "Compra tecnica para obras em escala",
+    "Fabricacao própria",
+    "Galvanização e pintura sob especificação",
+    "Compra técnica para obras em escala",
 ]
 
 const gallery = [
@@ -205,65 +205,65 @@ const gallery = [
 ]
 
 const internalLinks = [
-    ["Postes para iluminacao publica", "/postes-para-iluminacao-publica"],
+    ["Postes para iluminação pública", "/postes-para-iluminacao-publica"],
     ["Postes para loteamentos", "/postes-para-loteamentos"],
-    ["Postes para condominios", "/postes-para-condominios"],
-    ["Postes para pracas", "/postes-para-pracas"],
+    ["Postes para condomínios", "/postes-para-condominios"],
+    ["Postes para praças", "/postes-para-pracas"],
     ["Postes para estacionamentos", "/postes-para-estacionamentos"],
-    ["Altura de poste para iluminacao publica", "/blog/altura-de-poste-para-iluminacao-publica"],
+    ["Altura de poste para iluminação pública", "/blog/altura-de-poste-para-iluminacao-publica"],
     ["Poste teleconico", "/produtos/poste-teleconico"],
     ["Poste teleconico ou reto", "/blog/poste-teleconico-ou-reto"],
     ["Poste flangeado ou engastado", "/blog/poste-flangeado-ou-engastado"],
-    ["Normas para postes de iluminacao", "/blog/normas-para-postes-de-iluminacao"],
+    ["Normas para postes de iluminação", "/blog/normas-para-postes-de-iluminacao"],
     ["Poste curvo simples", "/produtos/poste-curvo-simples"],
     ["Poste curvo duplo", "/produtos/poste-curvo-duplo"],
-    ["Poste metalico galvanizado", "/produtos/poste-metalico-galvanizado"],
+    ["Poste metálico galvanizado", "/produtos/poste-metalico-galvanizado"],
     ["Poste galvanizado ou pintado", "/blog/poste-galvanizado-ou-pintado"],
-    ["Braco para luminaria publica", "/produtos/braco-para-luminaria-publica"],
-    ["Suporte para luminaria publica", "/produtos/suporte-para-luminaria-publica"],
-    ["Chumbador para poste metalico", "/produtos/chumbador-para-poste-metalico"],
+    ["Braço para luminária pública", "/produtos/braco-para-luminaria-publica"],
+    ["Suporte para luminária pública", "/produtos/suporte-para-luminaria-publica"],
+    ["Chumbador para poste metálico", "/produtos/chumbador-para-poste-metalico"],
     ["Catalogo de produtos", "/produtos"],
-    ["Catalogos e downloads", "/downloads"],
+    ["Catálogos e downloads", "/downloads"],
     ["Obras realizadas", "/obras"],
 ]
 
 const faq = [
     {
-        question: "Quais modelos de postes metalicos existem?",
+        question: "Quais modelos de postes metálicos existem?",
         answer:
-            "Os modelos mais comuns incluem postes teleconicos, retos, curvos simples, curvos duplos, ornamentais, decorativos e estruturas com bracos ou suportes para luminarias.",
+            "Os modelos mais comuns incluem postes teleconicos, retos, curvos simples, curvos duplos, ornamentais, decorativos e estruturas com braços ou suportes para luminárias.",
     },
     FAQ_O_QUE_FABRICA,
     FAQ_O_QUE_NAO_FABRICA,
     {
-        question: "Poste metalico e indicado para iluminacao publica?",
+        question: "Poste metálico e indicado para iluminação pública?",
         answer:
-            "Sim. Postes metalicos sao usados em iluminacao publica, loteamentos, avenidas, pracas, condominios, estacionamentos e areas industriais, desde que especificados conforme a aplicacao.",
+            "Sim. Postes metálicos são usados em iluminação pública, loteamentos, avenidas, praças, condomínios, estacionamentos e áreas industriais, desde que especificados conforme a aplicação.",
     },
     {
         question: "Como escolher entre poste reto, curvo e teleconico?",
         answer:
-            "A escolha depende de altura, avanco da luminaria, area a iluminar, tipo de instalacao, acabamento, carga prevista e exigencias do projeto. A B&B orienta essa definicao no orcamento tecnico.",
+            "A escolha depende de altura, avanço da luminária, área a iluminar, tipo de instalação, acabamento, carga prevista e exigências do projeto. A B&B orienta essa definição no orçamento técnico.",
     },
     {
-        question: "A B&B atende projetos fora de Goiania?",
+        question: "A B&B atende projetos fora de Goiânia?",
         answer:
-            "Sim. A fabrica em Goiania e prova de origem e capacidade produtiva, mas a pagina e voltada para atendimento nacional em projetos publicos e privados.",
+            "Sim. A fabrica em Goiânia e prova de origem e capacidade produtiva, mas a página e voltada para atendimento nacional em projetos públicos e privados.",
     },
     {
-        question: "Quais dados enviar para orcar postes metalicos?",
+        question: "Quais dados enviar para orçar postes metálicos?",
         answer:
-            "Envie modelo desejado, altura, quantidade, cidade e UF, aplicacao, tipo de fixacao, acabamento, prazo e, se houver, desenho tecnico ou memorial do projeto.",
+            "Envie modelo desejado, altura, quantidade, cidade e UF, aplicação, tipo de fixação, acabamento, prazo e, se houver, desenho técnico ou memorial do projeto.",
     },
     {
-        question: "Qual a diferenca entre poste metalico e poste metalico galvanizado?",
+        question: "Qual a diferença entre poste metálico e poste metálico galvanizado?",
         answer:
-            "Poste metalico descreve a estrutura fabricada em aco. Poste metalico galvanizado indica acabamento com protecao por galvanizacao, indicado quando o ambiente exige maior resistencia contra corrosao e vida util prolongada.",
+            "Poste metálico descreve a estrutura fabricada em aço. Poste metálico galvanizado indica acabamento com proteção por galvanização, indicado quando o ambiente exige maior resistência contra corrosão e vida útil prolongada.",
     },
     {
-        question: "Comprar postes metalicos direto da fabrica muda o projeto?",
+        question: "Comprar postes metálicos direto da fabrica muda o projeto?",
         answer:
-            "Sim. Comprar direto com fabricante ajuda a alinhar modelo, altura, fixacao, acabamento, quantidade, prazo e documentacao tecnica antes da producao, reduzindo risco de retrabalho em compras B2B.",
+            "Sim. Comprar direto com fabricante ajuda a alinhar modelo, altura, fixação, acabamento, quantidade, prazo e documentação técnica antes da produção, reduzindo risco de retrabalho em compras B2B.",
     },
 ]
 
@@ -271,16 +271,16 @@ function getSchema() {
     return createSchemaGraph([
         createWebPageSchema({
             url: pageUrl,
-            name: "Postes Metalicos",
+            name: "Postes Metálicos",
             description: pageDescription,
         }),
         createBreadcrumbSchema(pageUrl, [
             { name: "Inicio", item: SITE_URL },
-            { name: "Postes Metalicos", item: pageUrl },
+            { name: "Postes Metálicos", item: pageUrl },
         ]),
         createItemListSchema({
             id: `${pageUrl}#modelos`,
-            name: "Modelos de postes metalicos",
+            name: "Modelos de postes metálicos",
             items: models.map((model) => ({
                 name: model.title,
                 url: model.href,
@@ -343,9 +343,9 @@ export default async function PostesMetalicosPage() {
                             Postes Metálicos
                         </h1>
                         <p className="mt-8 max-w-3xl text-base font-medium leading-relaxed text-industrial-200 md:text-xl">
-                            Hub tecnico e comercial para escolher postes metalicos e galvanizados por modelo, aplicacao,
-                            acabamento e instalacao. A B&B fabrica e orienta projetos de iluminacao publica, loteamentos,
-                            condominios, estacionamentos e areas industriais.
+                            Hub técnico e comercial para escolher postes metálicos e galvanizados por modelo, aplicação,
+                            acabamento e instalação. A B&B fabrica e orienta projetos de iluminação pública, loteamentos,
+                            condomínios, estacionamentos e áreas industriais.
                         </p>
                         <div className="mt-6 flex flex-wrap gap-2">
                             {heroProofs.map((proof) => (
@@ -361,17 +361,17 @@ export default async function PostesMetalicosPage() {
                             <WhatsAppLink
                                 message={whatsappMessage}
                                 className="inline-flex h-14 items-center justify-center gap-3 bg-accent-premium px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-yellow-300 rounded-lg"
-                                aria-label="Solicitar orcamento de postes metalicos pelo WhatsApp"
+                                aria-label="Solicitar orçamento de postes metálicos pelo WhatsApp"
                             >
                                 <MessageCircle className="size-5" aria-hidden="true" />
-                                Solicitar orcamento
+                                Solicitar orçamento
                             </WhatsAppLink>
                             <Link
                                 href="/downloads"
                                 className="inline-flex h-14 items-center justify-center gap-3 border border-white/25 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-white hover:text-industrial-950 rounded-lg"
                             >
                                 <Download className="size-5" aria-hidden="true" />
-                                Baixar catalogos
+                                Baixar catálogos
                             </Link>
                         </div>
                     </div>
@@ -406,16 +406,16 @@ export default async function PostesMetalicosPage() {
                     <div className="space-y-6">
                         <SectionLabel>Escolha por modelo</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Como comparar postes metalicos antes do orcamento
+                            Como comparar postes metálicos antes do orçamento
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A busca por postes metalicos geralmente comeca ampla, mas a compra depende de uma decisao
-                            tecnica: altura, geometria, tipo de fixacao, acabamento, luminaria, local de aplicacao e prazo.
+                            A busca por postes metálicos geralmente começa ampla, mas a compra depende de uma decisão
+                            técnica: altura, geometria, tipo de fixação, acabamento, luminária, local de aplicação e prazo.
                         </p>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            Esta pagina funciona como o hub pilar da B&B. Ela organiza os principais modelos e aponta para
-                            linhas, catalogos, obras e paginas tecnicas que ajudam o comprador a especificar com mais
-                            seguranca.
+                            Esta página funciona como o hub pilar da B&B. Ela organiza os principais modelos e aponta para
+                            linhas, catálogos, obras e páginas técnicas que ajudam o comprador a especificar com mais
+                            segurança.
                         </p>
                     </div>
 
@@ -448,11 +448,11 @@ export default async function PostesMetalicosPage() {
                     <div className="mb-12 max-w-3xl space-y-5">
                         <SectionLabel>Tabela comparativa</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Modelos, aplicacoes e criterio de escolha
+                            Modelos, aplicações e critério de escolha
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            A tabela ajuda a transformar uma busca generica por poste metalico em uma especificacao mais
-                            clara para engenharia, compras e orcamento.
+                            A tabela ajuda a transformar uma busca genérica por poste metálico em uma especificação mais
+                            clara para engenharia, compras e orçamento.
                         </p>
                     </div>
 
@@ -477,14 +477,14 @@ export default async function PostesMetalicosPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Intencao de busca</SectionLabel>
+                        <SectionLabel>Intenção de busca</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            O que cada busca por poste metalico tenta resolver
+                            O que cada busca por poste metálico tenta resolver
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Para disputar top 1, a pagina precisa cobrir as variacoes comerciais sem criar paginas
-                            duplicadas. A B&B organiza nesta pagina as buscas por poste metalico, poste galvanizado,
-                            poste de aco e compra direta com fabricante.
+                            Para disputar top 1, a página precisa cobrir as variações comerciais sem criar páginas
+                            duplicadas. A B&B organiza nesta página as buscas por poste metálico, poste galvanizado,
+                            poste de aço e compra direta com fabricante.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 rounded-2xl">
@@ -508,13 +508,13 @@ export default async function PostesMetalicosPage() {
             <section className="bg-industrial-50 py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Criterios tecnicos</SectionLabel>
+                        <SectionLabel>Critérios técnicos</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            O que diferencia poste metalico, galvanizado e de aco
+                            O que diferencia poste metálico, galvanizado e de aço
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            A disputa organica nao e so por volume de texto. O comprador precisa entender material,
-                            acabamento, norma, fixacao e compatibilidade com luminaria antes de comparar propostas.
+                            A disputa orgânica não é só por volume de texto. O comprador precisa entender material,
+                            acabamento, norma, fixação e compatibilidade com luminária antes de comparar propostas.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 bg-white rounded-2xl">
@@ -537,11 +537,11 @@ export default async function PostesMetalicosPage() {
                     <div className="space-y-5">
                         <SectionLabel>Acabamento</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Galvanizacao, pintura e especificacao por ambiente
+                            Galvanização, pintura e especificação por ambiente
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            A escolha do acabamento muda durabilidade, manutencao, percepcao visual e compatibilidade com
-                            o memorial do projeto. A B&B deve orientar essa decisao antes da proposta.
+                            A escolha do acabamento muda durabilidade, manutenção, percepção visual e compatibilidade com
+                            o memorial do projeto. A B&B deve orientar essa decisão antes da proposta.
                         </p>
                     </div>
                     <div className="grid gap-4 md:grid-cols-3">
@@ -566,14 +566,14 @@ export default async function PostesMetalicosPage() {
             <section className="bg-industrial-50 py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Briefing tecnico</SectionLabel>
+                        <SectionLabel>Briefing técnico</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Dados que transformam busca em orcamento
+                            Dados que transformam busca em orçamento
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            O Google tende a premiar paginas que resolvem a tarefa do usuario. Para compras B2B, isso
+                            O Google tende a premiar páginas que resolvem a tarefa do usuário. Para compras B2B, isso
                             significa orientar exatamente o que engenharia e compras devem enviar para receber uma
-                            proposta comparavel.
+                            proposta comparável.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 bg-white rounded-2xl">
@@ -596,11 +596,11 @@ export default async function PostesMetalicosPage() {
                     <div className="mb-12 max-w-3xl space-y-5">
                         <SectionLabel>Galeria indexavel</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Imagens de postes metalicos por aplicacao
+                            Imagens de postes metálicos por aplicação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            As imagens ajudam compradores e o Google Imagens a entender diferencas de modelo e uso. Fotos
-                            reais de obras e produtos devem substituir gradualmente qualquer material generico.
+                            As imagens ajudam compradores e o Google Imagens a entender diferenças de modelo e uso. Fotos
+                            reais de obras e produtos devem substituir gradualmente qualquer material genérico.
                         </p>
                     </div>
                     <div className="grid gap-5 md:grid-cols-3">
@@ -692,11 +692,11 @@ export default async function PostesMetalicosPage() {
                     <div className="space-y-5">
                         <SectionLabel>Interlinking P0</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Caminhos para sair do modelo generico para a compra tecnica
+                            Caminhos para sair do modelo genérico para a compra técnica
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            O hub distribui autoridade para fabricante, linhas, catalogos, obras e paginas tecnicas do
-                            cluster, ajudando compras e engenharia a comparar modelos antes da cotacao.
+                            O hub distribui autoridade para fabricante, linhas, catálogos, obras e páginas técnicas do
+                            cluster, ajudando compras e engenharia a comparar modelos antes da cotação.
                         </p>
                     </div>
                     <div className="grid gap-3 sm:grid-cols-2">
@@ -720,7 +720,7 @@ export default async function PostesMetalicosPage() {
                         <div className="mb-12 max-w-3xl space-y-5">
                             <SectionLabel>Prova real</SectionLabel>
                             <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                                Obras ajudam a validar aplicacao e capacidade
+                                Obras ajudam a validar aplicação e capacidade
                             </h2>
                             <p className="text-base leading-relaxed text-industrial-600">
                                 O ganho nacional depende de unir pagina pilar, fotos reais, portfolio e especificacao
@@ -760,11 +760,11 @@ export default async function PostesMetalicosPage() {
                     <div className="space-y-5">
                         <SectionLabel>Perguntas frequentes</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Duvidas comuns sobre postes metalicos
+                            Duvidas comuns sobre postes metálicos
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Respostas objetivas para compradores que ainda estao comparando modelos, aplicacoes e
-                            criterios de compra.
+                            Respostas objetivas para compradores que ainda estão comparando modelos, aplicações e
+                            critérios de compra.
                         </p>
                     </div>
                     <div className="space-y-4">
@@ -788,15 +788,15 @@ export default async function PostesMetalicosPage() {
                             Compare modelos e envie seu projeto
                         </h2>
                         <p className="mt-4 max-w-3xl text-base font-bold leading-relaxed text-industrial-800">
-                            Informe aplicacao, altura, quantidade, cidade/UF, fixacao, acabamento e prazo. A equipe B&B
-                            ajuda a transformar a busca por postes metalicos em especificacao e orcamento.
+                            Informe aplicação, altura, quantidade, cidade/UF, fixação, acabamento e prazo. A equipe B&B
+                            ajuda a transformar a busca por postes metálicos em especificação e orçamento.
                         </p>
                     </div>
                     <div className="flex flex-col gap-4 sm:flex-row lg:flex-col">
                         <WhatsAppLink
                             message={whatsappMessage}
                             className="inline-flex h-14 items-center justify-center gap-3 bg-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-industrial-800 rounded-lg"
-                            aria-label="Solicitar orcamento tecnico de postes metalicos pelo WhatsApp"
+                            aria-label="Solicitar orçamento técnico de postes metálicos pelo WhatsApp"
                         >
                             <MessageCircle className="size-5" aria-hidden="true" />
                             Falar com especialista
@@ -806,7 +806,7 @@ export default async function PostesMetalicosPage() {
                             className="inline-flex h-14 items-center justify-center gap-3 border-2 border-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-white rounded-lg"
                         >
                             <Download className="size-5" aria-hidden="true" />
-                            Baixar catalogos
+                            Baixar catálogos
                         </Link>
                     </div>
                 </div>
@@ -820,11 +820,11 @@ export default async function PostesMetalicosPage() {
                     </Link>
                     <Link href="/postes-para-iluminacao-publica" className="flex items-center gap-4 border border-industrial-200 p-5 hover:border-industrial-950 rounded-lg">
                         <Landmark className="size-6 text-accent-dark" aria-hidden="true" />
-                        <span className="text-sm font-black uppercase tracking-widest">Aplicacao em iluminacao publica</span>
+                        <span className="text-sm font-black uppercase tracking-widest">Aplicação em iluminação pública</span>
                     </Link>
                     <Link href="/downloads" className="flex items-center gap-4 border border-industrial-200 p-5 hover:border-industrial-950 rounded-lg">
                         <FileText className="size-6 text-accent-dark" aria-hidden="true" />
-                        <span className="text-sm font-black uppercase tracking-widest">Catalogos e desenhos tecnicos</span>
+                        <span className="text-sm font-black uppercase tracking-widest">Catálogos e desenhos técnicos</span>
                     </Link>
                 </div>
             </section>
