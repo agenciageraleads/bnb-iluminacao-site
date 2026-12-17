@@ -15,7 +15,12 @@ interface Props {
 
 // Botão de WhatsApp da LP de impressão 3D: abre um aviso (modal nativo, com foco
 // preso e Esc para fechar) e só então abre o wa.me. Evento whatsapp_click_3d
-// dispara apenas na confirmação.
+// dispara apenas na confirmação, junto com a conversão do Google Ads.
+
+// Conversão "B&B 3D - WhatsApp confirmado" (conta 676-364-1152, secundária: só mede a campanha
+// [3D] Impressão 3D Goiânia - Teste). A tag global AW-824337235 já é carregada pelo layout do site.
+const CONVERSAO_ADS_3D = "AW-824337235/gvKCCP3ilc4dENPGiYkD"
+
 export function WhatsApp3DButton({ phone, message, source, label, className, children }: Props) {
     const dialogRef = useRef<HTMLDialogElement>(null)
     const [open, setOpen] = useState(false)
@@ -36,6 +41,8 @@ export function WhatsApp3DButton({ phone, message, source, label, className, chi
             whatsapp_phone: phone,
             has_prefilled_message: true,
         })
+        const { gtag } = window as unknown as { gtag?: (...args: unknown[]) => void }
+        gtag?.("event", "conversion", { send_to: CONVERSAO_ADS_3D })
         window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, "_blank", "noopener,noreferrer")
         closeModal()
     }
