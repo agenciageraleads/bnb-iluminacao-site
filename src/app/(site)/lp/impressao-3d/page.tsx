@@ -1,11 +1,14 @@
 import type { Metadata } from "next"
 import Image from "next/image"
-import { Phone, Camera, FileText, Ruler, MapPin, Box, Ban } from "lucide-react"
+import { Phone, Camera, FileText, Ruler, MapPin, Box, Ban, Layers, Crosshair } from "lucide-react"
 import { WhatsApp3DButton } from "./WhatsApp3DButton"
 
-const WHATSAPP_3D = "" // TODO Lucas: número do WhatsApp do B&B 3D (só dígitos, com 55)
+// WhatsApp do B&B 3D (Lucas, 16/12/2026). Só dígitos, com 55.
+const WHATSAPP_3D = "5562982435286"
 
 const WA_MSG = "Olá! Quero orçamento de impressão 3D. Vou mandar a foto/arquivo da peça."
+
+const IMG = "/lp/impressao-3d"
 
 export const metadata: Metadata = {
     title: "Impressão 3D sob Encomenda em Goiânia | B&B 3D",
@@ -23,6 +26,9 @@ function CtaLink({ className, source, label, children }: { className: string; so
     )
 }
 
+const CTA_AMARELO =
+    "inline-flex items-center justify-center gap-3 bg-accent-premium text-black hover:bg-yellow-300 font-black h-16 w-full sm:w-auto px-12 uppercase tracking-widest rounded-lg transition-transform hover:scale-105 shadow-2xl"
+
 function AvisoSoEncomenda({ className = "" }: { className?: string }) {
     return (
         <div role="note" className={`bg-industrial-950 text-white rounded-xl p-5 text-left ${className}`}>
@@ -36,6 +42,36 @@ function AvisoSoEncomenda({ className = "" }: { className?: string }) {
         </div>
     )
 }
+
+function Titulo({ id, children, sub, escuro = false }: { id: string; children: React.ReactNode; sub?: string; escuro?: boolean }) {
+    return (
+        <div className="text-center mb-14">
+            <h2 id={id} className={`text-3xl md:text-4xl font-black uppercase tracking-tight mb-4 ${escuro ? "text-white" : "text-industrial-950"}`}>
+                {children}
+            </h2>
+            <div className="w-24 h-1 bg-accent-premium mx-auto" />
+            {sub && <p className={`font-medium mt-6 max-w-2xl mx-auto ${escuro ? "text-industrial-300" : "text-industrial-500"}`}>{sub}</p>}
+        </div>
+    )
+}
+
+const GALERIA = [
+    { src: "pecas-tecnicas.jpg", alt: "Engrenagens, hélice e peças técnicas impressas em 3D", title: "Peças técnicas", desc: "Engrenagens, suportes, buchas, tampas e encaixes." },
+    { src: "boneco-raposa.jpg", alt: "Boneco de raposa colorido impresso em 3D", title: "Bonecos e mascotes", desc: "Personagem próprio, mascote da empresa ou presente." },
+    { src: "busto-personalizado.jpg", alt: "Busto em miniatura impresso em 3D na palma da mão", title: "Bustos e miniaturas", desc: "Miniatura a partir de modelo 3D, para lembrança ou decoração." },
+    { src: "personalizados-dinos.jpg", alt: "Três dinossauros articulados impressos em 3D", title: "Lotes e brindes", desc: "Várias unidades iguais para evento, festa ou brinde." },
+    { src: "bancada-pecas.jpg", alt: "Mesa com várias peças e protótipos impressos em 3D", title: "Protótipos", desc: "Teste forma e encaixe antes de fabricar em outro material." },
+    { src: "boneco-pinguim.jpg", alt: "Pinguim colorido impresso em 3D", title: "Decoração e presentes", desc: "Chaveiros, topos, troféus e peças com nome ou logo." },
+]
+
+const FAQ = [
+    { q: "Quanto custa?", a: "Depende do tamanho, do tempo de máquina e do material. Mande a foto ou o arquivo pelo WhatsApp e você recebe o orçamento com o valor e o prazo antes de qualquer produção." },
+    { q: "Preciso ter o arquivo 3D?", a: "Não. Uma foto da peça com as medidas principais (de preferência com uma régua ou paquímetro na foto) já serve para avaliar. Se a peça precisar ser desenhada, isso entra no orçamento." },
+    { q: "Vocês vendem filamento ou impressora?", a: "Não. Não vendemos impressora 3D, filamento, resina, peças de impressora nem consumíveis. Fazemos apenas impressões 3D personalizadas sob encomenda." },
+    { q: "Qual o tamanho máximo?", a: "256 x 256 x 256 mm por peça. Peça maior só é feita dividida em partes e montada, quando o desenho permite." },
+    { q: "Quais materiais?", a: "PLA, para peças gerais, decoração e protótipos, e PETG, quando a peça pede mais resistência. Não fazemos resina nem metal." },
+    { q: "Como recebo a peça?", a: "Retirada na fábrica, em Goiânia, ou entrega em Goiânia e região, combinada no orçamento." },
+]
 
 export default function Impressao3DLP() {
     return (
@@ -60,40 +96,47 @@ export default function Impressao3DLP() {
             {/* Hero */}
             <section className="pt-10 pb-16 md:py-20 bg-white relative overflow-hidden">
                 <div className="absolute top-0 left-0 right-0 h-1 bg-accent-premium" aria-hidden="true" />
-                <div className="container mx-auto px-4 relative z-10 max-w-4xl text-center">
-                    <div className="inline-flex items-center gap-2 px-4 py-2 bg-industrial-50 border border-industrial-200 text-industrial-600 text-[11px] font-bold tracking-widest uppercase rounded-md mb-8">
-                        B&amp;B 3D · Feito na fábrica da B&amp;B
-                    </div>
-                    <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-industrial-950 leading-[0.95] mb-6 uppercase tracking-tighter">
-                        Impressão 3D <br />
-                        <span className="text-accent-premium">sob encomenda</span> em Goiânia
-                    </h1>
-                    <p className="text-industrial-500 text-lg font-medium leading-relaxed mb-6 max-w-2xl mx-auto">
-                        Imprimimos a sua peça a partir de foto, desenho ou arquivo (STL/3MF). Peça técnica, reposição, protótipo ou item personalizado: chaveiro, boneco, miniatura, troféu, maquete.
-                    </p>
-                    <AvisoSoEncomenda className="max-w-xl mx-auto mb-8" />
-                    <div>
-                        <CtaLink
-                            source="lp_impressao_3d_hero"
-                            label="Hero"
-                            className="inline-flex items-center justify-center gap-3 bg-accent-premium text-black hover:bg-yellow-300 font-black h-16 w-full sm:w-auto px-12 uppercase tracking-widest rounded-lg transition-transform hover:scale-105 shadow-2xl"
-                        >
+                <div className="container mx-auto px-4 relative z-10 max-w-6xl grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
+                    <div className="text-center lg:text-left">
+                        <div className="inline-flex items-center gap-2 px-4 py-2 bg-industrial-50 border border-industrial-200 text-industrial-600 text-[11px] font-bold tracking-widest uppercase rounded-md mb-8">
+                            B&amp;B 3D · Feito na fábrica da B&amp;B
+                        </div>
+                        <h1 className="text-4xl sm:text-5xl md:text-6xl font-black text-industrial-950 leading-[0.95] mb-6 uppercase tracking-tighter">
+                            Impressão 3D <br />
+                            <span className="text-accent-premium">sob encomenda</span> em Goiânia
+                        </h1>
+                        <p className="text-industrial-500 text-lg font-medium leading-relaxed mb-6 max-w-2xl mx-auto lg:mx-0">
+                            Imprimimos a sua peça a partir de foto, desenho ou arquivo (STL/3MF). Peça técnica, reposição, protótipo ou item personalizado: chaveiro, boneco, miniatura, troféu, maquete.
+                        </p>
+                        <AvisoSoEncomenda className="max-w-xl mx-auto lg:mx-0 mb-8" />
+                        <CtaLink source="lp_impressao_3d_hero" label="Hero" className={CTA_AMARELO}>
                             <Phone className="size-5" aria-hidden="true" />
                             Pedir orçamento no WhatsApp
                         </CtaLink>
                     </div>
+                    <figure className="relative">
+                        <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border-4 border-white ring-1 ring-industrial-200">
+                            <Image
+                                src={`${IMG}/impressora-imprimindo.jpg`}
+                                alt="Impressora 3D imprimindo uma peça amarela, camada por camada"
+                                fill
+                                priority
+                                sizes="(min-width: 1024px) 560px, 100vw"
+                                className="object-cover"
+                            />
+                        </div>
+                        <figcaption className="absolute -bottom-5 left-4 right-4 sm:left-auto sm:right-6 sm:w-auto bg-industrial-950 text-white rounded-xl px-5 py-3 shadow-xl flex items-center gap-3">
+                            <Layers className="size-5 text-accent-premium shrink-0" aria-hidden="true" />
+                            <span className="text-[11px] font-black uppercase tracking-widest">Camada por camada, a partir do seu arquivo</span>
+                        </figcaption>
+                    </figure>
                 </div>
             </section>
 
             {/* Como funciona */}
             <section className="py-20 bg-industrial-50" aria-labelledby="como-funciona-3d">
                 <div className="container mx-auto px-4 max-w-5xl">
-                    <div className="text-center mb-14">
-                        <h2 id="como-funciona-3d" className="text-3xl md:text-4xl font-black text-industrial-950 uppercase tracking-tight mb-4">
-                            Como funciona
-                        </h2>
-                        <div className="w-24 h-1 bg-accent-premium mx-auto" />
-                    </div>
+                    <Titulo id="como-funciona-3d">Como funciona</Titulo>
                     <div className="grid md:grid-cols-3 gap-6">
                         {[
                             { icon: <Camera />, n: "1", title: "Mande foto ou arquivo", desc: "Pelo WhatsApp: foto da peça, desenho com medidas ou arquivo STL/3MF." },
@@ -111,22 +154,89 @@ export default function Impressao3DLP() {
                 </div>
             </section>
 
-            {/* Limites */}
-            <section className="py-20 bg-industrial-50" aria-labelledby="limites-3d">
-                <div className="container mx-auto px-4 max-w-5xl">
-                    <div className="text-center mb-14">
-                        <h2 id="limites-3d" className="text-3xl md:text-4xl font-black text-industrial-950 uppercase tracking-tight mb-4">
-                            Limites da nossa impressora
-                        </h2>
-                        <div className="w-24 h-1 bg-accent-premium mx-auto" />
+            {/* O que imprimimos */}
+            <section className="py-20 bg-white" aria-labelledby="o-que-imprimimos-3d">
+                <div className="container mx-auto px-4 max-w-6xl">
+                    <Titulo id="o-que-imprimimos-3d" sub="Do técnico ao personalizado: se cabe na impressora e no material, a gente imprime.">
+                        O que imprimimos
+                    </Titulo>
+                    <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                        {GALERIA.map((g) => (
+                            <figure key={g.src} className="group bg-industrial-50 border border-industrial-200 rounded-2xl overflow-hidden hover:border-accent-premium transition-colors">
+                                <div className="relative aspect-[4/3] overflow-hidden">
+                                    <Image
+                                        src={`${IMG}/${g.src}`}
+                                        alt={g.alt}
+                                        fill
+                                        sizes="(min-width: 1024px) 380px, (min-width: 640px) 50vw, 100vw"
+                                        className="object-cover transition-transform duration-500 group-hover:scale-105"
+                                    />
+                                </div>
+                                <figcaption className="p-6">
+                                    <h3 className="font-black text-industrial-950 uppercase mb-2 text-sm">{g.title}</h3>
+                                    <p className="text-industrial-500 text-sm leading-relaxed">{g.desc}</p>
+                                </figcaption>
+                            </figure>
+                        ))}
                     </div>
+                    <p className="text-center text-[11px] text-industrial-400 mt-6">Fotos ilustrativas, exceto a peça marcada como feita na B&amp;B 3D.</p>
+                </div>
+            </section>
+
+            {/* Feito aqui */}
+            <section className="py-20 bg-industrial-50" aria-labelledby="feito-aqui-3d">
+                <div className="container mx-auto px-4 max-w-6xl grid lg:grid-cols-5 gap-10 items-center">
+                    <figure className="lg:col-span-3 relative">
+                        <div className="relative aspect-[16/9] rounded-2xl overflow-hidden shadow-xl ring-1 ring-industrial-200">
+                            <Image
+                                src={`${IMG}/aviao-impresso-bb3d.jpg`}
+                                alt="Miniatura de biplano amarelo impressa em 3D na B&B 3D"
+                                fill
+                                sizes="(min-width: 1024px) 680px, 100vw"
+                                className="object-cover"
+                            />
+                        </div>
+                        <span className="absolute top-4 left-4 bg-accent-premium text-black text-[10px] font-black uppercase tracking-widest px-3 py-1.5 rounded-md">
+                            Feito na B&amp;B 3D
+                        </span>
+                    </figure>
+                    <div className="lg:col-span-2 text-center lg:text-left">
+                        <h2 id="feito-aqui-3d" className="text-3xl md:text-4xl font-black text-industrial-950 uppercase tracking-tight mb-4">
+                            Detalhe que aparece
+                        </h2>
+                        <div className="w-24 h-1 bg-accent-premium mx-auto lg:mx-0 mb-6" />
+                        <p className="text-industrial-600 font-medium leading-relaxed mb-4">
+                            Este biplano em miniatura saiu da nossa impressora: asas, hélice, trem de pouso e janelas em peças separadas, montadas e conferidas.
+                        </p>
+                        <p className="text-industrial-500 text-sm leading-relaxed">
+                            O mesmo cuidado vale para a sua peça, seja um mascote, uma maquete ou a tampa que ninguém vende mais.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            {/* Limites, com a impressora rodando */}
+            <section className="relative py-20 bg-industrial-950 overflow-hidden" aria-labelledby="limites-3d">
+                <Image
+                    src={`${IMG}/impressora-trajetoria.jpg`}
+                    alt=""
+                    fill
+                    sizes="100vw"
+                    className="object-cover opacity-25"
+                    aria-hidden="true"
+                />
+                <div className="container mx-auto px-4 max-w-5xl relative z-10">
+                    <Titulo id="limites-3d" escuro sub="Antes de pedir, confira se a sua peça cabe nestes limites. Se tiver dúvida, mande a foto que a gente avalia.">
+                        Limites da nossa impressora
+                    </Titulo>
                     <div className="grid sm:grid-cols-3 gap-6">
                         {[
-                            { title: "Tamanho máximo", desc: "256 x 256 x 256 mm por peça. Peça maior só é feita dividida em partes e montada, se o desenho permitir." },
-                            { title: "Materiais", desc: "PLA e PETG. Não fazemos resina nem metal." },
-                            { title: "Bico de 0,4 mm", desc: "Detalhe muito fino tem limite: texto miúdo, paredes finas e arestas muito delicadas podem não sair." },
+                            { icon: <Box />, title: "Tamanho máximo", desc: "256 x 256 x 256 mm por peça. Peça maior só é feita dividida em partes e montada, se o desenho permitir." },
+                            { icon: <Layers />, title: "Materiais", desc: "PLA e PETG. Não fazemos resina nem metal." },
+                            { icon: <Crosshair />, title: "Bico de 0,4 mm", desc: "Detalhe muito fino tem limite: texto miúdo, paredes finas e arestas muito delicadas podem não sair." },
                         ].map((item) => (
-                            <div key={item.title} className="bg-white border border-industrial-200 rounded-2xl p-8">
+                            <div key={item.title} className="bg-white/95 backdrop-blur border border-white/20 rounded-2xl p-8">
+                                <div className="size-12 bg-accent-premium text-black rounded-lg flex items-center justify-center mb-6">{item.icon}</div>
                                 <h3 className="font-black text-industrial-950 uppercase mb-3 text-sm">{item.title}</h3>
                                 <p className="text-industrial-600 text-sm leading-relaxed">{item.desc}</p>
                             </div>
@@ -138,19 +248,16 @@ export default function Impressao3DLP() {
             {/* Diferenciais */}
             <section className="py-20 bg-white" aria-labelledby="diferenciais-3d">
                 <div className="container mx-auto px-4 max-w-5xl">
-                    <div className="text-center mb-14">
-                        <h2 id="diferenciais-3d" className="text-3xl md:text-4xl font-black text-industrial-950 uppercase tracking-tight mb-4">
-                            Feito dentro de uma fábrica
-                        </h2>
-                        <div className="w-24 h-1 bg-accent-premium mx-auto" />
-                        <p className="text-industrial-500 font-medium mt-6 max-w-2xl mx-auto">
-                            A B&amp;B é uma indústria metalúrgica com engenharia própria. A impressão 3D segue o mesmo rigor: medida conferida antes de entregar.
-                        </p>
-                    </div>
+                    <Titulo
+                        id="diferenciais-3d"
+                        sub="A B&B é uma indústria metalúrgica com engenharia própria. A impressão 3D segue o mesmo rigor: medida conferida antes de entregar."
+                    >
+                        Feito dentro de uma fábrica
+                    </Titulo>
                     <div className="grid sm:grid-cols-3 gap-6">
                         {[
                             { icon: <Ruler />, title: "Conferência de medida", desc: "A peça é medida e comparada com a sua referência antes da entrega." },
-                            { icon: <Box />, title: "PLA e PETG", desc: "PLA para peças gerais e protótipos; PETG quando a peça pede mais resistência." },
+                            { icon: <Layers />, title: "PLA e PETG", desc: "PLA para peças gerais e protótipos; PETG quando a peça pede mais resistência." },
                             { icon: <Box />, title: "Até 256 × 256 × 256 mm", desc: "Impressora Bambu Lab A1. Peça maior que isso é dividida em partes." },
                         ].map((item) => (
                             <div key={item.title} className="bg-industrial-50 border border-industrial-200 rounded-2xl p-8 hover:border-accent-premium transition-colors">
@@ -163,8 +270,26 @@ export default function Impressao3DLP() {
                 </div>
             </section>
 
+            {/* Perguntas frequentes */}
+            <section className="py-20 bg-industrial-50" aria-labelledby="faq-3d">
+                <div className="container mx-auto px-4 max-w-3xl">
+                    <Titulo id="faq-3d">Perguntas frequentes</Titulo>
+                    <div className="space-y-3">
+                        {FAQ.map((f) => (
+                            <details key={f.q} className="group bg-white border border-industrial-200 rounded-xl p-5 open:border-accent-premium">
+                                <summary className="cursor-pointer list-none flex justify-between items-center gap-4 font-black text-industrial-950 uppercase text-sm">
+                                    {f.q}
+                                    <span className="text-accent-dark text-xl leading-none transition-transform group-open:rotate-45" aria-hidden="true">+</span>
+                                </summary>
+                                <p className="text-industrial-600 text-sm leading-relaxed mt-3">{f.a}</p>
+                            </details>
+                        ))}
+                    </div>
+                </div>
+            </section>
+
             {/* Retirada */}
-            <section className="py-12 bg-industrial-50" aria-labelledby="retirada-3d">
+            <section className="py-12 bg-white" aria-labelledby="retirada-3d">
                 <div className="container mx-auto px-4 max-w-3xl text-center">
                     <h2 id="retirada-3d" className="text-sm font-black text-industrial-950 uppercase tracking-widest mb-3">Retirada na fábrica</h2>
                     <address className="not-italic text-industrial-600 font-medium">
@@ -185,11 +310,7 @@ export default function Impressao3DLP() {
                         Mande a foto ou o arquivo da peça e receba o orçamento com prazo.
                     </p>
                     <AvisoSoEncomenda className="max-w-xl mx-auto border border-industrial-700" />
-                    <CtaLink
-                        source="lp_impressao_3d_footer"
-                        label="CTA final"
-                        className="inline-flex items-center justify-center gap-3 bg-accent-premium text-black hover:bg-yellow-300 font-black h-16 w-full sm:w-auto px-12 uppercase tracking-widest rounded-lg transition-transform hover:scale-105 shadow-2xl"
-                    >
+                    <CtaLink source="lp_impressao_3d_footer" label="CTA final" className={CTA_AMARELO}>
                         <Phone className="size-5" aria-hidden="true" />
                         FALAR PELO WHATSAPP
                     </CtaLink>
