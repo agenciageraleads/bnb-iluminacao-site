@@ -173,9 +173,9 @@ const LINK_CONTATO = { label: "Falar com a engenharia", href: "/contato" }
 /* ── Provas comuns ─────────────────────────────────────────────────────────── */
 
 const PROOF_GARANTIA: SegmentCard = {
-    title: "Garantia de 10 anos",
+    title: "Garantia de até 10 anos",
     description:
-        "Contra defeitos de fabricação, por escrito. Pintura e galvanização pedem manutenção periódica conforme o ambiente de instalação.",
+        "Estrutural, por escrito: 10 anos galvanizado, com ou sem pintura; 5 anos somente pintado. Não cobre instalação nem uso inadequado. Pintura e galvanização pedem manutenção periódica conforme o ambiente de instalação.",
     icon: Award,
 }
 
@@ -205,7 +205,7 @@ export const segmentPages: Record<SegmentSlug, SegmentPageConfig> = {
             "Documentação completa para aprovação, produto no cronograma e sem retrabalho na fase final.",
         metaTitle: "Postes para Construtoras e Incorporadoras | B&B Iluminação",
         metaDescription:
-            "Postes metálicos para obras privadas: documentação completa para aprovação, entrega no cronograma e acabamento que passa na vistoria. Fábrica própria, garantia de 10 anos.",
+            "Postes metálicos para obras privadas: documentação completa para aprovação, entrega no cronograma e acabamento que passa na vistoria. Fábrica própria, garantia estrutural de até 10 anos.",
         heroImage: "/images/seo/postes-metalicos/condominio-estacionamento-poste-metalico.webp",
         heroAlt: "Postes metálicos instalados em via interna de empreendimento residencial",
         heroIcon: HardHat,
@@ -681,7 +681,7 @@ export const segmentPages: Record<SegmentSlug, SegmentPageConfig> = {
             "Linha completa com código claro e ficha por QR — o balcão orça na hora, com a fábrica por trás.",
         metaTitle: "Postes Metálicos para Revenda e Distribuição | B&B Iluminação",
         metaDescription:
-            "Linha completa de postes metálicos para revenda: código claro, ficha técnica por QR e fábrica própria por trás. O balcão orça na hora e entrega com garantia de 10 anos.",
+            "Linha completa de postes metálicos para revenda: código claro, ficha técnica por QR e fábrica própria por trás. O balcão orça na hora e entrega com garantia estrutural de até 10 anos.",
         heroImage: "/images/seo/postes-metalicos/postes-retos-iluminacao-externa.webp",
         heroAlt: "Postes metálicos galvanizados prontos para distribuição",
         heroIcon: Store,
@@ -718,7 +718,7 @@ export const segmentPages: Record<SegmentSlug, SegmentPageConfig> = {
             {
                 title: "Fábrica por trás",
                 description:
-                    "Fabricação própria com garantia de 10 anos por escrito. A revenda vende com respaldo técnico, não só com preço.",
+                    "Fabricação própria com garantia estrutural por escrito: 10 anos galvanizado, com ou sem pintura; 5 anos somente pintado. A revenda vende com respaldo técnico, não só com preço.",
                 icon: Factory,
             },
         ],
@@ -926,10 +926,10 @@ export const segmentPages: Record<SegmentSlug, SegmentPageConfig> = {
         decisionMaker: "Para quem opera o próprio ativo",
         promise: "Instalou, esqueceu",
         blurb:
-            "Para quem opera o próprio ativo: baixa manutenção, garantia de 10 anos e suporte técnico contínuo.",
+            "Para quem opera o próprio ativo: baixa manutenção, garantia estrutural de 10 anos no galvanizado e suporte técnico contínuo.",
         metaTitle: "Postes para Indústria, Facilities e Agro | B&B Iluminação",
         metaDescription:
-            "Postes metálicos para indústria, centros logísticos, hospitais, cooperativas e agro: baixa manutenção, galvanização a fogo, garantia de 10 anos e suporte técnico contínuo.",
+            "Postes metálicos para indústria, centros logísticos, hospitais, cooperativas e agro: baixa manutenção, galvanização a fogo, garantia estrutural de 10 anos no galvanizado e suporte técnico contínuo.",
         heroImage: "/images/seo/postes-metalicos/area-industrial-iluminada-postes-metalicos.webp",
         heroAlt: "Área industrial iluminada por postes metálicos galvanizados",
         heroIcon: Factory,
@@ -941,7 +941,7 @@ export const segmentPages: Record<SegmentSlug, SegmentPageConfig> = {
             title: "Quando o ativo é seu, cada troca de poste sai do seu orçamento",
             body: [
                 "Pátio, doca, perímetro, silo e estacionamento não têm concessionária para chamar. A manutenção da iluminação é da própria equipe — e cada poste que corrói cedo vira parada de operação, plataforma elevatória e mão de obra que sai do orçamento do ano.",
-                "A B&B trabalha essa conta pelo lado da durabilidade: galvanização por imersão a quente, estrutura dimensionada para a carga real do topo e garantia de 10 anos por escrito contra defeito de fabricação. Instalou, esqueceu.",
+                "A B&B trabalha essa conta pelo lado da durabilidade: galvanização por imersão a quente, estrutura dimensionada para a carga real do topo e garantia estrutural de 10 anos por escrito no galvanizado, com ou sem pintura. Instalou, esqueceu.",
             ],
         },
         priorities: [
@@ -952,9 +952,9 @@ export const segmentPages: Record<SegmentSlug, SegmentPageConfig> = {
                 icon: Wrench,
             },
             {
-                title: "Garantia de 10 anos",
+                title: "Garantia de 10 anos no galvanizado",
                 description:
-                    "Contra defeitos de fabricação, por escrito. É a garantia mais longa que a B&B consegue sustentar tecnicamente — e ela é sustentada pela própria fábrica.",
+                    "Estrutural, por escrito: 10 anos galvanizado, com ou sem pintura; 5 anos somente pintado. Não cobre instalação nem uso inadequado. É a garantia mais longa que a B&B consegue sustentar tecnicamente — e ela é sustentada pela própria fábrica.",
                 icon: Award,
             },
             {
@@ -1010,9 +1010,9 @@ export const segmentPages: Record<SegmentSlug, SegmentPageConfig> = {
         ],
         faq: [
             {
-                question: "O que a garantia de 10 anos cobre?",
+                question: "O que a garantia cobre?",
                 answer:
-                    "Cobre defeitos de fabricação, por escrito. Pintura e galvanização requerem manutenção periódica conforme o ambiente de instalação — a garantia não substitui essa manutenção, e a B&B informa o que ela exige antes da compra.",
+                    "Só a estrutura, por escrito: 10 anos galvanizado, com ou sem pintura; 5 anos somente pintado. Não cobre instalação nem uso inadequado. Pintura e galvanização requerem manutenção periódica conforme o ambiente de instalação — a garantia não substitui essa manutenção, e a B&B informa o que ela exige antes da compra.",
             },
             {
                 question: "Meu ambiente é corrosivo. O galvanizado resolve?",
