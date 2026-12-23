@@ -41,21 +41,21 @@ import {
 
 const pageUrl = "https://bebiluminacao.com.br/postes-para-estacionamentos"
 const pageDescription =
-    "Postes para estacionamentos de condominios, hospitais, industrias, galpoes e areas comerciais com suporte tecnico e atendimento nacional."
+    "Postes para estacionamentos de condomínios, hospitais, industrias, galpões e áreas comerciais com suporte técnico e atendimento nacional."
 const whatsappMessage =
-    "Ola, vim pela pagina de postes para estacionamentos e quero ajuda para especificar modelos, quantidades e orcamento tecnico."
+    "Olá, vim pela página de postes para estacionamentos e quero ajuda para especificar modelos, quantidades e orçamento técnico."
 const heroImage = "/images/seo/postes-metalicos/estacionamento-externo-postes-metalicos.webp"
 
 export const metadata: Metadata = {
     title: {
-        absolute: "Postes para Estacionamentos | Modelos e Orcamento B&B",
+        absolute: "Postes para Estacionamentos | Modelos e Orçamento B&B",
     },
     description: pageDescription,
     alternates: {
         canonical: pageUrl,
     },
     openGraph: {
-        title: "Postes para Estacionamentos | Modelos e Orcamento B&B",
+        title: "Postes para Estacionamentos | Modelos e Orçamento B&B",
         description: pageDescription,
         url: pageUrl,
         type: "website",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
                 url: absoluteUrl(heroImage),
                 width: 1200,
                 height: 630,
-                alt: "Postes metalicos para estacionamento externo iluminado",
+                alt: "Postes metálicos para estacionamento externo iluminado",
             },
         ],
     },
@@ -72,48 +72,48 @@ export const metadata: Metadata = {
 
 const priorities = [
     {
-        title: "Cobertura de area",
+        title: "Cobertura de área",
         description:
-            "Estacionamentos exigem avaliar altura, quantidade de pontos, alcance da luminaria, corredores e sombras entre vagas.",
+            "Estacionamentos exigem avaliar altura, quantidade de pontos, alcance da luminária, corredores e sombras entre vagas.",
         icon: Ruler,
     },
     {
-        title: "Seguranca operacional",
+        title: "Segurança operacional",
         description:
-            "Circulacao de veiculos, pedestres, cameras, acessos e manobras precisam entrar no criterio de especificacao.",
+            "Circulação de veículos, pedestres, câmeras, acessos e manobras precisam entrar no critério de especificação.",
         icon: ShieldCheck,
     },
     {
-        title: "Fixacao e base",
+        title: "Fixação e base",
         description:
-            "Poste flangeado, engastado, base com chumbador e fundacao dependem de piso, carga, altura e obra civil.",
+            "Poste flangeado, engastado, base com chumbador e fundação dependem de piso, carga, altura e obra civil.",
         icon: Wrench,
     },
     {
         title: "Atendimento nacional",
         description:
-            "A B&B fabrica postes e orienta modelo, acabamento, braco, luminaria e briefing de compra em todo o Brasil.",
+            "A B&B fabrica postes e orienta modelo, acabamento, braço, luminária e briefing de compra em todo o Brasil.",
         icon: Factory,
     },
 ]
 
 const applicationCards = [
     {
-        title: "Condominios",
+        title: "Condomínios",
         description:
-            "Vagas externas, bolsões, garagens abertas e acessos precisam equilibrar seguranca, visual e manutencao.",
+            "Vagas externas, bolsões, garagens abertas e acessos precisam equilibrar segurança, visual e manutenção.",
         icon: Building2,
     },
     {
         title: "Hospitais e clinicas",
         description:
-            "Fluxo noturno, visitantes, ambulancias e acessibilidade pedem boa visibilidade e baixa ambiguidade de circulacao.",
+            "Fluxo noturno, visitantes, ambulâncias e acessibilidade pedem boa visibilidade e baixa ambiguidade de circulação.",
         icon: Landmark,
     },
     {
-        title: "Industrias e galpoes",
+        title: "Industrias e galpões",
         description:
-            "Patios, docas, areas de carga e circulacao interna podem pedir postes retos, altos e resistentes.",
+            "Pátios, docas, áreas de carga e circulação interna podem pedir postes retos, altos e resistentes.",
         icon: Warehouse,
     },
     {
@@ -123,15 +123,15 @@ const applicationCards = [
         icon: Car,
     },
     {
-        title: "Patios logisticos",
+        title: "Pátios logísticos",
         description:
-            "Manobra de caminhoes, docas e areas amplas exigem planejamento por altura, base, luminaria e alcance.",
+            "Manobra de caminhões, docas e áreas amplas exigem planejamento por altura, base, luminária e alcance.",
         icon: Truck,
     },
     {
         title: "Compra sob projeto",
         description:
-            "Quando existe memorial, o orcamento deve partir de desenhos, altura, luminaria, acabamento e fixacao.",
+            "Quando existe memorial, o orçamento deve partir de desenhos, altura, luminária, acabamento e fixação.",
         icon: FileText,
     },
 ]
@@ -140,101 +140,101 @@ const decisionRows = [
     [
         "Estacionamento aberto",
         "Poste reto, teleconico ou curvo simples",
-        "Altura, cobertura de vagas, circulacao, ofuscamento, base e manutencao.",
+        "Altura, cobertura de vagas, circulação, ofuscamento, base e manutenção.",
     ],
     [
-        "Patio industrial",
+        "Pátio industrial",
         "Poste reto ou teleconico com altura maior",
-        "Fluxo de maquinas, caminhoes, docas, carga, piso e resistencia operacional.",
+        "Fluxo de maquinas, caminhões, docas, carga, piso e resistência operacional.",
     ],
     [
-        "Condominio",
+        "Condomínio",
         "Poste reto, teleconico ou curvo simples",
-        "Padrao visual, vagas externas, portaria, pedestres e reposicao futura.",
+        "Padrão visual, vagas externas, portaria, pedestres e reposição futura.",
     ],
     [
         "Hospital ou clinica",
-        "Poste reto, teleconico ou conjunto com braco",
-        "Acessibilidade, ambulancias, visibilidade, cameras, entrada e circulacao noturna.",
+        "Poste reto, teleconico ou conjunto com braço",
+        "Acessibilidade, ambulâncias, visibilidade, câmeras, entrada e circulação noturna.",
     ],
     [
         "Centro comercial",
         "Poste reto, teleconico ou curvo duplo",
-        "Fachada, vitrines, fluxo de clientes, seguranca e area de cobertura.",
+        "Fachada, vitrines, fluxo de clientes, segurança e área de cobertura.",
     ],
     [
         "Area com piso pronto",
         "Poste flangeado ou base com chumbador",
-        "Fundacao existente, interferencias, manutencao e compatibilidade com obra civil.",
+        "Fundação existente, interferências, manutenção e compatibilidade com obra civil.",
     ],
 ]
 
 const processSteps = [
     {
-        title: "1. Mapeie a area",
+        title: "1. Mapeie a área",
         description:
-            "Separe vagas, corredores, acessos, docas, portaria, fachada e pontos criticos de circulacao.",
+            "Separe vagas, corredores, acessos, docas, portaria, fachada e pontos críticos de circulação.",
         icon: MapPin,
     },
     {
         title: "2. Defina altura e alcance",
         description:
-            "A escolha do poste depende da luminaria, quantidade de pontos, largura da area e pontos escuros.",
+            "A escolha do poste depende da luminária, quantidade de pontos, largura da área e pontos escuros.",
         icon: Ruler,
     },
     {
-        title: "3. Revise base e fixacao",
+        title: "3. Revise base e fixação",
         description:
-            "Confirme se a obra permite engastamento, flange, chumbadores, fundacao nova ou base existente.",
+            "Confirme se a obra permite engastamento, flange, chumbadores, fundação nova ou base existente.",
         icon: Wrench,
     },
     {
-        title: "4. Envie dados para cotacao",
+        title: "4. Envie dados para cotação",
         description:
-            "Fotos, planta, memorial, cidade, quantidade, modelo desejado e prazo tornam a proposta comparavel.",
+            "Fotos, planta, memorial, cidade, quantidade, modelo desejado e prazo tornam a proposta comparável.",
         icon: ClipboardCheck,
     },
 ]
 
 const quoteData = [
-    ["Local", "Nome da obra, empresa, condominio, hospital, loja, industria, cidade, UF e contato responsavel."],
-    ["Tipo de area", "Estacionamento aberto, patio, doca, vaga externa, acesso, fachada ou area de carga."],
-    ["Quantidade", "Quantidade total e separacao por area, modelo, etapa ou prioridade de instalacao."],
+    ["Local", "Nome da obra, empresa, condomínio, hospital, loja, industria, cidade, UF e contato responsável."],
+    ["Tipo de área", "Estacionamento aberto, pátio, doca, vaga externa, acesso, fachada ou área de carga."],
+    ["Quantidade", "Quantidade total e separação por área, modelo, etapa ou prioridade de instalação."],
     ["Modelo e altura", "Poste reto, teleconico, curvo simples, curvo duplo ou modelo ainda indefinido."],
-    ["Luminaria e braco", "Tipo de luminaria, quantidade por poste, avanco, suporte e orientacao da luz."],
-    ["Fixacao", "Flangeado, engastado, base com chumbador, fundacao existente, piso pronto ou decisao pendente."],
+    ["Luminária e braço", "Tipo de luminária, quantidade por poste, avanço, suporte e orientação da luz."],
+    ["Fixação", "Flangeado, engastado, base com chumbador, fundação existente, piso pronto ou decisão pendente."],
     ["Acabamento", "Galvanizado, pintado, galvanizado com pintura ou cor definida pelo empreendimento."],
     ["Documentos", "Planta, memorial, fotos, projeto luminotecnico, desenho, edital ou lista de materiais."],
 ]
 
 const relatedPages = [
     {
-        title: "Postes metalicos",
-        description: "Hub para escolher modelos, alturas, acabamento, fixacao e aplicacoes em areas abertas.",
+        title: "Postes metálicos",
+        description: "Hub para escolher modelos, alturas, acabamento, fixação e aplicações em áreas abertas.",
         href: "/postes-metalicos",
         icon: Zap,
     },
     {
-        title: "Postes para condominios",
-        description: "Referencia para vagas externas, acessos, portarias e areas comuns.",
+        title: "Postes para condomínios",
+        description: "Referencia para vagas externas, acessos, portarias e áreas comuns.",
         href: "/postes-para-condominios",
         icon: Building2,
     },
     {
-        title: "Postes para iluminacao publica",
-        description: "Base tecnica para areas abertas, vias, acessos e circulacao urbana.",
+        title: "Postes para iluminação pública",
+        description: "Base técnica para áreas abertas, vias, acessos e circulação urbana.",
         href: "/postes-para-iluminacao-publica",
         icon: Landmark,
     },
     {
         title: "Poste flangeado ou engastado",
-        description: "Compare fixacao, base, chumbadores e fundacao antes da proposta.",
+        description: "Compare fixação, base, chumbadores e fundação antes da proposta.",
         href: "/blog/poste-flangeado-ou-engastado",
         icon: Wrench,
     },
     {
         title: "Poste galvanizado ou pintado",
-        description: "Ajuda a decidir durabilidade, acabamento visual e manutencao.",
+        description: "Ajuda a decidir durabilidade, acabamento visual e manutenção.",
         href: "/blog/poste-galvanizado-ou-pintado",
         icon: ShieldCheck,
     },
@@ -242,87 +242,87 @@ const relatedPages = [
 
 const gallery = [
     createSeoImage("estacionamentoExternoPostesMetalicos", {
-        alt: "Postes metalicos retos para estacionamento industrial e patio amplo",
-        title: "Patios e industrias",
+        alt: "Postes metálicos retos para estacionamento industrial e pátio amplo",
+        title: "Pátios e industrias",
     }),
     createSeoImage("estacionamentoCobertoPostesRetos", {
-        alt: "Postes metalicos retos para estacionamento externo e area coberta",
+        alt: "Postes metálicos retos para estacionamento externo e área coberta",
         title: "Estacionamento coberto",
     }),
     createSeoImage("estacionamentoNoturnoPosteReto", {
-        alt: "Poste metalico reto para estacionamento externo durante a noite",
+        alt: "Poste metálico reto para estacionamento externo durante a noite",
         title: "Estacionamento noturno",
     }),
     createSeoImage("condominioEstacionamentoPosteMetalico", {
-        alt: "Poste metalico para estacionamento residencial em condominio",
-        title: "Areas residenciais",
+        alt: "Poste metálico para estacionamento residencial em condomínio",
+        title: "Áreas residenciais",
     }),
     createSeoImage("estacionamentoShoppingSingapuraPostesCurvos", {
-        alt: "Postes metalicos curvos em estacionamento comercial com vagas e paisagismo",
+        alt: "Postes metálicos curvos em estacionamento comercial com vagas e paisagismo",
         title: "Comercio e varejo",
     }),
     createSeoImage("estacionamentoOutletPremiumPostesIluminacao", {
-        alt: "Postes metalicos para estacionamento amplo de centro comercial",
+        alt: "Postes metálicos para estacionamento amplo de centro comercial",
         title: "Estacionamento amplo",
     }),
     createSeoImage("estacionamentoComercialNoturnoPostesIluminacao", {
-        alt: "Postes metalicos iluminando acesso e estacionamento comercial a noite",
+        alt: "Postes metálicos iluminando acesso e estacionamento comercial a noite",
         title: "Acesso comercial noturno",
     }),
     createSeoImage("estacionamentoHospitalarNoturnoPostesIluminacao", {
-        alt: "Postes metalicos iluminando estacionamento hospitalar durante a noite",
+        alt: "Postes metálicos iluminando estacionamento hospitalar durante a noite",
         title: "Estacionamento hospitalar",
     }),
     createSeoImage("areaExternaHospitalarPostesMetalicos", {
-        alt: "Postes metalicos em area externa hospitalar com circulacao e acesso",
+        alt: "Postes metálicos em área externa hospitalar com circulação e acesso",
         title: "Area externa hospitalar",
     }),
 ]
 
 const internalLinks = [
-    ["Postes metalicos", "/postes-metalicos"],
-    ["Postes para condominios", "/postes-para-condominios"],
+    ["Postes metálicos", "/postes-metalicos"],
+    ["Postes para condomínios", "/postes-para-condominios"],
     ["Postes para loteamentos", "/postes-para-loteamentos"],
-    ["Postes para pracas", "/postes-para-pracas"],
-    ["Postes para iluminacao publica", "/postes-para-iluminacao-publica"],
+    ["Postes para praças", "/postes-para-pracas"],
+    ["Postes para iluminação pública", "/postes-para-iluminacao-publica"],
     ["Poste teleconico", "/produtos/poste-teleconico"],
     ["Poste curvo simples", "/produtos/poste-curvo-simples"],
     ["Poste curvo duplo", "/produtos/poste-curvo-duplo"],
-    ["Poste metalico galvanizado", "/produtos/poste-metalico-galvanizado"],
-    ["Braco para luminaria publica", "/produtos/braco-para-luminaria-publica"],
-    ["Suporte para luminaria publica", "/produtos/suporte-para-luminaria-publica"],
+    ["Poste metálico galvanizado", "/produtos/poste-metalico-galvanizado"],
+    ["Braço para luminária pública", "/produtos/braco-para-luminaria-publica"],
+    ["Suporte para luminária pública", "/produtos/suporte-para-luminaria-publica"],
     ["Poste flangeado ou engastado", "/blog/poste-flangeado-ou-engastado"],
-    ["Chumbador para poste metalico", "/produtos/chumbador-para-poste-metalico"],
+    ["Chumbador para poste metálico", "/produtos/chumbador-para-poste-metalico"],
     ["Poste galvanizado ou pintado", "/blog/poste-galvanizado-ou-pintado"],
-    ["Normas para postes de iluminacao", "/blog/normas-para-postes-de-iluminacao"],
-    ["Catalogos e downloads", "/downloads"],
+    ["Normas para postes de iluminação", "/blog/normas-para-postes-de-iluminacao"],
+    ["Catálogos e downloads", "/downloads"],
 ]
 
 const faq = [
     {
         question: "A B&B fabrica postes para estacionamentos?",
         answer:
-            "Sim. A B&B fabrica postes metalicos para estacionamentos de condominios, hospitais, industrias, galpoes, centros comerciais e areas abertas, com atendimento nacional.",
+            "Sim. A B&B fabrica postes metálicos para estacionamentos de condomínios, hospitais, industrias, galpões, centros comerciais e áreas abertas, com atendimento nacional.",
     },
     {
         question: "Qual poste usar em estacionamento?",
         answer:
-            "A escolha depende da area, altura, luminaria, quantidade de vagas, circulacao de veiculos, pedestres, base, fixacao, acabamento e manutencao.",
+            "A escolha depende da área, altura, luminária, quantidade de vagas, circulação de veículos, pedestres, base, fixação, acabamento e manutenção.",
     },
     {
         question: "Poste de estacionamento deve ser flangeado?",
         answer:
-            "Depende do piso, fundacao, altura, carga e obra civil. Em areas com piso pronto, flange e chumbadores podem facilitar manutencao, mas a decisao precisa ser tecnica.",
+            "Depende do piso, fundação, altura, carga e obra civil. Em áreas com piso pronto, flange e chumbadores podem facilitar manutenção, mas a decisão precisa ser técnica.",
     },
     {
-        question: "A pagina atende so Goias?",
+        question: "A página atende só Goiás?",
         answer:
-            "Nao. Goiania e Goias comprovam origem fabril, mas a estrategia comercial e nacional para estacionamentos em diferentes regioes do Brasil.",
+            "Não. Goiânia e Goiás comprovam origem fabril, mas a estratégia comercial e nacional para estacionamentos em diferentes regiões do Brasil.",
     },
     {
-        question: "O que enviar para orcar postes para estacionamento?",
+        question: "O que enviar para orçar postes para estacionamento?",
         answer:
-            "Envie cidade, UF, tipo de estacionamento, quantidade, altura, modelo desejado, luminaria, fixacao, acabamento, prazo, fotos, planta ou memorial.",
+            "Envie cidade, UF, tipo de estacionamento, quantidade, altura, modelo desejado, luminária, fixação, acabamento, prazo, fotos, planta ou memorial.",
     },
 ]
 
@@ -341,7 +341,7 @@ function getSchema() {
         ]),
         createItemListSchema({
             id: `${pageUrl}#aplicacoes`,
-            name: "Aplicacoes de postes para estacionamentos",
+            name: "Aplicações de postes para estacionamentos",
             items: applicationCards.map((application) => ({
                 name: application.title,
                 description: application.description,
@@ -368,7 +368,7 @@ export default function PostesParaEstacionamentosPage() {
             <div className="hidden 2xl:block">
                 <FloatingWhatsApp
                     message={whatsappMessage}
-                    eventLabel="Solicitar orcamento de postes para estacionamentos"
+                    eventLabel="Solicitar orçamento de postes para estacionamentos"
                     eventSource="floating_postes_estacionamentos"
                 />
             </div>
@@ -392,32 +392,32 @@ export default function PostesParaEstacionamentosPage() {
                     <div className="max-w-4xl">
                         <div className="mb-6 inline-flex max-w-full items-center gap-3 border border-white/15 bg-white/10 px-4 py-2 text-[11px] font-black uppercase tracking-[0.2em] text-white rounded-md">
                             <Car className="size-4 shrink-0 text-accent-premium" aria-hidden="true" />
-                            Condominios, hospitais, industrias e areas comerciais
+                            Condomínios, hospitais, industrias e áreas comerciais
                         </div>
                         <h1 className="max-w-4xl text-4xl font-black uppercase leading-[0.95] text-white md:text-6xl lg:text-7xl">
                             Postes para Estacionamentos
                         </h1>
                         <p className="mt-8 max-w-3xl text-base font-medium leading-relaxed text-industrial-200 md:text-xl">
-                            Postes metalicos para estacionamentos, patios, docas, acessos e areas abertas, com suporte
-                            tecnico para modelo, altura, fixacao, acabamento e atendimento nacional.
+                            Postes metálicos para estacionamentos, pátios, docas, acessos e áreas abertas, com suporte
+                            técnico para modelo, altura, fixação, acabamento e atendimento nacional.
                         </p>
                         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                             <WhatsAppLink
                                 message={whatsappMessage}
-                                eventLabel="Solicitar orcamento de postes para estacionamentos"
+                                eventLabel="Solicitar orçamento de postes para estacionamentos"
                                 eventSource="hero_postes_estacionamentos"
                                 className="inline-flex h-14 items-center justify-center gap-3 bg-accent-premium px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-yellow-300 rounded-lg"
-                                aria-label="Solicitar orcamento de postes para estacionamentos pelo WhatsApp"
+                                aria-label="Solicitar orçamento de postes para estacionamentos pelo WhatsApp"
                             >
                                 <MessageCircle className="size-5" aria-hidden="true" />
-                                Solicitar orcamento
+                                Solicitar orçamento
                             </WhatsAppLink>
                             <Link
                                 href="/downloads"
                                 className="inline-flex h-14 items-center justify-center gap-3 border border-white/25 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-white hover:text-industrial-950 rounded-lg"
                             >
                                 <Download className="size-5" aria-hidden="true" />
-                                Baixar catalogos
+                                Baixar catálogos
                             </Link>
                         </div>
                     </div>
@@ -446,17 +446,17 @@ export default function PostesParaEstacionamentosPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
                     <div className="space-y-6">
-                        <SectionLabel>Aplicacao em estacionamentos</SectionLabel>
+                        <SectionLabel>Aplicação em estacionamentos</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Estacionamento precisa iluminar vagas, acessos e circulacao
+                            Estacionamento precisa iluminar vagas, acessos e circulação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A escolha do poste envolve altura, luminaria, area de cobertura, fluxo de veiculos,
-                            pedestres, cameras, base, fundacao, manutencao e acabamento.
+                            A escolha do poste envolve altura, luminária, área de cobertura, fluxo de veículos,
+                            pedestres, câmeras, base, fundação, manutenção e acabamento.
                         </p>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A pagina organiza o briefing para condominios, hospitais, industrias, varejo, galpoes e
-                            areas comerciais que precisam transformar uma area aberta em cotacao tecnica.
+                            A página organiza o briefing para condomínios, hospitais, industrias, varejo, galpões e
+                            áreas comerciais que precisam transformar uma área aberta em cotação técnica.
                         </p>
                     </div>
 
@@ -484,10 +484,10 @@ export default function PostesParaEstacionamentosPage() {
                     <div className="mb-12 max-w-3xl space-y-5">
                         <SectionLabel>Escolha por contexto</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Cada tipo de estacionamento muda o criterio de especificacao
+                            Cada tipo de estacionamento muda o critério de especificação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            A tabela ajuda a separar modelo, altura, fixacao e area de cobertura antes do pedido de preco.
+                            A tabela ajuda a separar modelo, altura, fixação e área de cobertura antes do pedido de preço.
                         </p>
                     </div>
 
@@ -514,10 +514,10 @@ export default function PostesParaEstacionamentosPage() {
                     <div className="mb-12 max-w-3xl space-y-5">
                         <SectionLabel>Fluxo de compra</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Como preparar uma cotacao para estacionamento
+                            Como preparar uma cotação para estacionamento
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Quanto mais clara a separacao por area, fluxo e fixacao, mais objetiva fica a proposta.
+                            Quanto mais clara a separação por área, fluxo e fixação, mais objetiva fica a proposta.
                         </p>
                     </div>
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -542,13 +542,13 @@ export default function PostesParaEstacionamentosPage() {
             <section className="bg-industrial-50 py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Dados para cotacao</SectionLabel>
+                        <SectionLabel>Dados para cotação</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
                             O que enviar para cotar postes para estacionamentos
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Se o projeto ainda nao esta fechado, fotos, planta e referencia visual ja ajudam a orientar
-                            modelos provaveis e lacunas de especificacao.
+                            Se o projeto ainda não esta fechado, fotos, planta e referencia visual já ajudam a orientar
+                            modelos prováveis e lacunas de especificação.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 bg-white rounded-2xl">
@@ -569,13 +569,13 @@ export default function PostesParaEstacionamentosPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto px-4">
                     <div className="mb-12 max-w-3xl space-y-5">
-                        <SectionLabel>Cluster tecnico</SectionLabel>
+                        <SectionLabel>Cluster técnico</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Paginas que ajudam a fechar modelo, altura e fixacao
+                            Paginas que ajudam a fechar modelo, altura e fixação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Estacionamentos conectam seguranca, circulacao, manutencao, obra civil e iluminacao. Estes
-                            caminhos mantem a especificacao dentro do cluster certo.
+                            Estacionamentos conectam segurança, circulação, manutenção, obra civil e iluminação. Estes
+                            caminhos mantem a especificação dentro do cluster certo.
                         </p>
                     </div>
                     <div className="grid gap-4 md:grid-cols-4">
@@ -593,7 +593,7 @@ export default function PostesParaEstacionamentosPage() {
                                     </h3>
                                     <p className="mt-3 text-sm leading-relaxed text-industrial-600">{item.description}</p>
                                     <span className="mt-5 inline-flex items-center gap-2 text-[11px] font-black uppercase tracking-widest text-industrial-500 group-hover:text-industrial-950">
-                                        Ver pagina
+                                        Ver página
                                         <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                                     </span>
                                 </Link>
@@ -608,11 +608,11 @@ export default function PostesParaEstacionamentosPage() {
                     <div className="mb-12 max-w-3xl space-y-5">
                         <SectionLabel>Galeria indexavel</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Referencias visuais para patios, vagas e acessos
+                            Referencias visuais para pátios, vagas e acessos
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Imagens por contexto reduzem ambiguidade entre estacionamento aberto, patio industrial,
-                            area hospitalar e circulacao residencial.
+                            Imagens por contexto reduzem ambiguidade entre estacionamento aberto, pátio industrial,
+                            área hospitalar e circulação residencial.
                         </p>
                     </div>
                     <div className="grid gap-5 md:grid-cols-4">
@@ -645,8 +645,8 @@ export default function PostesParaEstacionamentosPage() {
                             Caminhos relacionados para compradores de estacionamentos
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            A pagina de estacionamentos distribui autoridade para aplicacao, fabricante, produto,
-                            acabamento, fixacao e catalogos.
+                            A página de estacionamentos distribui autoridade para aplicação, fabricante, produto,
+                            acabamento, fixação e catálogos.
                         </p>
                     </div>
                     <div className="grid gap-3 sm:grid-cols-2">
@@ -672,7 +672,7 @@ export default function PostesParaEstacionamentosPage() {
                             Duvidas comuns antes de cotar postes para estacionamentos
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Respostas para transformar uma demanda de obra, manutencao ou ampliacao em briefing tecnico.
+                            Respostas para transformar uma demanda de obra, manutenção ou ampliação em briefing técnico.
                         </p>
                     </div>
                     <div className="space-y-4">
@@ -693,11 +693,11 @@ export default function PostesParaEstacionamentosPage() {
                 <div className="container mx-auto grid gap-8 px-4 lg:grid-cols-[1fr_auto] lg:items-center">
                     <div>
                         <h2 className="text-3xl font-black uppercase leading-tight text-industrial-950 md:text-5xl">
-                            Envie a area ou o projeto do estacionamento
+                            Envie a área ou o projeto do estacionamento
                         </h2>
                         <p className="mt-4 max-w-3xl text-base font-bold leading-relaxed text-industrial-800">
-                            Informe cidade, tipo de estacionamento, quantidade, altura, luminaria, fixacao, acabamento e
-                            prazo. A B&B ajuda a organizar o orcamento tecnico.
+                            Informe cidade, tipo de estacionamento, quantidade, altura, luminária, fixação, acabamento e
+                            prazo. A B&B ajuda a organizar o orçamento técnico.
                         </p>
                     </div>
                     <div className="flex flex-col gap-4 sm:flex-row lg:flex-col">
@@ -716,7 +716,7 @@ export default function PostesParaEstacionamentosPage() {
                             className="inline-flex h-14 items-center justify-center gap-3 border-2 border-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-white rounded-lg"
                         >
                             <FileText className="size-5" aria-hidden="true" />
-                            Ver catalogos
+                            Ver catálogos
                         </Link>
                     </div>
                 </div>
@@ -726,7 +726,7 @@ export default function PostesParaEstacionamentosPage() {
                 <div className="container mx-auto grid gap-4 px-4 md:grid-cols-3">
                     <Link href="/postes-metalicos" className="flex items-center gap-4 border border-industrial-200 p-5 hover:border-industrial-950 rounded-lg">
                         <Zap className="size-6 text-accent-dark" aria-hidden="true" />
-                        <span className="text-sm font-black uppercase tracking-widest">Comparar postes metalicos</span>
+                        <span className="text-sm font-black uppercase tracking-widest">Comparar postes metálicos</span>
                     </Link>
                     <Link href="/produtos/poste-teleconico" className="flex items-center gap-4 border border-industrial-200 p-5 hover:border-industrial-950 rounded-lg">
                         <Zap className="size-6 text-accent-dark" aria-hidden="true" />
