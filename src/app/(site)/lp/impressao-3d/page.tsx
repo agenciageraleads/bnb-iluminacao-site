@@ -66,7 +66,7 @@ const GALERIA = [
 
 const FAQ = [
     { q: "Quanto custa?", a: "Depende do tamanho, do tempo de máquina e do material. Mande a foto ou o arquivo pelo WhatsApp e você recebe o orçamento com o valor e o prazo antes de qualquer produção." },
-    { q: "Preciso ter o arquivo 3D?", a: "Não. Uma foto da peça com as medidas principais (de preferência com uma régua ou paquímetro na foto) já serve para avaliar. Se a peça precisar ser desenhada, isso entra no orçamento." },
+    { q: "Preciso ter o arquivo 3D?", a: "Não. Uma foto da peça com as medidas principais (de preferência com uma régua ou paquímetro na foto) já serve para avaliar. Se a peça precisar ser desenhada, a gente faz a modelagem e ela entra no orçamento." },
     { q: "Vocês vendem filamento ou impressora?", a: "Não. Não vendemos impressora 3D, filamento, resina, peças de impressora nem consumíveis. Fazemos apenas impressões 3D personalizadas sob encomenda." },
     { q: "Qual o tamanho máximo?", a: "256 x 256 x 256 mm por peça. Peça maior só é feita dividida em partes e montada, quando o desenho permite." },
     { q: "Quais materiais?", a: "PLA, para peças gerais, decoração e protótipos, e PETG, quando a peça pede mais resistência. Não fazemos resina nem metal." },
@@ -211,6 +211,66 @@ export default function Impressao3DLP() {
                         <p className="text-industrial-500 text-sm leading-relaxed">
                             O mesmo cuidado vale para a sua peça, seja um mascote, uma maquete ou a tampa que ninguém vende mais.
                         </p>
+                    </div>
+                </div>
+            </section>
+
+            {/* Modelagem a partir da foto */}
+            <section className="py-20 bg-white" aria-labelledby="modelagem-3d">
+                <div className="container mx-auto px-4 max-w-6xl">
+                    <Titulo id="modelagem-3d" sub="Não precisa ter o arquivo 3D. Com fotos e medidas da peça, a gente desenha o modelo, mostra para você e só depois imprime.">
+                        Modelagem a partir da foto
+                    </Titulo>
+                    <div className="grid lg:grid-cols-5 gap-10 items-center">
+                        <div className="lg:col-span-3">
+                            <figure className="relative">
+                                <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-xl ring-1 ring-industrial-200">
+                                    <Image
+                                        src={`${IMG}/modelagem-capa-guidao.jpg`}
+                                        alt="Modelo 3D da capa de guidão de moto Road Glide 2024, desenhado a partir de fotos"
+                                        fill
+                                        sizes="(min-width: 1024px) 680px, 100vw"
+                                        className="object-cover"
+                                    />
+                                </div>
+                                <span className="absolute top-4 left-4 bg-accent-premium text-black text-[10px] font-black uppercase tracking-widest px-3 py-1.5 rounded-md">
+                                    Modelado na B&amp;B 3D
+                                </span>
+                            </figure>
+                            <div className="grid grid-cols-2 gap-4 mt-4">
+                                {[
+                                    { src: "modelagem-capa-metades.jpg", alt: "As duas metades do modelo 3D da capa de guidão, separadas como na peça original" },
+                                    { src: "modelagem-capa-dentro.jpg", alt: "Lado de dentro do modelo 3D da capa de guidão, com encaixes e pinos" },
+                                ].map((m) => (
+                                    <div key={m.src} className="relative aspect-[4/3] rounded-xl overflow-hidden ring-1 ring-industrial-200">
+                                        <Image src={`${IMG}/${m.src}`} alt={m.alt} fill sizes="(min-width: 1024px) 330px, 50vw" className="object-cover" />
+                                    </div>
+                                ))}
+                            </div>
+                            <p className="text-[11px] text-industrial-400 mt-3">Imagens do modelo 3D, antes da impressão.</p>
+                        </div>
+                        <div className="lg:col-span-2">
+                            <h3 className="font-black text-industrial-950 uppercase mb-3">Capa de guidão de moto Road Glide 2024</h3>
+                            <p className="text-industrial-600 font-medium leading-relaxed mb-6">
+                                O cliente não tinha a peça nem o desenho. Modelamos só a partir de fotos: duas metades como a original, com encaixes e furação.
+                            </p>
+                            <ol className="space-y-4 mb-6">
+                                {[
+                                    { n: "1", t: "Você manda fotos e medidas", d: "Várias fotos da peça, de ângulos diferentes, com uma régua ou objeto de medida conhecida." },
+                                    { n: "2", t: "A gente desenha o modelo 3D", d: "Você vê o modelo antes de imprimir e pede ajuste se precisar." },
+                                    { n: "3", t: "Aprovado, a peça é impressa", d: "Em PLA ou PETG, com a medida conferida antes da entrega." },
+                                ].map((s) => (
+                                    <li key={s.n} className="flex gap-4">
+                                        <span className="shrink-0 size-8 bg-industrial-950 text-white rounded-lg flex items-center justify-center text-sm font-black">{s.n}</span>
+                                        <div>
+                                            <p className="font-black text-industrial-950 uppercase text-sm">{s.t}</p>
+                                            <p className="text-industrial-500 text-sm leading-relaxed">{s.d}</p>
+                                        </div>
+                                    </li>
+                                ))}
+                            </ol>
+                            <p className="text-industrial-500 text-sm leading-relaxed">A modelagem entra no mesmo orçamento da impressão.</p>
+                        </div>
                     </div>
                 </div>
             </section>
