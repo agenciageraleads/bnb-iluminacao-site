@@ -46,7 +46,7 @@ function AvisoSoEncomenda({ className = "" }: { className?: string }) {
 function Titulo({ id, children, sub, escuro = false }: { id: string; children: React.ReactNode; sub?: string; escuro?: boolean }) {
     return (
         <div className="text-center mb-14">
-            <h2 id={id} className={`text-3xl md:text-4xl font-black uppercase tracking-tight mb-4 ${escuro ? "text-white" : "text-industrial-950"}`}>
+            <h2 id={id} className={`scroll-mt-28 text-3xl md:text-4xl font-black uppercase tracking-tight mb-4 ${escuro ? "text-white" : "text-industrial-950"}`}>
                 {children}
             </h2>
             <div className="w-24 h-1 bg-accent-premium mx-auto" />
@@ -201,7 +201,7 @@ export default function Impressao3DLP() {
                         </span>
                     </figure>
                     <div className="lg:col-span-2 text-center lg:text-left">
-                        <h2 id="feito-aqui-3d" className="text-3xl md:text-4xl font-black text-industrial-950 uppercase tracking-tight mb-4">
+                        <h2 id="feito-aqui-3d" className="scroll-mt-28 text-3xl md:text-4xl font-black text-industrial-950 uppercase tracking-tight mb-4">
                             Detalhe que aparece
                         </h2>
                         <div className="w-24 h-1 bg-accent-premium mx-auto lg:mx-0 mb-6" />
@@ -291,7 +291,7 @@ export default function Impressao3DLP() {
             {/* Retirada */}
             <section className="py-12 bg-white" aria-labelledby="retirada-3d">
                 <div className="container mx-auto px-4 max-w-3xl text-center">
-                    <h2 id="retirada-3d" className="text-sm font-black text-industrial-950 uppercase tracking-widest mb-3">Retirada na fábrica</h2>
+                    <h2 id="retirada-3d" className="scroll-mt-28 text-sm font-black text-industrial-950 uppercase tracking-widest mb-3">Retirada na fábrica</h2>
                     <address className="not-italic text-industrial-600 font-medium">
                         Rua CV-10, 204, Qd 26 Lt 02, Residencial Center Ville<br />
                         Goiânia-GO · CEP 74369-035
@@ -302,7 +302,7 @@ export default function Impressao3DLP() {
             {/* CTA Final */}
             <section className="py-20 md:py-28 bg-industrial-950 relative overflow-hidden" aria-labelledby="cta-3d">
                 <div className="container mx-auto px-4 text-center space-y-8 relative z-10">
-                    <h2 id="cta-3d" className="text-4xl md:text-6xl font-black text-white uppercase leading-none tracking-tighter">
+                    <h2 id="cta-3d" className="scroll-mt-28 text-4xl md:text-6xl font-black text-white uppercase leading-none tracking-tighter">
                         TEM UMA PEÇA<br />
                         <span className="text-accent-premium">PARA IMPRIMIR?</span>
                     </h2>
