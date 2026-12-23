@@ -7,7 +7,7 @@ import Image from "next/image"
 
 export const metadata = {
     title: "Corte a Laser Industrial em Goiânia",
-    description: "Corte a laser de fibra em chapas e tubos de aço para construtoras, metalúrgicas e indústrias, em Goiânia-GO. A partir de 10 peças por pedido, ou demanda programada e recorrente.",
+    description: "Corte a laser de fibra de 3 kW em chapas e tubos de aço para construtoras, metalúrgicas e indústrias, em Goiânia-GO. A partir de 10 peças por pedido, ou demanda programada e recorrente.",
 }
 
 const WA_MSG = "Olá, preciso de orçamento para corte a laser industrial."
@@ -56,7 +56,7 @@ export default async function CorteLaserLP() {
                                 <span className="text-accent-premium">Industrial</span>
                             </h1>
                             <p className="text-industrial-500 text-lg font-medium leading-relaxed mb-8 max-w-lg mx-auto lg:mx-0">
-                                Laser de fibra para corte e furação em chapas e tubos de aço, com mesa de 3×1,5 m. Peças sem rebarba, com medida repetível, prontas para dobra ou solda.
+                                Laser de fibra de 3 kW para corte e furação em chapas e tubos de aço, com mesa de 3×1,5 m. Peças sem rebarba, com medida repetível, prontas para dobra ou solda.
                             </p>
                             <p className="inline-flex items-center gap-2 px-3 py-2 bg-industrial-50 border border-industrial-200 text-industrial-800 text-xs font-bold rounded-md mb-8">
                                 Lote mínimo: 10 peças por pedido, ou demanda programada e recorrente.
@@ -68,7 +68,7 @@ export default async function CorteLaserLP() {
                             {/* Stats técnicos */}
                             <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-xl mx-auto lg:mx-0 mb-10">
                                 {[
-                                    { value: "Fibra", label: "Tipo de laser" },
+                                    { value: "Fibra 3 kW", label: "Tipo de laser" },
                                     { value: "3×1,5m", label: "Área de mesa" },
                                     { value: "Chapa e tubo", label: "Formatos" },
                                     { value: "Sem rebarba", label: "Acabamento do corte" },
@@ -112,7 +112,7 @@ export default async function CorteLaserLP() {
                     <div className="container mx-auto px-4">
                         <p className="text-accent-premium text-[11px] font-bold uppercase tracking-widest mb-3">Equipamento próprio em Goiânia-GO</p>
                         <h2 className="text-3xl md:text-5xl font-black text-white uppercase leading-none tracking-tighter max-w-xl">
-                            Laser de fibra<br />para chapas e tubos<br />mesa de 3×1,5 m
+                            Laser de fibra 3 kW<br />para chapas e tubos<br />mesa de 3×1,5 m
                         </h2>
                         <p className="text-white/70 text-sm mt-4 max-w-sm font-medium">
                             Corte sem rebarba, com medida repetível, pronto para dobra ou solda.
