@@ -1,7 +1,8 @@
 import type { Metadata } from "next"
+import Image from "next/image"
 import { ArrowDown, Package, Ruler, ShieldCheck, Truck } from "lucide-react"
 import { PRODUTOS, reais } from "@/lib/loja3d/catalogo"
-import { ConfiguradorKimono, Complementos, Previa } from "./ConfiguradorKimono"
+import { ConfiguradorKimono, Complementos } from "./ConfiguradorKimono"
 
 export const metadata: Metadata = {
     title: "Kimono em miniatura com nome | B&B 3D",
@@ -19,11 +20,10 @@ const PARA_QUEM = [
     { quem: "Professor", ocasiao: "Para o aluno que subiu no pódio ou chegou à faixa preta." },
 ]
 
-// Altura da peça impressa (Fantoy_Lab + base). Vazio até medir a peça real: a pergunta some da página.
-const ALTURA = ""
 
 const FAQ = [
-    ...(ALTURA ? [{ q: "Qual o tamanho?", a: `${ALTURA} de altura com a base. Cabe na estante, na mesa do escritório ou no balcão da academia.` }] : []),
+    // Medida do arquivo de impressão montado: 176 x 130 mm. Conferir com a peça real.
+    { q: "Qual o tamanho?", a: "Cerca de 17,5 cm de altura com a base e 13 cm de largura de manga a manga. Cabe na estante, na mesa do escritório ou no balcão da academia." },
     { q: "De que é feito?", a: "Plástico PLA, impresso em 3D camada por camada na fábrica da B&B, em Goiânia. A peça é leve e rígida; é decoração, não brinquedo para criança pequena." },
     { q: "Qual o prazo?", a: "Até 3 dias úteis para produzir quando as cores estão em estoque, ou até 7 quando a cor da faixa é comprada para o seu pedido. O prazo do frete soma depois. Tudo aparece no carrinho antes de pagar." },
     { q: "Como recebo?", a: "Enviamos para todo o Brasil, com o código de rastreio pelo WhatsApp. Em Goiânia você também pode retirar na fábrica, sem frete." },
@@ -46,19 +46,19 @@ export default function KimonoPage() {
                             Tem conquista que merece ficar <span className="bg-accent-premium px-2 box-decoration-clone">na estante</span>
                         </h1>
                         <p className="text-industrial-500 text-lg font-medium leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
-                            A primeira faixa, a troca de graduação, o primeiro pódio. Um kimono em miniatura, com a faixa daquele dia e o nome de quem chegou lá. E um expositor para guardar cada faixa da jornada, da branca à preta.
+                            A primeira faixa, a troca de graduação, o primeiro pódio. Um kimono em miniatura, com a faixa daquele dia e o nome de quem chegou lá. E um expositor para guardar cada faixa da jornada.
                         </p>
                         <a href="#montar" className="inline-flex items-center justify-center gap-3 bg-industrial-950 text-white hover:bg-industrial-800 font-black h-14 px-10 uppercase tracking-widest rounded-lg">
                             Montar o meu <ArrowDown className="size-5" aria-hidden="true" />
                         </a>
                         <p className="text-sm text-industrial-500 mt-4">A partir de {reais(PRODUTOS["kit-kimono"].centavos)} · Pix ou cartão · envio para todo o Brasil</p>
                     </div>
-                    <figure className="relative mx-auto w-full max-w-sm">
-                        <div className="rounded-2xl bg-industrial-50 ring-1 ring-industrial-200 shadow-2xl p-8">
-                            <Previa kimono="branco" faixa="preto" nome="Davi" />
+                    <figure className="mx-auto w-full max-w-md">
+                        <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
+                            <Image src="/3d/kimono/topo.webp" alt="Busto de kimono branco em miniatura com faixa preta, sobre base preta com frisos dourados e plaquinha com o nome João" fill priority sizes="(min-width: 1024px) 448px, 100vw" className="object-cover" />
                         </div>
-                        {/* Trocar pela foto da peça real impressa antes de abrir a loja. */}
-                        <figcaption className="text-center text-xs text-industrial-500 mt-3">Ilustração. Foto da peça impressa em breve.</figcaption>
+                        {/* Trocar pela foto da peça real impressa assim que ela existir. */}
+                        <figcaption className="text-center text-xs text-industrial-500 mt-3">Imagem simulada a partir do arquivo de impressão. Planta e livros não acompanham.</figcaption>
                     </figure>
                 </div>
             </section>
