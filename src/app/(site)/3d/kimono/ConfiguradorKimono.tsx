@@ -9,22 +9,31 @@ import {
 } from "@/lib/loja3d/catalogo"
 import { useCarrinho } from "../CarrinhoProvider"
 
-// Prévia só das cores escolhidas (desenho simples, não é foto da peça).
-function Previa({ kimono, faixa, nome }: { kimono: Cor; faixa: Cor; nome: string }) {
+// Prévia só das cores escolhidas: desenho simples do busto da coleção (não é foto da peça).
+export function Previa({ kimono, faixa, nome }: { kimono: Cor; faixa: Cor; nome: string }) {
     const k = HEX[kimono], f = HEX[faixa]
-    const contorno = kimono === "branco" ? "#C9C9C4" : "#00000033"
+    const contorno = kimono === "branco" ? "#C9C9C4" : "#00000040"
+    const linhaFaixa = faixa === "preto" ? "#3A3A3A" : "#00000030"
     return (
-        <svg viewBox="0 0 200 250" role="img" aria-label={`Prévia: kimono ${kimono}, faixa ${nomeCorFaixa(faixa)}`} className="w-full h-auto">
-            <ellipse cx="100" cy="236" rx="80" ry="6" fill="#00000014" />
-            <path d="M58 40 L100 52 L142 40 L178 92 L156 106 L140 84 L140 140 L60 140 L60 84 L44 106 L22 92 Z" fill={k} stroke={contorno} strokeWidth="1.5" strokeLinejoin="round" />
-            <path d="M84 44 L100 96 L116 44" fill="none" stroke={contorno} strokeWidth="3" />
-            <path d="M64 140 L136 140 L132 200 L106 200 L100 158 L94 200 L68 200 Z" fill={k} stroke={contorno} strokeWidth="1.5" strokeLinejoin="round" />
-            <rect x="58" y="128" width="84" height="13" rx="3" fill={f} stroke="#00000030" />
-            <path d="M96 140 L86 170 L94 172 L100 146 L106 172 L114 170 L104 140 Z" fill={f} stroke="#00000030" />
-            <rect x="40" y="202" width="120" height="30" rx="5" fill="#1A1A1A" />
-            <text x="100" y="222" textAnchor="middle" fontSize="13" fontWeight="800" fill="#F4F4F2" fontFamily="system-ui, sans-serif">
-                {nome || "SEU NOME"}
-            </text>
+        <svg viewBox="0 0 200 250" role="img" aria-label={`Prévia: kimono ${kimono}, faixa ${nomeCorFaixa(faixa)}${nome ? `, nome ${nome}` : ""}`} className="w-full h-auto">
+            <ellipse cx="100" cy="238" rx="78" ry="6" fill="#00000014" />
+            {/* suporte e base octogonal com frisos dourados */}
+            <rect x="91" y="138" width="18" height="46" fill="#1A1A1A" />
+            <path d="M66 184 H134 L140 196 H60 Z" fill="#1A1A1A" />
+            <rect x="60" y="196" width="80" height="3" fill="#C9A227" />
+            <path d="M52 199 H148 L154 232 H46 Z" fill="#1A1A1A" />
+            <rect x="48" y="203" width="104" height="2.5" fill="#C9A227" />
+            <rect x="62" y="210" width="76" height="17" rx="2.5" fill="#111" stroke="#3A3A3A" />
+            <text x="100" y="222.5" textAnchor="middle" fontSize="11" fontWeight="800" fill="#F4F4F2" fontFamily="system-ui, sans-serif">{nome || "SEU NOME"}</text>
+            {/* paletó (busto) */}
+            <path d="M72 34 Q100 26 128 34 L158 52 Q170 62 168 96 L150 100 L144 74 L142 138 L58 138 L56 74 L50 100 L32 96 Q30 62 42 52 Z" fill={k} stroke={contorno} strokeWidth="1.5" strokeLinejoin="round" />
+            <path d="M80 34 L104 104 L112 100 L92 33 Z" fill={k} stroke={contorno} strokeWidth="1.5" strokeLinejoin="round" />
+            <path d="M120 34 L98 110" fill="none" stroke={contorno} strokeWidth="1.5" />
+            <path d="M124 36 L104 96" fill="none" stroke={contorno} strokeWidth="1" />
+            {/* faixa com nó e pontas */}
+            <rect x="56" y="122" width="88" height="14" rx="3" fill={f} stroke={linhaFaixa} />
+            <path d="M96 134 L84 166 L93 168 L100 140 L107 168 L116 166 L104 134 Z" fill={f} stroke={linhaFaixa} />
+            <rect x="92" y="120" width="16" height="18" rx="3" fill={f} stroke={linhaFaixa} />
         </svg>
     )
 }
@@ -87,7 +96,7 @@ export function ConfiguradorKimono() {
         <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1.2fr)] gap-10 items-start">
             <div className="lg:sticky lg:top-24 bg-industrial-50 rounded-2xl p-8 border border-industrial-200">
                 <Previa kimono={corKimono} faixa={faixa} nome={n.ok ? n.nome : ""} />
-                <p className="text-center text-xs text-industrial-500 mt-4">Prévia das cores. A peça impressa tem dobras, gola e nó da faixa em relevo.</p>
+                <p className="text-center text-xs text-industrial-500 mt-4">Prévia das cores. A peça impressa é um busto do kimono com dobras, gola e nó da faixa em relevo, numa base preta com frisos dourados.</p>
             </div>
 
             <div className="space-y-8">
@@ -142,7 +151,7 @@ export function ConfiguradorKimono() {
                     <div className="flex items-baseline justify-between gap-4">
                         <div>
                             <p className="font-black uppercase tracking-tight">{PRODUTOS["kit-kimono"].nome}</p>
-                            <p className="text-sm text-industrial-500">Kimono + faixa + base com o nome</p>
+                            <p className="text-sm text-industrial-500">Busto do kimono + faixa + base com o nome</p>
                         </div>
                         <p className="text-3xl font-black whitespace-nowrap">{reais(PRODUTOS["kit-kimono"].centavos)}</p>
                     </div>
@@ -180,7 +189,7 @@ export function Complementos() {
         <div className="grid md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-industrial-200 p-6 flex flex-col">
                 <p className="font-black uppercase tracking-tight">{PRODUTOS["expositor-faixas"].nome}</p>
-                <p className="text-sm text-industrial-500 mt-2 flex-1">Para pendurar as faixas que já passaram pela cintura. Cada graduação ganha um lugar na parede.</p>
+                <p className="text-sm text-industrial-500 mt-2 flex-1">Um portal japonês em miniatura para empilhar as faixas, da branca à preta. Cada graduação ganha o seu lugar ao lado do kimono.</p>
                 <div className="flex items-center justify-between mt-6">
                     <p className="text-2xl font-black">{reais(PRODUTOS["expositor-faixas"].centavos)}</p>
                     <button type="button" onClick={() => { adicionar({ produto: "expositor-faixas", quantidade: 1 }); setOk("expositor") }}
@@ -191,7 +200,7 @@ export function Complementos() {
             </div>
             <div className="rounded-2xl border border-industrial-200 p-6 flex flex-col">
                 <p className="font-black uppercase tracking-tight">Trocou de faixa? Compre só a nova</p>
-                <p className="text-sm text-industrial-500 mt-2">A faixa encaixa no kimono que você já tem.</p>
+                <p className="text-sm text-industrial-500 mt-2">Para o expositor ou para trocar no kimono que você já tem.</p>
                 <div className="flex flex-wrap gap-2 mt-4">
                     {(Object.keys(ARTES) as Arte[]).map(a => (
                         <Opcao key={a} ativo={arte === a} onClick={() => { setArte(a); if (!FAIXAS[a].includes(faixa)) setFaixa(FAIXAS[a][0]); setOk("") }}>

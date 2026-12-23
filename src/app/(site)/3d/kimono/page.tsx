@@ -1,8 +1,7 @@
 import type { Metadata } from "next"
-import Image from "next/image"
 import { ArrowDown, Package, Ruler, ShieldCheck, Truck } from "lucide-react"
 import { PRODUTOS, reais } from "@/lib/loja3d/catalogo"
-import { ConfiguradorKimono, Complementos } from "./ConfiguradorKimono"
+import { ConfiguradorKimono, Complementos, Previa } from "./ConfiguradorKimono"
 
 export const metadata: Metadata = {
     title: "Kimono em miniatura com nome | B&B 3D",
@@ -13,45 +12,18 @@ export const metadata: Metadata = {
     robots: { index: false, follow: false },
 }
 
-// Histórias na fórmula da Pixar (Era uma vez / Todo dia / Até que um dia / Por causa disso / E por causa disso / Até que, finalmente).
-const HISTORIAS = [
-    {
-        para: "Da mãe para o filho",
-        texto: [
-            "Era uma vez um menino de 7 anos que amarrava a faixa branca sozinho no vestiário.",
-            "Todo treino, ele caía e levantava.",
-            "Até que um dia o professor chamou o nome dele na frente da turma: faixa cinza.",
-            "Por causa disso, ele dormiu de kimono naquela noite.",
-            "E por causa disso, a mãe quis guardar aquele dia para sempre.",
-            "Até que, finalmente, o kimono em miniatura, com o nome dele e a faixa nova, foi parar na estante do quarto.",
-        ],
-    },
-    {
-        para: "Dela para ele",
-        texto: [
-            "Era uma vez um rapaz que treinava jiu-jitsu toda noite, depois do trabalho.",
-            "Todo treino, ela ouvia no caminho de casa a finalização que quase tinha saído.",
-            "Até que um dia ele chegou calado, com a faixa azul na mão.",
-            "Por causa disso, ela ouviu a mesma história três vezes naquela noite.",
-            "E por causa disso, quis que aquele dia tivesse um lugar na casa dos dois.",
-            "Até que, finalmente, o kimono em miniatura, com a faixa azul e o nome dele, ficou na estante da sala.",
-        ],
-    },
-    {
-        para: "Do professor para a aluna",
-        texto: [
-            "Era uma vez uma aluna que chegou na academia sem saber cair.",
-            "Todo sábado, o professor ficava depois da aula corrigindo o mesmo rolamento.",
-            "Até que um dia ela subiu no pódio do estadual.",
-            "Por causa disso, a academia inteira gritou o nome dela.",
-            "E por causa disso, o professor quis dar algo que ela guardasse mais do que a medalha.",
-            "Até que, finalmente, ela recebeu o kimono em miniatura com o próprio nome, das mãos de quem ensinou ela a cair.",
-        ],
-    },
+// Para quem é o presente. As histórias completas ficam só nos vídeos dos anúncios (Lucas, 23/12/2026).
+const PARA_QUEM = [
+    { quem: "Mãe e pai", ocasiao: "Para o filho que começou no tatame ou trocou de faixa." },
+    { quem: "Namorada e namorado", ocasiao: "Para quem treina toda noite e acabou de ser graduado." },
+    { quem: "Professor", ocasiao: "Para o aluno que subiu no pódio ou chegou à faixa preta." },
 ]
 
+// Altura da peça impressa (Fantoy_Lab + base). Vazio até medir a peça real: a pergunta some da página.
+const ALTURA = ""
+
 const FAQ = [
-    { q: "Qual o tamanho?", a: "Cerca de 14 cm de altura com a base. Cabe na estante, na mesa do escritório ou no balcão da academia." },
+    ...(ALTURA ? [{ q: "Qual o tamanho?", a: `${ALTURA} de altura com a base. Cabe na estante, na mesa do escritório ou no balcão da academia.` }] : []),
     { q: "De que é feito?", a: "Plástico PLA, impresso em 3D camada por camada na fábrica da B&B, em Goiânia. A peça é leve e rígida; é decoração, não brinquedo para criança pequena." },
     { q: "Qual o prazo?", a: "Até 3 dias úteis para produzir quando as cores estão em estoque, ou até 7 quando a cor da faixa é comprada para o seu pedido. O prazo do frete soma depois. Tudo aparece no carrinho antes de pagar." },
     { q: "Como recebo?", a: "Enviamos para todo o Brasil, com o código de rastreio pelo WhatsApp. Em Goiânia você também pode retirar na fábrica, sem frete." },
@@ -74,36 +46,34 @@ export default function KimonoPage() {
                             Tem conquista que merece ficar <span className="bg-accent-premium px-2 box-decoration-clone">na estante</span>
                         </h1>
                         <p className="text-industrial-500 text-lg font-medium leading-relaxed mb-8 max-w-xl mx-auto lg:mx-0">
-                            A primeira faixa, a troca de graduação, o primeiro pódio. Um kimono em miniatura, com a faixa daquele dia e o nome de quem chegou lá.
+                            A primeira faixa, a troca de graduação, o primeiro pódio. Um kimono em miniatura, com a faixa daquele dia e o nome de quem chegou lá. E um expositor para guardar cada faixa da jornada, da branca à preta.
                         </p>
                         <a href="#montar" className="inline-flex items-center justify-center gap-3 bg-industrial-950 text-white hover:bg-industrial-800 font-black h-14 px-10 uppercase tracking-widest rounded-lg">
                             Montar o meu <ArrowDown className="size-5" aria-hidden="true" />
                         </a>
                         <p className="text-sm text-industrial-500 mt-4">A partir de {reais(PRODUTOS["kit-kimono"].centavos)} · Pix ou cartão · envio para todo o Brasil</p>
                     </div>
-                    <div className="relative mx-auto w-full max-w-sm">
-                        <div className="relative aspect-[61/99] rounded-2xl overflow-hidden bg-industrial-100 ring-1 ring-industrial-200 shadow-2xl">
-                            <Image src="/3d/kimono/kimono-render-provisorio.jpg" alt="Kimono branco em miniatura com faixa preta e base com nome" fill priority sizes="(min-width: 1024px) 384px, 90vw" className="object-cover" />
+                    <figure className="relative mx-auto w-full max-w-sm">
+                        <div className="rounded-2xl bg-industrial-50 ring-1 ring-industrial-200 shadow-2xl p-8">
+                            <Previa kimono="branco" faixa="preto" nome="Davi" />
                         </div>
-                    </div>
+                        {/* Trocar pela foto da peça real impressa antes de abrir a loja. */}
+                        <figcaption className="text-center text-xs text-industrial-500 mt-3">Ilustração. Foto da peça impressa em breve.</figcaption>
+                    </figure>
                 </div>
             </section>
 
-            {/* Histórias */}
-            <section className="py-16 md:py-24 bg-industrial-950 text-white" aria-labelledby="historias">
+            {/* Para quem */}
+            <section className="py-16 bg-industrial-950 text-white" aria-labelledby="para-quem">
                 <div className="container mx-auto px-4 max-w-6xl">
-                    <h2 id="historias" className="text-3xl md:text-4xl font-black uppercase tracking-tight text-center mb-4">Cada faixa tem uma história</h2>
-                    <div className="w-24 h-1 bg-accent-premium mx-auto mb-14" />
+                    <h2 id="para-quem" className="text-3xl md:text-4xl font-black uppercase tracking-tight text-center mb-4">Um presente que fica</h2>
+                    <div className="w-24 h-1 bg-accent-premium mx-auto mb-12" />
                     <div className="grid md:grid-cols-3 gap-6">
-                        {HISTORIAS.map(h => (
-                            <article key={h.para} className="bg-industrial-900 rounded-2xl p-7 border border-industrial-800">
-                                <p className="text-accent-premium text-[11px] font-black uppercase tracking-widest mb-5">{h.para}</p>
-                                <div className="space-y-3 text-industrial-200 leading-relaxed">
-                                    {h.texto.map((frase, i) => (
-                                        <p key={i} className={i === h.texto.length - 1 ? "text-white font-bold" : ""}>{frase}</p>
-                                    ))}
-                                </div>
-                            </article>
+                        {PARA_QUEM.map(p => (
+                            <div key={p.quem} className="bg-industrial-900 rounded-2xl p-7 border border-industrial-800">
+                                <p className="text-accent-premium text-[11px] font-black uppercase tracking-widest mb-3">{p.quem}</p>
+                                <p className="text-industrial-100 leading-relaxed">{p.ocasiao}</p>
+                            </div>
                         ))}
                     </div>
                 </div>
@@ -133,7 +103,7 @@ export default function KimonoPage() {
             <section className="py-14 border-y border-industrial-200">
                 <div className="container mx-auto px-4 max-w-6xl grid sm:grid-cols-2 lg:grid-cols-4 gap-6 text-sm">
                     {[
-                        { i: Ruler, t: "Cerca de 14 cm", d: "Com a base e o nome em relevo." },
+                        { i: Ruler, t: "Nome na base", d: "Até 12 caracteres, em relevo." },
                         { i: Package, t: "Embalado para viagem", d: "Caixa com proteção para peça impressa." },
                         { i: Truck, t: "Todo o Brasil", d: "Ou retirada na fábrica em Goiânia." },
                         { i: ShieldCheck, t: "Chegou quebrado?", d: "Foto em até 7 dias e imprimimos de novo." },
