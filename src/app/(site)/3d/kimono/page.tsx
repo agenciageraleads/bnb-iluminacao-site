@@ -55,7 +55,7 @@ export default function KimonoPage() {
                     </div>
                     <figure className="mx-auto w-full max-w-md">
                         <div className="relative aspect-[4/5] rounded-2xl overflow-hidden shadow-2xl">
-                            <Image src="/3d/kimono/topo.webp" alt="Busto de kimono branco em miniatura com faixa preta, sobre base preta com frisos dourados e plaquinha com o nome João" fill priority sizes="(min-width: 1024px) 448px, 100vw" className="object-cover" />
+                            <Image src="/3d/kimono/topo.webp" alt="Busto de kimono branco em miniatura com faixa preta, sobre base preta com plaquinha dourada e o nome João" fill priority sizes="(min-width: 1024px) 448px, 100vw" className="object-cover" />
                         </div>
                         {/* Trocar pela foto da peça real impressa assim que ela existir. */}
                         <figcaption className="text-center text-xs text-industrial-500 mt-3">Imagem simulada a partir do arquivo de impressão. Planta e livros não acompanham.</figcaption>
