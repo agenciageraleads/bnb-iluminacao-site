@@ -1,14 +1,14 @@
 // InfinitePay Checkout Integrado (doc: infinitepay.io/checkout-documentacao, lida em 23/12/2026).
 // O link é criado só com a InfiniteTag (handle). O webhook não tem assinatura: o pagamento
 // é sempre conferido no payment_check antes de liberar o pedido.
-import { descricaoItem, PRODUTOS } from './catalogo'
+import { descricaoItem, precoUnitario } from './catalogo'
 import type { Conferencia, Pedido } from './pedido'
 
 const API = 'https://api.checkout.infinitepay.io'
 type Fetch = typeof fetch
 
 export function corpoDoLink(p: Pedido, handle: string, baseUrl: string) {
-  const items = p.itens.map(i => ({ quantity: i.quantidade, price: PRODUTOS[i.produto].centavos, description: descricaoItem(i).slice(0, 120) }))
+  const items = p.itens.map(i => ({ quantity: i.quantidade, price: precoUnitario(i), description: descricaoItem(i).slice(0, 120) }))
   if (p.freteCentavos > 0) items.push({ quantity: 1, price: p.freteCentavos, description: `Frete ${p.regiao}` })
   const e = p.comprador.endereco
   return {

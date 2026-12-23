@@ -1,10 +1,11 @@
 // Catálogo da loja B&B 3D (v1: kimono em miniatura).
-// Preços em centavos e PROVISÓRIOS até o Lucas aprovar (desenho em
-// "Análises e Docs/Impressão 3D/2026-12-23-loja-bb3d-design.md").
+// Preços em centavos, escolhidos com o Lucas em 23/12/2026: ganho de ~R$ 15 por hora de máquina com
+// mesa cheia, 2 paredes, 10% de preenchimento e 10% do preço para anúncio (conta em
+// ~/Projetos/3D/bonecos/kimono-fantoy/ESTADO.md).
 
 export type Arte = 'karate' | 'jiujitsu-adulto' | 'jiujitsu-infantil'
 export type Cor = 'branco' | 'preto' | 'cinza' | 'azul' | 'amarelo' | 'laranja' | 'verde' | 'vermelho' | 'roxo' | 'marrom'
-export type ProdutoId = 'kit-kimono' | 'expositor-faixas' | 'faixa-avulsa'
+export type ProdutoId = 'combo-kimono' | 'kit-kimono' | 'expositor-faixas' | 'faixa-avulsa'
 
 export const ARTES: Record<Arte, string> = {
   karate: 'karatê',
@@ -40,10 +41,18 @@ const FEMININO: Record<Cor, string> = {
 export const nomeFaixa = (c: Cor) => `faixa ${FEMININO[c]}`
 export const nomeCorFaixa = (c: Cor) => FEMININO[c]
 
-export const PRODUTOS: Record<ProdutoId, { nome: string; centavos: number; provisorio: true }> = {
-  'kit-kimono': { nome: 'Kit kimono em miniatura com nome', centavos: 8990, provisorio: true },
-  'expositor-faixas': { nome: 'Expositor de faixas', centavos: 4990, provisorio: true },
-  'faixa-avulsa': { nome: 'Faixa avulsa', centavos: 1990, provisorio: true },
+export const PRODUTOS: Record<ProdutoId, { nome: string; centavos: number }> = {
+  'combo-kimono': { nome: 'Kimono com nome + expositor de faixas', centavos: 19990 },
+  'kit-kimono': { nome: 'Kit kimono em miniatura com nome', centavos: 9990 },
+  'expositor-faixas': { nome: 'Expositor de 7 faixas', centavos: 12990 },
+  'faixa-avulsa': { nome: 'Faixa avulsa', centavos: 1990 },
+}
+
+// Combo: a faixa atual fica no kimono e as outras no expositor. Karatê tem 8 cores, então leva o de 7.
+export const COMBO: Record<Arte, { lugares: 5 | 7; centavos: number }> = {
+  karate: { lugares: 7, centavos: 21990 },
+  'jiujitsu-adulto': { lugares: 5, centavos: 19990 },
+  'jiujitsu-infantil': { lugares: 5, centavos: 19990 },
 }
 
 export const NOME_MAX = 12
@@ -89,10 +98,13 @@ export function validarItem(item: ItemCarrinho): Resultado<{ item: ItemCarrinho 
   return { ok: true, item: { produto: item.produto, arte: item.arte, corKimono: item.corKimono, faixa: item.faixa, nome: n.nome, quantidade: q } }
 }
 
-export const precoItem = (item: ItemCarrinho) => PRODUTOS[item.produto].centavos * item.quantidade
+// Único lugar que decide preço: página, total do pedido e cobrança usam esta função.
+export const precoUnitario = (item: ItemCarrinho) =>
+  item.produto === 'combo-kimono' ? COMBO[item.arte!].centavos : PRODUTOS[item.produto].centavos
+export const precoItem = (item: ItemCarrinho) => precoUnitario(item) * item.quantidade
 
 const coresDoItem = (i: ItemCarrinho): Cor[] =>
-  i.produto === 'kit-kimono' ? [i.corKimono!, i.faixa!, 'preto', 'branco'] : i.produto === 'faixa-avulsa' ? [i.faixa!] : ['preto']
+  i.produto === 'kit-kimono' || i.produto === 'combo-kimono' ? [i.corKimono!, i.faixa!, 'preto', 'branco'] : i.produto === 'faixa-avulsa' ? [i.faixa!] : ['preto']
 
 export function prazoDiasUteis(itens: ItemCarrinho[]): number {
   return itens.some(i => coresDoItem(i).some(c => !CORES_EM_CASA.includes(c))) ? PRAZO_COMPRAR_COR : PRAZO_EM_CASA
@@ -102,7 +114,9 @@ export function descricaoItem(i: ItemCarrinho): string {
   if (i.produto === 'expositor-faixas') return PRODUTOS[i.produto].nome
   const arte = ARTES[i.arte!]
   if (i.produto === 'faixa-avulsa') return `Faixa avulsa ${arte}, ${nomeFaixa(i.faixa!)}`
-  return `Kit kimono ${arte}, kimono ${i.corKimono}, ${nomeFaixa(i.faixa!)}, nome "${i.nome}"`
+  const kit = `kimono ${i.corKimono}, ${nomeFaixa(i.faixa!)}, nome "${i.nome}"`
+  if (i.produto === 'combo-kimono') return `Combo ${arte} com expositor de ${COMBO[i.arte!].lugares} faixas, ${kit}`
+  return `Kit kimono ${arte}, ${kit}`
 }
 
 export const reais = (centavos: number) => (centavos / 100).toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' })

@@ -6,8 +6,8 @@ import { Rubik } from "next/font/google"
 import Link from "next/link"
 import { Check, ShoppingBag } from "lucide-react"
 import {
-    ARTES, CORES_KIMONO, CORES_EM_CASA, FAIXAS, HEX, NOME_MAX, PRAZO_COMPRAR_COR, PRAZO_EM_CASA, PRODUTOS,
-    nomeCorFaixa, normalizarNome, prazoDiasUteis, reais, validarItem, type Arte, type Cor, type ItemCarrinho,
+    ARTES, COMBO, CORES_KIMONO, CORES_EM_CASA, FAIXAS, HEX, NOME_MAX, PRAZO_COMPRAR_COR, PRAZO_EM_CASA, PRODUTOS,
+    nomeCorFaixa, normalizarNome, prazoDiasUteis, precoItem, reais, validarItem, type Arte, type Cor, type ItemCarrinho,
 } from "@/lib/loja3d/catalogo"
 import { useCarrinho } from "../CarrinhoProvider"
 
@@ -59,8 +59,33 @@ function Passo({ n, titulo, children }: { n: number; titulo: string; children: R
     )
 }
 
+const FOTO_COMBO: Record<Arte, string> = { karate: "combo-karate", "jiujitsu-adulto": "combo-jiujitsu", "jiujitsu-infantil": "combo-infantil" }
+const fotoCombo = (arte: Arte) => `${FOTOS}/${FOTO_COMBO[arte]}.webp`
+
+function Modelo({ ativo, onClick, foto, alt, titulo, texto, preco, selo }: {
+    ativo: boolean; onClick: () => void; foto: string; alt: string; titulo: string; texto: string; preco: number; selo?: string
+}) {
+    return (
+        <button type="button" onClick={onClick} aria-pressed={ativo}
+            className={`relative flex flex-col justify-start text-left rounded-xl border-2 overflow-hidden bg-white transition-colors ${ativo ? "border-industrial-950" : "border-industrial-200 hover:border-industrial-400"}`}>
+            <span className="relative block w-full aspect-[5/4]">
+                <Image src={foto} alt={alt} fill sizes="(min-width: 640px) 300px, 50vw" className="object-cover" />
+                {selo && <span className="absolute bottom-2 left-2 bg-accent-premium text-black text-[10px] font-black uppercase tracking-widest px-2 py-1 rounded">{selo}</span>}
+                {ativo && <span className="absolute top-2 right-2 size-6 grid place-items-center rounded-full bg-industrial-950 text-white"><Check className="size-4" aria-hidden="true" /></span>}
+            </span>
+            <span className="block p-3 sm:p-4">
+                <span className="block font-black leading-tight">{titulo}</span>
+                <span className="block text-xs text-industrial-500 mt-1">{texto}</span>
+                <span className="block text-lg font-black mt-2">{reais(preco)}</span>
+            </span>
+        </button>
+    )
+}
+
 export function ConfiguradorKimono() {
     const { adicionar } = useCarrinho()
+    const [modelo, setModelo] = useState<"combo-kimono" | "kit-kimono">("combo-kimono")
+    const [conquistadas, setConquistadas] = useState<Cor[]>([])
     const [arte, setArte] = useState<Arte>("karate")
     const [corKimono, setCorKimono] = useState<Cor>("branco")
     const [faixa, setFaixa] = useState<Cor>("branco")
@@ -72,17 +97,34 @@ export function ConfiguradorKimono() {
         setArte(a)
         if (!CORES_KIMONO[a].includes(corKimono)) setCorKimono(CORES_KIMONO[a][0])
         if (!FAIXAS[a].includes(faixa)) setFaixa(FAIXAS[a][0])
+        setConquistadas([])
+        setAdicionado(false)
+    }
+    const trocarFaixa = (c: Cor) => {
+        setFaixa(c)
+        setConquistadas(l => l.filter(x => x !== c)) // a faixa atual já vai no kimono
+        setAdicionado(false)
+    }
+    const marcar = (c: Cor) => {
+        setConquistadas(l => (l.includes(c) ? l.filter(x => x !== c) : [...l, c]))
+        setAdicionado(false)
     }
 
-    const item: ItemCarrinho = { produto: "kit-kimono", arte, corKimono, faixa, nome, quantidade: 1 }
+    const item: ItemCarrinho = { produto: modelo, arte, corKimono, faixa, nome, quantidade: 1 }
+    const ehCombo = modelo === "combo-kimono"
+    const extras: ItemCarrinho[] = ehCombo
+        ? FAIXAS[arte].filter(c => conquistadas.includes(c)).map(c => ({ produto: "faixa-avulsa", arte, faixa: c, quantidade: 1 }))
+        : []
+    const total = [item, ...extras].reduce((s, i) => s + precoItem(i), 0)
     const n = normalizarNome(nome)
     const valido = validarItem(item)
-    const prazo = prazoDiasUteis([item])
+    const prazo = prazoDiasUteis([item, ...extras])
 
     const colocar = () => {
         setTocouNome(true)
         if (!valido.ok) return
         adicionar(valido.item)
+        extras.forEach(adicionar)
         setAdicionado(true)
     }
 
@@ -104,7 +146,19 @@ export function ConfiguradorKimono() {
                     </div>
                 </Passo>
 
-                <Passo n={2} titulo="Cor do kimono">
+                <Passo n={2} titulo="O que você quer">
+                    <div className="grid grid-cols-2 gap-3">
+                        <Modelo ativo={ehCombo} onClick={() => { setModelo("combo-kimono"); setAdicionado(false) }} selo="Mais completo"
+                            foto={fotoCombo(arte)} alt={`Kimono em miniatura ao lado do expositor de ${COMBO[arte].lugares} faixas`}
+                            titulo="Kimono + expositor" texto={`Com lugar para ${COMBO[arte].lugares} faixas ao lado do kimono.`} preco={COMBO[arte].centavos} />
+                        <Modelo ativo={!ehCombo} onClick={() => { setModelo("kit-kimono"); setAdicionado(false) }}
+                            foto={`${FOTOS}/solo.webp`} alt="Kimono em miniatura sobre a base com o nome"
+                            titulo="Só o kimono" texto="Com a faixa atual e o nome na base." preco={PRODUTOS["kit-kimono"].centavos} />
+                    </div>
+                    {ehCombo && <p className="text-xs text-industrial-500">O expositor vai sem faixas. As da foto são opcionais: você escolhe no passo 6.</p>}
+                </Passo>
+
+                <Passo n={3} titulo="Cor do kimono">
                     <div className="flex flex-wrap gap-2">
                         {CORES_KIMONO[arte].map(c => (
                             <Opcao key={c} ativo={corKimono === c} onClick={() => setCorKimono(c)} cor={c}>
@@ -114,10 +168,10 @@ export function ConfiguradorKimono() {
                     </div>
                 </Passo>
 
-                <Passo n={3} titulo="Faixa">
+                <Passo n={4} titulo="Faixa atual, que vai no kimono">
                     <div className="flex flex-wrap gap-2">
                         {FAIXAS[arte].map(c => (
-                            <Opcao key={c} ativo={faixa === c} onClick={() => setFaixa(c)} cor={c}>
+                            <Opcao key={c} ativo={faixa === c} onClick={() => trocarFaixa(c)} cor={c}>
                                 <span className="capitalize">{nomeCorFaixa(c)}</span>
                             </Opcao>
                         ))}
@@ -125,7 +179,7 @@ export function ConfiguradorKimono() {
                     <p className="text-xs text-industrial-500">A ordem das faixas muda de federação para federação e de academia para academia. Escolha a cor que a pessoa usa.</p>
                 </Passo>
 
-                <Passo n={4} titulo="Nome na base">
+                <Passo n={5} titulo="Nome na base">
                     <input
                         value={nome}
                         onChange={e => { setNome(e.target.value); setAdicionado(false) }}
@@ -141,17 +195,30 @@ export function ConfiguradorKimono() {
                     </p>
                 </Passo>
 
+                {ehCombo && (
+                    <Passo n={6} titulo="Faixas já conquistadas (opcional)">
+                        <div className="flex flex-wrap gap-2">
+                            {FAIXAS[arte].filter(c => c !== faixa).map(c => (
+                                <Opcao key={c} ativo={conquistadas.includes(c)} onClick={() => marcar(c)} cor={c}>
+                                    <span className="capitalize">{nomeCorFaixa(c)}</span>
+                                </Opcao>
+                            ))}
+                        </div>
+                        <p className="text-xs text-industrial-500">Marque as que vão no expositor: {reais(PRODUTOS["faixa-avulsa"].centavos)} cada. Dá para comprar as próximas depois.</p>
+                    </Passo>
+                )}
+
                 <div className="rounded-2xl border-2 border-industrial-950 p-6 space-y-4">
                     <div className="flex items-baseline justify-between gap-4">
                         <div>
-                            <p className="font-black uppercase tracking-tight">{PRODUTOS["kit-kimono"].nome}</p>
-                            <p className="text-sm text-industrial-500">Busto do kimono + faixa + base com o nome</p>
+                            <p className="font-black uppercase tracking-tight">{PRODUTOS[modelo].nome}</p>
+                            <p className="text-sm text-industrial-500">{ehCombo ? `Busto do kimono + faixa + base com o nome + expositor de ${COMBO[arte].lugares}` : "Busto do kimono + faixa + base com o nome"}{extras.length > 0 && ` + ${extras.length} ${extras.length === 1 ? "faixa" : "faixas"} no expositor`}</p>
                         </div>
-                        <p className="text-3xl font-black whitespace-nowrap">{reais(PRODUTOS["kit-kimono"].centavos)}</p>
+                        <p className="text-3xl font-black whitespace-nowrap">{reais(total)}</p>
                     </div>
                     <p className="text-sm text-industrial-600">
                         Produção em até <strong>{prazo} dias úteis</strong>
-                        {prazo > PRAZO_EM_CASA && " (essa cor de faixa é comprada para o seu pedido)"}, mais o frete. Pix ou cartão.
+                        {prazo > PRAZO_EM_CASA && " (tem cor de faixa comprada para o seu pedido)"}, mais o frete. Pix ou cartão.
                     </p>
                     <button
                         type="button"
@@ -183,10 +250,10 @@ export function Complementos() {
         <div className="grid md:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-industrial-200 bg-white p-6 flex flex-col">
                 <div className="relative aspect-[5/4] rounded-xl overflow-hidden mb-5">
-                    <Image src={`${FOTOS}/expositor.webp`} alt="Kimono em miniatura ao lado do expositor em forma de portal japonês, com sete faixas da branca à marrom" fill sizes="(min-width: 768px) 460px, 100vw" className="object-cover" />
+                    <Image src={`${FOTOS}/combo-karate.webp`} alt="Kimono em miniatura ao lado do expositor em forma de portal japonês, com sete faixas da branca à marrom" fill sizes="(min-width: 768px) 460px, 100vw" className="object-cover" />
                 </div>
                 <p className="font-black uppercase tracking-tight">{PRODUTOS["expositor-faixas"].nome}</p>
-                <p className="text-sm text-industrial-500 mt-2 flex-1">Um portal japonês em miniatura para pendurar as faixas. Tem lugar para sete. Kimono e faixas da foto são vendidos à parte.</p>
+                <p className="text-sm text-industrial-500 mt-2 flex-1">Para quem já tem o kimono. Um portal japonês em miniatura com lugar para sete faixas. Kimono e faixas da foto são vendidos à parte.</p>
                 <div className="flex items-center justify-between mt-6">
                     <p className="text-2xl font-black">{reais(PRODUTOS["expositor-faixas"].centavos)}</p>
                     <button type="button" onClick={() => { adicionar({ produto: "expositor-faixas", quantidade: 1 }); setOk("expositor") }}
