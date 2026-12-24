@@ -52,6 +52,9 @@ jobs:
       - name: Test blog quality gate
         run: node scripts/test-blog-validation.mjs
 
+      - name: Test loja B&B 3D (catálogo, frete, pedido, webhook)
+        run: node node_modules/tsx/dist/cli.mjs scripts/test-loja3d.ts
+
       - name: Test commercial catalog and PostgreSQL migration
         env:
           TEST_CATALOG_DATABASE_URL: postgres://catalog_test:catalog_test@127.0.0.1:5432/catalog_migration_test
