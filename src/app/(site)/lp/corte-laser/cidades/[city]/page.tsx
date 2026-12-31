@@ -30,7 +30,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   if (!label) return {}
 
   const title = `Corte a Laser Industrial em ${label.name} - ${label.uf} | B&B Iluminação`
-  const description = `Corte a laser de fibra para indústrias e metalúrgicas em ${label.name}. Chapas e tubos de aço, sem rebarba. A partir de 10 peças por pedido, ou demanda programada e recorrente.`
+  const description = `Corte a laser de fibra de 3 kW para indústrias e metalúrgicas em ${label.name}. Chapas e tubos de aço, sem rebarba. A partir de 10 peças por pedido, ou demanda programada e recorrente.`
 
   return {
     title,
@@ -86,7 +86,7 @@ export default async function LaserCityLP({ params }: Props) {
                 em <span className="text-accent-premium">{cityName}</span>
               </h1>
               <p className="text-industrial-500 text-lg font-medium leading-relaxed mb-8 max-w-lg mx-auto lg:mx-0">
-                Corte a laser de fibra para metalúrgicas, construtoras e indústrias em {cityName}. Chapas e tubos de aço, sem rebarba e com medida repetível.
+                Corte a laser de fibra de 3 kW para metalúrgicas, construtoras e indústrias em {cityName}. Chapas e tubos de aço, sem rebarba e com medida repetível.
               </p>
               <p className="inline-flex items-center gap-2 px-3 py-2 bg-industrial-50 border border-industrial-200 text-industrial-800 text-xs font-bold rounded-md mb-8">
                   Lote mínimo: 10 peças por pedido, ou demanda programada e recorrente.
@@ -97,7 +97,7 @@ export default async function LaserCityLP({ params }: Props) {
 
               <div className="grid grid-cols-2 sm:grid-cols-4 gap-4 max-w-xl mx-auto lg:mx-0 mb-6">
                 {[
-                  { value: "Fibra", label: "Tipo de laser" },
+                  { value: "Fibra 3 kW", label: "Tipo de laser" },
                   { value: "3×1,5m", label: "Área de mesa" },
                   { value: "Chapa e tubo", label: "Formatos" },
                   { value: "Sem rebarba", label: "Acabamento do corte" },
