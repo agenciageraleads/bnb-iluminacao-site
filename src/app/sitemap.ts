@@ -62,6 +62,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     '/blog/qual-poste-para-cada-aplicacao',
     '/downloads',
     '/lp/mastros-para-bandeira',
+    '/lp/impressao-3d',
   ].map((route) => ({
     url: `${baseUrl}${route}`,
     changeFrequency: 'monthly' as const,

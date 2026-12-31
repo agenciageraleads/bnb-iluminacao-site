@@ -2,6 +2,7 @@ import type { Metadata } from "next"
 import Image from "next/image"
 import { Phone, Camera, FileText, Ruler, MapPin, Box, Ban, Layers, Crosshair } from "lucide-react"
 import { WhatsApp3DButton } from "./WhatsApp3DButton"
+import { withSocial } from "@/lib/seo/metadata"
 
 // WhatsApp do B&B 3D (Lucas, 16/12/2026). Só dígitos, com 55.
 const WHATSAPP_3D = "5562982435286"
@@ -10,12 +11,18 @@ const WA_MSG = "Olá! Quero orçamento de impressão 3D. Vou mandar a foto/arqui
 
 const IMG = "/lp/impressao-3d"
 
+const DESCRICAO =
+    "Impressão 3D sob encomenda em Goiânia a partir de foto, desenho ou arquivo. Peça técnica, reposição, boneco e miniatura, a partir de R$ 100. Peça pelo WhatsApp."
+
+// Página do anúncio e também da busca orgânica (liberada para o Google).
 export const metadata: Metadata = {
-    title: "Impressão 3D sob Encomenda em Goiânia | B&B 3D",
-    description:
-        "Impressão 3D sob encomenda em Goiânia a partir de foto, desenho ou arquivo STL/3MF. Peças técnicas, reposição, protótipos e itens personalizados em PLA e PETG. Orçamento pelo WhatsApp.",
-    alternates: { canonical: "/lp/impressao-3d" },
-    robots: { index: false, follow: true },
+    ...withSocial("/lp/impressao-3d", {
+        title: "Impressão 3D sob Encomenda em Goiânia",
+        description: DESCRICAO,
+        openGraph: { images: [{ url: `${IMG}/encomenda-barco.jpg`, alt: "Miniatura de barco impressa em 3D" }] },
+        twitter: { images: [`${IMG}/encomenda-barco.jpg`] },
+    }),
+    title: { absolute: "Impressão 3D sob Encomenda em Goiânia | B&B 3D" },
 }
 
 function CtaLink({ className, source, label, children }: { className: string; source: string; label: string; children: React.ReactNode }) {
