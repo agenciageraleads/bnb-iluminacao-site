@@ -58,6 +58,7 @@ export function Footer() {
                         <ul className="space-y-3">
                             <li><Link href="/servicos/corte-laser" className="text-industrial-400 hover:text-white transition-colors text-sm font-bold uppercase tracking-widest">Corte a Laser</Link></li>
                             <li><Link href="/servicos/pintura-eletrostatica" className="text-industrial-400 hover:text-white transition-colors text-sm font-bold uppercase tracking-widest">Pintura Eletrostática</Link></li>
+                            <li><Link href="/lp/impressao-3d" className="text-industrial-400 hover:text-white transition-colors text-sm font-bold uppercase tracking-widest">Impressão 3D</Link></li>
                             <li><Link href="/servicos" className="text-industrial-400 hover:text-white transition-colors text-sm font-bold uppercase tracking-widest">Todos os Serviços</Link></li>
                         </ul>
                     </div>
