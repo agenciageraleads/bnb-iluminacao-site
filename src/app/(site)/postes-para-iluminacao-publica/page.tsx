@@ -41,21 +41,21 @@ export const dynamic = "force-dynamic"
 
 const pageUrl = "https://bebiluminacao.com.br/postes-para-iluminacao-publica"
 const pageDescription =
-    "Postes para iluminacao publica direto da fabrica: modelos retos, teleconicos, curvos, bracos e suportes com NBR, catalogo e orcamento tecnico."
+    "Postes para iluminação pública direto da fabrica: modelos retos, teleconicos, curvos, braços e suportes com NBR, catalogo e orçamento técnico."
 const whatsappMessage =
-    "Ola, vim pela pagina de postes para iluminacao publica e quero solicitar um orcamento tecnico."
+    "Olá, vim pela página de postes para iluminação pública e quero solicitar um orçamento técnico."
 const heroImage = "/images/seo/postes-metalicos/via-iluminada-poste-teleconico-reto.webp"
 
 export const metadata: Metadata = {
     title: {
-        absolute: "Postes para Iluminacao Publica | Fabrica B&B",
+        absolute: "Postes para Iluminação Pública | Fabrica B&B",
     },
     description: pageDescription,
     alternates: {
         canonical: pageUrl,
     },
     openGraph: {
-        title: "Postes para Iluminacao Publica | Fabrica B&B",
+        title: "Postes para Iluminação Pública | Fabrica B&B",
         description: pageDescription,
         url: pageUrl,
         type: "website",
@@ -64,7 +64,7 @@ export const metadata: Metadata = {
                 url: `https://bebiluminacao.com.br${heroImage}`,
                 width: 1200,
                 height: 630,
-                alt: "Poste teleconico reto para iluminacao publica em via urbana",
+                alt: "Poste teleconico reto para iluminação pública em via urbana",
             },
         ],
     },
@@ -72,23 +72,23 @@ export const metadata: Metadata = {
 
 const requirements = [
     {
-        title: "Aplicacao urbana",
-        description: "Vias, avenidas, pracas, loteamentos, estacionamentos publicos e areas institucionais.",
+        title: "Aplicação urbana",
+        description: "Vias, avenidas, praças, loteamentos, estacionamentos públicos e áreas institucionais.",
         icon: Landmark,
     },
     {
-        title: "Especificacao tecnica",
-        description: "Apoio para definir modelo, altura, avanco, fixacao, acabamento e quantidade.",
+        title: "Especificação técnica",
+        description: "Apoio para definir modelo, altura, avanço, fixação, acabamento e quantidade.",
         icon: ClipboardCheck,
     },
     {
-        title: "Fabricacao propria",
-        description: "Origem fabril em Goiania como prova operacional, com atendimento comercial nacional.",
+        title: "Fabricacao própria",
+        description: "Origem fabril em Goiânia como prova operacional, com atendimento comercial nacional.",
         icon: Factory,
     },
     {
         title: "Entrega por projeto",
-        description: "Fornecimento orientado por cidade, UF, prazo, volume, logistica e necessidade da obra.",
+        description: "Fornecimento orientado por cidade, UF, prazo, volume, logística e necessidade da obra.",
         icon: Truck,
     },
 ]
@@ -96,173 +96,173 @@ const requirements = [
 const applications = [
     {
         title: "Vias e avenidas",
-        description: "Postes retos, teleconicos, curvos simples ou duplos conforme largura da via e distribuicao luminosa.",
+        description: "Postes retos, teleconicos, curvos simples ou duplos conforme largura da via e distribuição luminosa.",
         icon: MapPin,
     },
     {
-        title: "Pracas e parques",
-        description: "Modelos ornamentais ou urbanos para areas de convivencia, circulacao e seguranca visual.",
+        title: "Praças e parques",
+        description: "Modelos ornamentais ou urbanos para áreas de convivência, circulação e segurança visual.",
         icon: Landmark,
     },
     {
         title: "Loteamentos",
-        description: "Padronizacao de modelos, repetibilidade de fornecimento e suporte para compras em volume.",
+        description: "Padronização de modelos, repetibilidade de fornecimento e suporte para compras em volume.",
         icon: Building2,
     },
     {
-        title: "Areas institucionais",
-        description: "Postes para escolas, hospitais, estacionamentos, patios e equipamentos publicos.",
+        title: "Áreas institucionais",
+        description: "Postes para escolas, hospitais, estacionamentos, pátios e equipamentos públicos.",
         icon: ShieldCheck,
     },
 ]
 
 const decisionRows = [
-    ["Via local", "Poste reto, teleconico ou curvo simples", "Altura, afastamento, tipo de luminaria e fixacao"],
+    ["Via local", "Poste reto, teleconico ou curvo simples", "Altura, afastamento, tipo de luminária e fixação"],
     ["Avenida", "Poste curvo duplo ou teleconico", "Canteiro central, dois sentidos e volume de trafego"],
-    ["Praca", "Poste ornamental, reto ou decorativo", "Circulacao de pessoas, paisagismo e identidade visual"],
-    ["Loteamento", "Poste teleconico ou padrao urbano", "Repetibilidade, prazo, quantidade e padronizacao"],
-    ["Estacionamento publico", "Poste reto ou teleconico", "Area de cobertura, altura e interferencias no piso"],
-    ["Area institucional", "Poste sob especificacao", "Ambiente, durabilidade, acabamento e manutencao"],
+    ["Praça", "Poste ornamental, reto ou decorativo", "Circulação de pessoas, paisagismo e identidade visual"],
+    ["Loteamento", "Poste teleconico ou padrão urbano", "Repetibilidade, prazo, quantidade e padronização"],
+    ["Estacionamento publico", "Poste reto ou teleconico", "Area de cobertura, altura e interferências no piso"],
+    ["Area institucional", "Poste sob especificação", "Ambiente, durabilidade, acabamento e manutenção"],
 ]
 
 const technicalCatalogRows = [
-    ["Poste reto para iluminacao publica", "TR engastado ou flangeado", "Vias locais, estacionamentos, patios e areas institucionais"],
-    ["Poste teleconico para iluminacao publica", "TCS/TCD/TR conforme projeto", "Avenidas, loteamentos, condominios e vias urbanas"],
-    ["Poste curvo simples", "Avanco unico para luminaria", "Ruas, acessos, calcadas e laterais de vias"],
-    ["Poste curvo duplo", "Dois avancos para luminarias", "Canteiros centrais, avenidas e areas com dois sentidos"],
-    ["Braco ou suporte para luminaria publica", "NEX e suportes metalicos", "Compatibilizacao entre poste, luminaria e projeto luminotecnico"],
+    ["Poste reto para iluminação pública", "TR engastado ou flangeado", "Vias locais, estacionamentos, pátios e áreas institucionais"],
+    ["Poste teleconico para iluminação pública", "TCS/TCD/TR conforme projeto", "Avenidas, loteamentos, condomínios e vias urbanas"],
+    ["Poste curvo simples", "Avanço único para luminária", "Ruas, acessos, calcadas e laterais de vias"],
+    ["Poste curvo duplo", "Dois avanços para luminárias", "Canteiros centrais, avenidas e áreas com dois sentidos"],
+    ["Braço ou suporte para luminária pública", "NEX e suportes metálicos", "Compatibilização entre poste, luminária e projeto luminotecnico"],
 ]
 
 const publicLightingIntentRows = [
-    ["Postes para iluminacao publica", "Busca aplicacao; precisa conectar via, praca, loteamento, estacionamento e obra urbana."],
-    ["Poste para iluminacao publica", "Busca produto; precisa orientar modelo, altura, fixacao, acabamento e luminaria."],
-    ["Fabrica de postes para iluminacao publica", "Busca origem fabril; precisa provar producao, modelos, acabamento e entrega nacional."],
-    ["Fornecedor de postes para iluminacao publica", "Busca compra; precisa explicar quantidade, prazo, documentos, logistica e suporte tecnico."],
-    ["Bracos e suportes para luminaria publica", "Busca conjunto; precisa conectar poste, luminaria, avanco, carga e manutencao."],
-    ["Normas para postes de iluminacao", "Busca seguranca tecnica; precisa citar referencias e remeter ao memorial da obra."],
+    ["Postes para iluminação pública", "Busca aplicação; precisa conectar via, praça, loteamento, estacionamento e obra urbana."],
+    ["Poste para iluminação pública", "Busca produto; precisa orientar modelo, altura, fixação, acabamento e luminária."],
+    ["Fabrica de postes para iluminação pública", "Busca origem fabril; precisa provar produção, modelos, acabamento e entrega nacional."],
+    ["Fornecedor de postes para iluminação pública", "Busca compra; precisa explicar quantidade, prazo, documentos, logística e suporte técnico."],
+    ["Braços e suportes para luminária pública", "Busca conjunto; precisa conectar poste, luminária, avanço, carga e manutenção."],
+    ["Normas para postes de iluminação", "Busca segurança técnica; precisa citar referencias e remeter ao memorial da obra."],
 ]
 
 const complianceRows = [
-    ["Material", "Aco carbono ou estrutural conforme desenho, memoriais e solicitacao do projeto."],
-    ["Acabamento", "Galvanizacao a fogo, pintura eletrostatica ou combinacao definida conforme ambiente e memorial."],
-    ["Normas de referencia", "NBR 14744 para postes de aco e NBR 6323 para galvanizacao a fogo quando aplicavel."],
-    ["Fixacao", "Postes engastados, flangeados, bases e chumbadores definidos conforme solo, obra civil e esforcos previstos."],
-    ["Documentacao", "Catalogo, datasheet, desenho tecnico, memorial e orientacao para briefing de orcamento."],
+    ["Material", "Aço carbono ou estrutural conforme desenho, memoriais e solicitação do projeto."],
+    ["Acabamento", "Galvanização a fogo, pintura eletrostática ou combinação definida conforme ambiente e memorial."],
+    ["Normas de referencia", "NBR 14744 para postes de aço e NBR 6323 para galvanização a fogo quando aplicável."],
+    ["Fixação", "Postes engastados, flangeados, bases e chumbadores definidos conforme solo, obra civil e esforços previstos."],
+    ["Documentação", "Catalogo, datasheet, desenho técnico, memorial e orientação para briefing de orçamento."],
 ]
 
 const quoteData = [
-    ["Local da obra", "Cidade, UF e tipo de ambiente: via, praca, loteamento, estacionamento ou patio."],
+    ["Local da obra", "Cidade, UF e tipo de ambiente: via, praça, loteamento, estacionamento ou pátio."],
     ["Modelo desejado", "Reto, teleconico, curvo simples, curvo duplo, ornamental ou estrutura especial."],
-    ["Altura e luminaria", "Altura aproximada, quantidade de luminarias, braco/suporte e necessidade de avanco."],
-    ["Fixacao", "Poste engastado, flangeado, base, chumbadores ou definicao a partir do projeto civil."],
-    ["Acabamento", "Galvanizacao, pintura eletrostatica ou acabamento conforme memorial e ambiente."],
-    ["Volume e prazo", "Quantidade, etapa da obra, previsao de entrega e documentos tecnicos disponiveis."],
+    ["Altura e luminária", "Altura aproximada, quantidade de luminárias, braco/suporte e necessidade de avanço."],
+    ["Fixação", "Poste engastado, flangeado, base, chumbadores ou definição a partir do projeto civil."],
+    ["Acabamento", "Galvanização, pintura eletrostática ou acabamento conforme memorial e ambiente."],
+    ["Volume e prazo", "Quantidade, etapa da obra, previsão de entrega e documentos técnicos disponíveis."],
 ]
 
 const relatedLines = [
     {
         title: "Poste teleconico",
-        description: "Postes teleconicos e urbanos para vias, loteamentos e iluminacao publica.",
+        description: "Postes teleconicos e urbanos para vias, loteamentos e iluminação pública.",
         href: "/produtos/poste-teleconico",
     },
     {
         title: "Poste curvo duplo",
-        description: "Postes especiais para projetos com maiores alturas, esforcos e complexidade tecnica.",
+        description: "Postes especiais para projetos com maiores alturas, esforços e complexidade técnica.",
         href: "/produtos/poste-curvo-duplo",
     },
     {
-        title: "Postes para pracas",
-        description: "Postes ornamentais para pracas, parques, jardins e areas urbanas com exigencia visual.",
+        title: "Postes para praças",
+        description: "Postes ornamentais para praças, parques, jardins e áreas urbanas com exigência visual.",
         href: "/postes-para-pracas",
     },
     {
-        title: "Bracos e suportes",
-        description: "Bracos, suportes e acessorios metalicos para compatibilizacao com luminarias.",
+        title: "Braços e suportes",
+        description: "Braços, suportes e acessórios metálicos para compatibilização com luminárias.",
         href: "/produtos/braco-para-luminaria-publica",
     },
 ]
 
 const heroProofs = [
-    "Fabrica propria",
-    "NBR 14744 e NBR 6323 quando aplicavel",
-    "Orcamento tecnico para obras publicas e privadas",
+    "Fabrica própria",
+    "NBR 14744 e NBR 6323 quando aplicável",
+    "Orçamento técnico para obras públicas e privadas",
 ]
 
 const gallery = [
     createSeoImage("viaIluminadaPosteTeleconicoReto", {
-        alt: "Poste teleconico reto para iluminacao publica em via com trafego noturno",
+        alt: "Poste teleconico reto para iluminação pública em via com trafego noturno",
         title: "Poste teleconico em via",
     }),
     createSeoImage("viaIluminadaPosteTeleconicoCurvo", {
-        alt: "Postes teleconicos curvos para iluminacao publica em via urbana",
+        alt: "Postes teleconicos curvos para iluminação pública em via urbana",
         title: "Postes curvos em via",
     }),
     createSeoImage("pracaIluminadaPostesJardim", {
-        alt: "Postes para iluminacao publica em praca e area de convivencia",
-        title: "Praca iluminada",
+        alt: "Postes para iluminação pública em praça e área de convivência",
+        title: "Praça iluminada",
     }),
     createSeoImage("avenidaDuasPistasIluminadaPostes", {
-        alt: "Postes para iluminacao publica em avenida de duas pistas",
+        alt: "Postes para iluminação pública em avenida de duas pistas",
         title: "Avenida iluminada",
     }),
 ]
 
 const internalLinks = [
-    ["Postes metalicos", "/postes-metalicos"],
+    ["Postes metálicos", "/postes-metalicos"],
     ["Postes para loteamentos", "/postes-para-loteamentos"],
-    ["Postes para condominios", "/postes-para-condominios"],
-    ["Postes para pracas", "/postes-para-pracas"],
+    ["Postes para condomínios", "/postes-para-condominios"],
+    ["Postes para praças", "/postes-para-pracas"],
     ["Postes para estacionamentos", "/postes-para-estacionamentos"],
-    ["Altura de poste para iluminacao publica", "/blog/altura-de-poste-para-iluminacao-publica"],
-    ["Normas para postes de iluminacao", "/blog/normas-para-postes-de-iluminacao"],
+    ["Altura de poste para iluminação pública", "/blog/altura-de-poste-para-iluminacao-publica"],
+    ["Normas para postes de iluminação", "/blog/normas-para-postes-de-iluminacao"],
     ["Poste galvanizado ou pintado", "/blog/poste-galvanizado-ou-pintado"],
     ["Poste teleconico", "/produtos/poste-teleconico"],
     ["Poste teleconico ou reto", "/blog/poste-teleconico-ou-reto"],
     ["Poste flangeado ou engastado", "/blog/poste-flangeado-ou-engastado"],
     ["Poste curvo duplo", "/produtos/poste-curvo-duplo"],
-    ["Braco para luminaria publica", "/produtos/braco-para-luminaria-publica"],
-    ["Suporte para luminaria publica", "/produtos/suporte-para-luminaria-publica"],
-    ["Chumbador para poste metalico", "/produtos/chumbador-para-poste-metalico"],
-    ["Catalogos e downloads", "/downloads"],
+    ["Braço para luminária pública", "/produtos/braco-para-luminaria-publica"],
+    ["Suporte para luminária pública", "/produtos/suporte-para-luminaria-publica"],
+    ["Chumbador para poste metálico", "/produtos/chumbador-para-poste-metalico"],
+    ["Catálogos e downloads", "/downloads"],
 ]
 
 const faq = [
     {
-        question: "A B&B fabrica postes para iluminacao publica?",
+        question: "A B&B fabrica postes para iluminação pública?",
         answer:
-            "Sim. A B&B fabrica postes metalicos para aplicacoes urbanas e orienta a especificacao conforme ambiente, modelo, altura, fixacao, acabamento, quantidade e prazo.",
+            "Sim. A B&B fabrica postes metálicos para aplicações urbanas e orienta a especificação conforme ambiente, modelo, altura, fixação, acabamento, quantidade e prazo.",
     },
     FAQ_O_QUE_FABRICA,
     FAQ_O_QUE_NAO_FABRICA,
     {
-        question: "Quais modelos podem ser usados em iluminacao publica?",
+        question: "Quais modelos podem ser usados em iluminação pública?",
         answer:
-            "A escolha pode envolver postes retos, teleconicos, curvos simples, curvos duplos, ornamentais, bracos e suportes. A aplicacao define o modelo mais adequado.",
+            "A escolha pode envolver postes retos, teleconicos, curvos simples, curvos duplos, ornamentais, braços e suportes. A aplicação define o modelo mais adequado.",
     },
     {
-        question: "A pagina atende apenas projetos em Goias?",
+        question: "A página atende apenas projetos em Goiás?",
         answer:
-            "Nao. Goiania e Goias funcionam como prova de origem fabril. A estrategia comercial da B&B para postes de iluminacao publica e nacional.",
+            "Não. Goiânia e Goiás funcionam como prova de origem fabril. A estratégia comercial da B&B para postes de iluminação pública e nacional.",
     },
     {
-        question: "O que enviar para cotar postes para iluminacao publica?",
+        question: "O que enviar para cotar postes para iluminação pública?",
         answer:
-            "Envie cidade e UF, tipo de via ou area, quantidade, altura desejada, luminaria, tipo de fixacao, acabamento, prazo e, se houver, projeto ou memorial tecnico.",
+            "Envie cidade e UF, tipo de via ou área, quantidade, altura desejada, luminária, tipo de fixação, acabamento, prazo e, se houver, projeto ou memorial técnico.",
     },
     {
-        question: "A B&B ajuda a escolher acabamento e fixacao?",
+        question: "A B&B ajuda a escolher acabamento e fixação?",
         answer:
-            "Sim. O time comercial pode orientar a conversa tecnica inicial para transformar a demanda em uma cotacao mais clara para engenharia e compras.",
+            "Sim. O time comercial pode orientar a conversa técnica inicial para transformar a demanda em uma cotação mais clara para engenharia e compras.",
     },
     {
-        question: "Postes de iluminacao publica precisam seguir norma tecnica?",
+        question: "Postes de iluminação pública precisam seguir norma técnica?",
         answer:
-            "Projetos de iluminacao publica devem considerar requisitos tecnicos, memoriais, ambiente, fixacao, cargas e normas aplicaveis. A B&B orienta a cotacao com referencias como NBR 14744 e NBR 6323 quando cabiveis ao produto e acabamento.",
+            "Projetos de iluminação pública devem considerar requisitos técnicos, memoriais, ambiente, fixação, cargas e normas aplicáveis. A B&B orienta a cotação com referencias como NBR 14744 e NBR 6323 quando cabíveis ao produto e acabamento.",
     },
     {
-        question: "Qual a diferenca entre poste reto, curvo e teleconico para iluminacao publica?",
+        question: "Qual a diferença entre poste reto, curvo e teleconico para iluminação pública?",
         answer:
-            "O poste reto atende aplicacoes objetivas e patios; o curvo posiciona a luminaria com avanco lateral; o teleconico combina rigidez, visual limpo e ampla aplicacao urbana. A escolha depende de altura, luminaria, via, fixacao e projeto.",
+            "O poste reto atende aplicações objetivas e pátios; o curvo posiciona a luminária com avanço lateral; o teleconico combina rigidez, visual limpo e ampla aplicação urbana. A escolha depende de altura, luminária, via, fixação e projeto.",
     },
 ]
 
@@ -270,17 +270,17 @@ function getSchema() {
     return createSchemaGraph([
         createWebPageSchema({
             url: pageUrl,
-            name: "Postes para Iluminacao Publica",
+            name: "Postes para Iluminação Pública",
             description: pageDescription,
             image: heroImage,
         }),
         createBreadcrumbSchema(pageUrl, [
             { name: "Inicio", item: SITE_URL },
-            { name: "Postes para Iluminacao Publica", item: pageUrl },
+            { name: "Postes para Iluminação Pública", item: pageUrl },
         ]),
         createItemListSchema({
             id: `${pageUrl}#aplicacoes`,
-            name: "Aplicacoes de postes para iluminacao publica",
+            name: "Aplicações de postes para iluminação pública",
             items: applications.map((application) => ({
                 name: application.title,
                 description: application.description,
@@ -337,14 +337,14 @@ export default async function PostesParaIluminacaoPublicaPage() {
                     <div className="max-w-4xl">
                         <div className="mb-6 inline-flex items-center gap-3 border border-white/15 bg-white/10 px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-white rounded-md">
                             <Landmark className="size-4 text-accent-premium" aria-hidden="true" />
-                            Vias, pracas e obras urbanas
+                            Vias, praças e obras urbanas
                         </div>
                         <h1 className="max-w-4xl text-4xl font-black uppercase leading-[0.95] tracking-tight text-white md:text-6xl lg:text-7xl">
-                            Postes para Iluminacao Publica
+                            Postes para Iluminação Pública
                         </h1>
                         <p className="mt-8 max-w-3xl text-base font-medium leading-relaxed text-industrial-200 md:text-xl">
-                            Postes metalicos para vias, avenidas, pracas, loteamentos e areas institucionais. A B&B
-                            fabrica, orienta a especificacao por altura, fixacao e acabamento, e atende compras tecnicas
+                            Postes metálicos para vias, avenidas, praças, loteamentos e áreas institucionais. A B&B
+                            fabrica, orienta a especificação por altura, fixação e acabamento, e atende compras técnicas
                             em todo o Brasil.
                         </p>
                         <div className="mt-6 flex flex-wrap gap-2">
@@ -361,17 +361,17 @@ export default async function PostesParaIluminacaoPublicaPage() {
                             <WhatsAppLink
                                 message={whatsappMessage}
                                 className="inline-flex h-14 items-center justify-center gap-3 bg-accent-premium px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-yellow-300 rounded-lg"
-                                aria-label="Solicitar orcamento de postes para iluminacao publica pelo WhatsApp"
+                                aria-label="Solicitar orçamento de postes para iluminação pública pelo WhatsApp"
                             >
                                 <MessageCircle className="size-5" aria-hidden="true" />
-                                Solicitar orcamento
+                                Solicitar orçamento
                             </WhatsAppLink>
                             <Link
                                 href="/downloads"
                                 className="inline-flex h-14 items-center justify-center gap-3 border border-white/25 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-white hover:text-industrial-950 rounded-lg"
                             >
                                 <Download className="size-5" aria-hidden="true" />
-                                Baixar catalogos
+                                Baixar catálogos
                             </Link>
                         </div>
                     </div>
@@ -400,18 +400,18 @@ export default async function PostesParaIluminacaoPublicaPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
                     <div className="space-y-6">
-                        <SectionLabel>Aplicacao publica</SectionLabel>
+                        <SectionLabel>Aplicação pública</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            A compra depende do ambiente, nao so do poste
+                            A compra depende do ambiente, não só do poste
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            Em iluminacao publica, o comprador precisa alinhar seguranca, durabilidade, manutencao,
-                            padrao visual, fixacao e compatibilidade com luminarias. A pagina existe para tirar a busca do
-                            termo generico e levar o lead para uma especificacao objetiva.
+                            Em iluminação pública, o comprador precisa alinhar segurança, durabilidade, manutenção,
+                            padrão visual, fixação e compatibilidade com luminárias. A página existe para tirar a busca do
+                            termo genérico e levar o lead para uma especificação objetiva.
                         </p>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A B&B deve aparecer como fabricante que orienta a decisao: qual modelo usar, onde aplicar,
-                            quais informacoes enviar e como transformar demanda publica ou urbana em orcamento tecnico.
+                            A B&B deve aparecer como fabricante que orienta a decisão: qual modelo usar, onde aplicar,
+                            quais informações enviar e como transformar demanda pública ou urbana em orçamento técnico.
                         </p>
                     </div>
 
@@ -442,8 +442,8 @@ export default async function PostesParaIluminacaoPublicaPage() {
                             Onde cada modelo tende a entrar
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            Esta tabela ajuda compras, engenharia e obras a organizar uma conversa tecnica antes de pedir
-                            preco.
+                            Esta tabela ajuda compras, engenharia e obras a organizar uma conversa técnica antes de pedir
+                            preço.
                         </p>
                     </div>
 
@@ -468,14 +468,14 @@ export default async function PostesParaIluminacaoPublicaPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Catalogo tecnico</SectionLabel>
+                        <SectionLabel>Catalogo técnico</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Modelos B&B para postes de iluminacao publica
+                            Modelos B&B para postes de iluminação pública
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            A pagina precisa responder a busca comercial e tecnica ao mesmo tempo. Por isso, a B&B
-                            apresenta os tipos de poste, acessorios e aplicacoes antes do orcamento, deixando claro o
-                            caminho entre demanda urbana e especificacao.
+                            A página precisa responder a busca comercial e técnica ao mesmo tempo. Por isso, a B&B
+                            apresenta os tipos de poste, acessórios e aplicações antes do orçamento, deixando claro o
+                            caminho entre demanda urbana e especificação.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 rounded-2xl">
@@ -499,13 +499,13 @@ export default async function PostesParaIluminacaoPublicaPage() {
             <section className="bg-industrial-50 py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Intencao comercial</SectionLabel>
+                        <SectionLabel>Intenção comercial</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Buscas que esta pagina precisa resolver
+                            Buscas que esta página precisa resolver
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            A busca por postes para iluminacao publica mistura aplicacao, produto, fabrica, fornecedor,
-                            bracos, suportes e normas. Separar cada intencao reduz atrito antes do orcamento.
+                            A busca por postes para iluminação pública mistura aplicação, produto, fabrica, fornecedor,
+                            braços, suportes e normas. Separar cada intenção reduz atrito antes do orçamento.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 bg-white rounded-2xl">
@@ -528,11 +528,11 @@ export default async function PostesParaIluminacaoPublicaPage() {
                     <div className="space-y-5">
                         <SectionLabel>Norma e acabamento</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Especificacao que evita retrabalho na obra
+                            Especificação que evita retrabalho na obra
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            O comprador de postes para iluminacao publica nao precisa apenas de preco. Precisa de um
-                            produto compativel com ambiente, luminaria, fixacao, memorial tecnico, prazo e fiscalizacao.
+                            O comprador de postes para iluminação pública não precisa apenas de preço. Precisa de um
+                            produto compatível com ambiente, luminária, fixação, memorial técnico, prazo e fiscalização.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 bg-white rounded-2xl">
@@ -553,13 +553,13 @@ export default async function PostesParaIluminacaoPublicaPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Dados para cotacao</SectionLabel>
+                        <SectionLabel>Dados para cotação</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Informacoes que evitam orcamento incompleto
+                            Informações que evitam orçamento incompleto
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Iluminacao publica costuma envolver volume, prazo, memoriais e etapas de obra. Quanto mais
-                            claro o briefing, mais rapido o time comercial consegue orientar o modelo certo.
+                            Iluminação pública costuma envolver volume, prazo, memoriais e etapas de obra. Quanto mais
+                            claro o briefing, mais rápido o time comercial consegue orientar o modelo certo.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 rounded-2xl">
@@ -585,7 +585,7 @@ export default async function PostesParaIluminacaoPublicaPage() {
                             Produtos que sustentam projetos urbanos
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            A pagina de aplicacao distribui autoridade para linhas tecnicas e ajuda o comprador a
+                            A página de aplicação distribui autoridade para linhas técnicas e ajuda o comprador a
                             comparar caminhos antes do contato comercial.
                         </p>
                     </div>
@@ -615,11 +615,11 @@ export default async function PostesParaIluminacaoPublicaPage() {
                     <div className="mb-12 max-w-3xl space-y-5">
                         <SectionLabel>Galeria indexavel</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Imagens de postes aplicados em areas urbanas
+                            Imagens de postes aplicados em áreas urbanas
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Fotos por aplicacao ajudam o lead a reconhecer o contexto do projeto e reforcam sinais para
-                            busca organica e Google Imagens.
+                            Fotos por aplicação ajudam o lead a reconhecer o contexto do projeto e reforçam sinais para
+                            busca orgânica e Google Imagens.
                         </p>
                     </div>
                     <div className="grid gap-5 md:grid-cols-4">
@@ -711,11 +711,11 @@ export default async function PostesParaIluminacaoPublicaPage() {
                     <div className="space-y-5">
                         <SectionLabel>Interlinking P0</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Proximos passos para comprar com especificacao tecnica
+                            Próximos passos para comprar com especificação técnica
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            A pagina conecta fabricante, linhas de postes, bracos, catalogos, aplicacoes e artigos
-                            tecnicos para reduzir duvida antes da cotacao.
+                            A página conecta fabricante, linhas de postes, braços, catálogos, aplicações e artigos
+                            técnicos para reduzir duvida antes da cotação.
                         </p>
                     </div>
                     <div className="grid gap-3 sm:grid-cols-2">
@@ -739,11 +739,11 @@ export default async function PostesParaIluminacaoPublicaPage() {
                         <div className="mb-12 max-w-3xl space-y-5">
                             <SectionLabel>Prova real</SectionLabel>
                             <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                                Obras ajudam a validar aplicacao e capacidade
+                                Obras ajudam a validar aplicação e capacidade
                             </h2>
                             <p className="text-base leading-relaxed text-industrial-600">
-                                A prova local de fabrica e portfolio sustenta a ambicao nacional quando aparece conectada
-                                a paginas especificas.
+                                A prova local de fabrica e portfolio sustenta a ambição nacional quando aparece conectada
+                                a páginas específicas.
                             </p>
                         </div>
                         <div className="grid gap-5 md:grid-cols-3">
@@ -779,10 +779,10 @@ export default async function PostesParaIluminacaoPublicaPage() {
                     <div className="space-y-5">
                         <SectionLabel>Perguntas frequentes</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Duvidas comuns antes do orcamento
+                            Duvidas comuns antes do orçamento
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Respostas para compradores que precisam transformar uma demanda urbana em briefing tecnico.
+                            Respostas para compradores que precisam transformar uma demanda urbana em briefing técnico.
                         </p>
                     </div>
                     <div className="space-y-4">
@@ -803,18 +803,18 @@ export default async function PostesParaIluminacaoPublicaPage() {
                 <div className="container mx-auto grid gap-8 px-4 lg:grid-cols-[1fr_auto] lg:items-center">
                     <div>
                         <h2 className="text-3xl font-black uppercase leading-tight text-industrial-950 md:text-5xl">
-                            Envie a demanda da obra publica ou urbana
+                            Envie a demanda da obra pública ou urbana
                         </h2>
                         <p className="mt-4 max-w-3xl text-base font-bold leading-relaxed text-industrial-800">
-                            Informe local, aplicacao, quantidade, altura desejada, luminarias, fixacao, acabamento e prazo.
-                            A B&B ajuda a organizar a especificacao para orcamento.
+                            Informe local, aplicação, quantidade, altura desejada, luminárias, fixação, acabamento e prazo.
+                            A B&B ajuda a organizar a especificação para orçamento.
                         </p>
                     </div>
                     <div className="flex flex-col gap-4 sm:flex-row lg:flex-col">
                         <WhatsAppLink
                             message={whatsappMessage}
                             className="inline-flex h-14 items-center justify-center gap-3 bg-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-industrial-800 rounded-lg"
-                            aria-label="Falar com especialista sobre postes para iluminacao publica"
+                            aria-label="Falar com especialista sobre postes para iluminação pública"
                         >
                             <MessageCircle className="size-5" aria-hidden="true" />
                             Falar com especialista
@@ -824,7 +824,7 @@ export default async function PostesParaIluminacaoPublicaPage() {
                             className="inline-flex h-14 items-center justify-center gap-3 border-2 border-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-white rounded-lg"
                         >
                             <FileText className="size-5" aria-hidden="true" />
-                            Ver catalogos
+                            Ver catálogos
                         </Link>
                     </div>
                 </div>
@@ -842,7 +842,7 @@ export default async function PostesParaIluminacaoPublicaPage() {
                     </Link>
                     <Link href="/downloads" className="flex items-center gap-4 border border-industrial-200 p-5 hover:border-industrial-950 rounded-lg">
                         <Ruler className="size-6 text-accent-dark" aria-hidden="true" />
-                        <span className="text-sm font-black uppercase tracking-widest">Catalogos e desenhos tecnicos</span>
+                        <span className="text-sm font-black uppercase tracking-widest">Catálogos e desenhos técnicos</span>
                     </Link>
                 </div>
             </section>

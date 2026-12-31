@@ -25,10 +25,10 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
     if (legacyCategoryRedirects[categorySlug]) {
         return {
             title: {
-                absolute: "Postes Metalicos e Galvanizados | Fabrica B&B",
+                absolute: "Postes Metálicos e Galvanizados | Fabrica B&B",
             },
             description:
-                "Postes metalicos e galvanizados direto da fabrica: modelos retos, teleconicos, curvos e ornamentais para iluminacao publica, condominios e obras.",
+                "Postes metálicos e galvanizados direto da fabrica: modelos retos, teleconicos, curvos e ornamentais para iluminação pública, condomínios e obras.",
             robots: {
                 index: false,
                 follow: true,
@@ -48,7 +48,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
 
         return {
             title: {
-                absolute: `${category.title} | Produtos B&B Iluminacao`,
+                absolute: `${category.title} | Produtos B&B Iluminação`,
             },
             description: category.description,
             robots: isPrimaryCatalogCategory(category.slug)
@@ -87,7 +87,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
     if (productAsCategory) {
         return {
             title: {
-                absolute: `${productAsCategory.name} | B&B Iluminacao`,
+                absolute: `${productAsCategory.name} | B&B Iluminação`,
             },
             description: productAsCategory.description,
             alternates: {
@@ -97,7 +97,7 @@ export async function generateMetadata({ params }: CategoryPageProps): Promise<M
     }
 
     return {
-        title: "Linha de produtos nao encontrada",
+        title: "Linha de produtos não encontrada",
         robots: {
             index: false,
             follow: false,

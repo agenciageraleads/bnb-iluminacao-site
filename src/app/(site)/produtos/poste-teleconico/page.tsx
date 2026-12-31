@@ -38,25 +38,25 @@ import {
 
 const pageUrl = "https://bebiluminacao.com.br/produtos/poste-teleconico"
 const pageDescription =
-    "Poste teleconico galvanizado, reto, curvo, flangeado ou engastado para iluminacao publica, avenidas, condominios e estacionamentos. Orcamento B&B."
+    "Poste teleconico galvanizado, reto, curvo, flangeado ou engastado para iluminação pública, avenidas, condomínios e estacionamentos. Orçamento B&B."
 const whatsappMessage =
-    "Ola, vim pela pagina de poste teleconico e quero solicitar um orcamento tecnico."
+    "Olá, vim pela página de poste teleconico e quero solicitar um orçamento técnico."
 const heroImage = "/images/produtos/poste-reto-avenida-dia.png"
 const productGallery = [
     createSeoImage("posteRetoAvenidaDia", {
-        alt: "Poste teleconico reto para avenida e iluminacao publica",
+        alt: "Poste teleconico reto para avenida e iluminação pública",
         title: "Poste teleconico reto",
     }),
     createSeoImage("viaIluminadaPosteTeleconicoReto", {
-        alt: "Poste teleconico reto em via publica iluminada a noite",
+        alt: "Poste teleconico reto em via pública iluminada a noite",
         title: "Poste teleconico reto em via",
     }),
     createSeoImage("viaIluminadaPosteTeleconicoCurvo", {
-        alt: "Postes teleconicos curvos em via publica com iluminacao noturna",
+        alt: "Postes teleconicos curvos em via pública com iluminação noturna",
         title: "Poste teleconico curvo em via",
     }),
     createSeoImage("posteMetalicoCurvoInstaladoViaUrbana", {
-        alt: "Poste metalico curvo instalado em via urbana com rede aerea ao fundo",
+        alt: "Poste metálico curvo instalado em via urbana com rede aérea ao fundo",
         title: "Poste curvo instalado",
     }),
 ]
@@ -79,7 +79,7 @@ export const metadata: Metadata = {
                 url: `https://bebiluminacao.com.br${heroImage}`,
                 width: 1200,
                 height: 630,
-                alt: "Poste metalico para iluminacao urbana",
+                alt: "Poste metálico para iluminação urbana",
             },
         ],
     },
@@ -88,22 +88,22 @@ export const metadata: Metadata = {
 const highlights = [
     {
         title: "Reto ou curvo",
-        description: "Escolha conforme avanco da luminaria, area de cobertura e leitura visual do projeto.",
+        description: "Escolha conforme avanço da luminária, área de cobertura e leitura visual do projeto.",
         icon: Ruler,
     },
     {
         title: "Engastado ou flangeado",
-        description: "Fixacao definida junto ao projeto civil, base, fundacao, chumbadores e local de instalacao.",
+        description: "Fixação definida junto ao projeto civil, base, fundação, chumbadores e local de instalação.",
         icon: ClipboardCheck,
     },
     {
-        title: "Acabamento tecnico",
-        description: "Galvanizacao, pintura eletrostatica ou pintura sob especificacao conforme ambiente e memorial.",
+        title: "Acabamento técnico",
+        description: "Galvanização, pintura eletrostática ou pintura sob especificação conforme ambiente e memorial.",
         icon: ShieldCheck,
     },
     {
         title: "Atendimento nacional",
-        description: "Fabrica em Goiania como prova de origem, com atendimento para projetos em todo o Brasil.",
+        description: "Fabrica em Goiânia como prova de origem, com atendimento para projetos em todo o Brasil.",
         icon: Truck,
     },
 ]
@@ -111,109 +111,109 @@ const highlights = [
 const modelOptions = [
     {
         title: "Poste teleconico reto (TR)",
-        use: "Vias, patios e estacionamentos",
+        use: "Vias, pátios e estacionamentos",
         description:
-            "Solucao de geometria objetiva para areas que precisam de poste vertical, compatibilizacao de luminaria e instalacao limpa.",
+            "Solução de geometria objetiva para áreas que precisam de poste vertical, compatibilização de luminária e instalação limpa.",
         image: "/images/produtos/poste-reto-avenida-dia.png",
     },
     {
         title: "Poste teleconico curvo simples (TCS)",
         use: "Ruas, acessos e calcadas",
         description:
-            "Aplicacao indicada quando a luminaria precisa avancar para um lado, ajudando a direcionar a iluminacao sobre a via ou passagem.",
+            "Aplicação indicada quando a luminária precisa avançar para um lado, ajudando a direcionar a iluminação sobre a via ou passagem.",
         image: "/images/produtos/poste-curvo-simples-rua-noite.png",
     },
     {
         title: "Poste teleconico curvo duplo (TCD)",
         use: "Avenidas e canteiros centrais",
         description:
-            "Modelo usado quando o projeto pede iluminacao em dois sentidos, especialmente em canteiros, avenidas e areas amplas.",
+            "Modelo usado quando o projeto pede iluminação em dois sentidos, especialmente em canteiros, avenidas e áreas amplas.",
         image: "/images/produtos/poste-curvo-duplo-avenida-dia.png",
     },
 ]
 
 const specificationRows = [
-    ["Aplicacao", "Iluminacao publica, loteamentos, condominios, estacionamentos, patios e areas urbanas."],
-    ["Formato", "Reto, curvo simples ou curvo duplo, conforme luminaria, avanco e area de cobertura."],
-    ["Fixacao", "Engastado, flangeado, base e chumbadores conforme projeto civil e condicao de instalacao."],
-    ["Acabamento", "Galvanizacao, pintura eletrostatica ou pintura sob especificacao do ambiente."],
-    ["Altura", "Definida conforme estudo luminotecnico, local de aplicacao, luminaria e memoriais do projeto."],
-    ["Compra", "Orcamento tecnico com modelo, quantidade, cidade/UF, prazo, acabamento e documentos disponiveis."],
+    ["Aplicação", "Iluminação pública, loteamentos, condomínios, estacionamentos, pátios e áreas urbanas."],
+    ["Formato", "Reto, curvo simples ou curvo duplo, conforme luminária, avanço e área de cobertura."],
+    ["Fixação", "Engastado, flangeado, base e chumbadores conforme projeto civil e condição de instalação."],
+    ["Acabamento", "Galvanização, pintura eletrostática ou pintura sob especificação do ambiente."],
+    ["Altura", "Definida conforme estudo luminotecnico, local de aplicação, luminária e memoriais do projeto."],
+    ["Compra", "Orçamento técnico com modelo, quantidade, cidade/UF, prazo, acabamento e documentos disponíveis."],
 ]
 
 const decisionRows = [
-    ["Reto", "Patios, estacionamentos, condominios e vias", "Quando o projeto pede linha objetiva e luminaria no topo ou em suporte."],
-    ["Curvo simples", "Ruas, acessos, calcadas e areas laterais", "Quando o ponto de luz precisa avancar para um unico lado."],
+    ["Reto", "Pátios, estacionamentos, condomínios e vias", "Quando o projeto pede linha objetiva e luminária no topo ou em suporte."],
+    ["Curvo simples", "Ruas, acessos, calcadas e áreas laterais", "Quando o ponto de luz precisa avançar para um único lado."],
     ["Curvo duplo", "Avenidas, canteiros centrais e vias largas", "Quando o projeto precisa iluminar dois sentidos ou lados opostos."],
-    ["Engastado", "Instalacoes com poste embutido no solo", "Quando o projeto civil preve fundacao para engastamento."],
-    ["Flangeado", "Bases, lajes, chumbadores e areas com manutencao prevista", "Quando a fixacao precisa de base aparafusada conforme projeto."],
+    ["Engastado", "Instalações com poste embutido no solo", "Quando o projeto civil prevê fundação para engastamento."],
+    ["Flangeado", "Bases, lajes, chumbadores e áreas com manutenção prevista", "Quando a fixação precisa de base aparafusada conforme projeto."],
 ]
 
 const searchIntentRows = [
-    ["Poste teleconico", "Entender modelo, aplicacao, altura, fixacao e acabamento antes da cotacao."],
-    ["Postes teleconicos", "Comparar familia de modelos para vias, loteamentos, condominios e estacionamentos."],
-    ["Poste teleconico galvanizado", "Validar acabamento para durabilidade e resistencia em ambiente externo."],
-    ["Fabricante de postes teleconicos", "Comprar com origem fabril, suporte tecnico e atendimento nacional."],
-    ["Postes teleconicos direto da fabrica", "Reduzir intermediacao e alinhar modelo, fixacao, acabamento e prazo antes da proposta."],
-    ["Poste teleconico reto ou curvo", "Escolher geometria conforme luminaria, avanco, via e manutencao."],
+    ["Poste teleconico", "Entender modelo, aplicação, altura, fixação e acabamento antes da cotação."],
+    ["Postes teleconicos", "Comparar família de modelos para vias, loteamentos, condomínios e estacionamentos."],
+    ["Poste teleconico galvanizado", "Validar acabamento para durabilidade e resistência em ambiente externo."],
+    ["Fabricante de postes teleconicos", "Comprar com origem fabril, suporte técnico e atendimento nacional."],
+    ["Postes teleconicos direto da fabrica", "Reduzir intermediação e alinhar modelo, fixação, acabamento e prazo antes da proposta."],
+    ["Poste teleconico reto ou curvo", "Escolher geometria conforme luminária, avanço, via e manutenção."],
 ]
 
 const complianceRows = [
-    ["Material", "Aco carbono ou estrutural definido conforme projeto, altura, esforcos e aplicacao."],
-    ["NBR 14744", "Referencia tecnica para postes de aco quando aplicavel ao escopo do produto."],
-    ["NBR 6323", "Referencia para galvanizacao a fogo quando o projeto especifica poste teleconico galvanizado."],
-    ["Fixacao", "Engastado ou flangeado conforme base, solo, chumbadores, manutencao e obra civil."],
-    ["Briefing", "Modelo, altura, luminaria, quantidade, cidade/UF, acabamento, prazo e memorial quando houver."],
+    ["Material", "Aço carbono ou estrutural definido conforme projeto, altura, esforços e aplicação."],
+    ["NBR 14744", "Referencia técnica para postes de aço quando aplicável ao escopo do produto."],
+    ["NBR 6323", "Referencia para galvanização a fogo quando o projeto específica poste teleconico galvanizado."],
+    ["Fixação", "Engastado ou flangeado conforme base, solo, chumbadores, manutenção e obra civil."],
+    ["Briefing", "Modelo, altura, luminária, quantidade, cidade/UF, acabamento, prazo e memorial quando houver."],
 ]
 
 const productLineRows = [
-    ["TR", "Poste teleconico reto", "Patios, estacionamentos, vias internas e aplicacoes com luminaria no topo ou em suporte."],
-    ["TCS", "Poste teleconico curvo simples", "Ruas, acessos, calcadas e vias onde o ponto de luz precisa avancar para um lado."],
-    ["TCD", "Poste teleconico curvo duplo", "Avenidas, canteiros centrais e areas onde o projeto precisa iluminar dois sentidos."],
-    ["Engastado", "Fixacao no solo", "Quando o projeto civil preve parte do poste embutida na fundacao."],
-    ["Flangeado", "Base aparafusada", "Quando a instalacao usa base, chumbadores e manutencao planejada."],
+    ["TR", "Poste teleconico reto", "Pátios, estacionamentos, vias internas e aplicações com luminária no topo ou em suporte."],
+    ["TCS", "Poste teleconico curvo simples", "Ruas, acessos, calcadas e vias onde o ponto de luz precisa avançar para um lado."],
+    ["TCD", "Poste teleconico curvo duplo", "Avenidas, canteiros centrais e áreas onde o projeto precisa iluminar dois sentidos."],
+    ["Engastado", "Fixação no solo", "Quando o projeto civil prevê parte do poste embutida na fundação."],
+    ["Flangeado", "Base aparafusada", "Quando a instalação usa base, chumbadores e manutenção planejada."],
 ]
 
 const finishOptions = [
     {
         title: "Poste teleconico galvanizado",
-        description: "Alternativa para ambientes que exigem maior protecao contra corrosao e durabilidade operacional.",
+        description: "Alternativa para ambientes que exigem maior proteção contra corrosão e durabilidade operacional.",
         icon: ShieldCheck,
     },
     {
-        title: "Pintura eletrostatica",
-        description: "Acabamento para padronizacao visual, identidade do empreendimento e protecao adicional.",
+        title: "Pintura eletrostática",
+        description: "Acabamento para padronização visual, identidade do empreendimento e proteção adicional.",
         icon: Paintbrush,
     },
     {
-        title: "Sob especificacao",
-        description: "Definicao conforme memorial, ambiente, volume, prazo, luminaria, fixacao e padrao do projeto.",
+        title: "Sob especificação",
+        description: "Definição conforme memorial, ambiente, volume, prazo, luminária, fixação e padrão do projeto.",
         icon: FileText,
     },
 ]
 
 const applicationCards = [
     {
-        title: "Iluminacao publica",
-        description: "Vias, avenidas, pracas e areas urbanas com necessidade de padrao tecnico e repetibilidade.",
+        title: "Iluminação pública",
+        description: "Vias, avenidas, praças e áreas urbanas com necessidade de padrão técnico e repetibilidade.",
         href: "/postes-para-iluminacao-publica",
         icon: Landmark,
     },
     {
         title: "Loteamentos",
-        description: "Projetos em volume que pedem padronizacao visual, prazo e suporte para especificacao.",
+        description: "Projetos em volume que pedem padronização visual, prazo e suporte para especificação.",
         href: "/postes-para-loteamentos",
         icon: Building2,
     },
     {
-        title: "Condominios",
-        description: "Aplicacoes residenciais e comerciais com combinacao de durabilidade, acabamento e desenho urbano.",
+        title: "Condomínios",
+        description: "Aplicações residenciais e comerciais com combinação de durabilidade, acabamento e desenho urbano.",
         href: "/postes-para-condominios",
         icon: ShieldCheck,
     },
     {
-        title: "Estacionamentos e areas industriais",
-        description: "Patios, galpoes, estacionamentos, acessos e circulacao interna com demanda operacional.",
+        title: "Estacionamentos e áreas industriais",
+        description: "Pátios, galpões, estacionamentos, acessos e circulação interna com demanda operacional.",
         href: "/postes-para-estacionamentos",
         icon: Factory,
     },
@@ -241,7 +241,7 @@ const primaryInternalLinks = [
         icon: Zap,
     },
     {
-        label: "Aplicacao em iluminacao publica",
+        label: "Aplicação em iluminação pública",
         href: "/postes-para-iluminacao-publica",
         icon: Landmark,
     },
@@ -249,58 +249,58 @@ const primaryInternalLinks = [
 
 const secondaryInternalLinks = [
     ["Postes para loteamentos", "/postes-para-loteamentos"],
-    ["Postes para condominios", "/postes-para-condominios"],
-    ["Postes para pracas", "/postes-para-pracas"],
+    ["Postes para condomínios", "/postes-para-condominios"],
+    ["Postes para praças", "/postes-para-pracas"],
     ["Postes para estacionamentos", "/postes-para-estacionamentos"],
-    ["Altura de poste para iluminacao publica", "/blog/altura-de-poste-para-iluminacao-publica"],
+    ["Altura de poste para iluminação pública", "/blog/altura-de-poste-para-iluminacao-publica"],
     ["Poste teleconico ou reto", "/blog/poste-teleconico-ou-reto"],
     ["Poste flangeado ou engastado", "/blog/poste-flangeado-ou-engastado"],
-    ["Normas para postes de iluminacao", "/blog/normas-para-postes-de-iluminacao"],
+    ["Normas para postes de iluminação", "/blog/normas-para-postes-de-iluminacao"],
     ["Poste galvanizado ou pintado", "/blog/poste-galvanizado-ou-pintado"],
     ["Poste curvo simples", "/produtos/poste-curvo-simples"],
-    ["Suporte para luminaria publica", "/produtos/suporte-para-luminaria-publica"],
-    ["Chumbador para poste metalico", "/produtos/chumbador-para-poste-metalico"],
+    ["Suporte para luminária pública", "/produtos/suporte-para-luminaria-publica"],
+    ["Chumbador para poste metálico", "/produtos/chumbador-para-poste-metalico"],
     ["Poste curvo duplo", "/produtos/poste-curvo-duplo"],
-    ["Poste metalico galvanizado", "/produtos/poste-metalico-galvanizado"],
-    ["Catalogos e downloads", "/downloads"],
+    ["Poste metálico galvanizado", "/produtos/poste-metalico-galvanizado"],
+    ["Catálogos e downloads", "/downloads"],
     ["Obras realizadas", "/obras"],
 ]
 
 const faq = [
     {
-        question: "O que e um poste teleconico?",
+        question: "O que é um poste teleconico?",
         answer:
-            "E um poste metalico com geometria afunilada ao longo da altura, usado em projetos de iluminacao urbana, vias, condominios, loteamentos, pracas, patios e estacionamentos.",
+            "E um poste metálico com geometria afunilada ao longo da altura, usado em projetos de iluminação urbana, vias, condomínios, loteamentos, praças, pátios e estacionamentos.",
     },
     {
         question: "A B&B trabalha com poste teleconico reto e curvo?",
         answer:
-            "Sim. A pagina organiza os modelos reto, curvo simples e curvo duplo para orientar a conversa tecnica antes do orcamento.",
+            "Sim. A página organiza os modelos reto, curvo simples e curvo duplo para orientar a conversa técnica antes do orçamento.",
     },
     {
-        question: "Qual a diferenca entre poste engastado e flangeado?",
+        question: "Qual a diferença entre poste engastado e flangeado?",
         answer:
-            "O engastado e instalado com parte do poste embutida na fundacao. O flangeado utiliza base aparafusada com chumbadores, conforme projeto civil e local de instalacao.",
+            "O engastado e instalado com parte do poste embutida na fundação. O flangeado utiliza base aparafusada com chumbadores, conforme projeto civil e local de instalação.",
     },
     {
-        question: "A B&B atende somente Goiania e Goias?",
+        question: "A B&B atende somente Goiânia e Goiás?",
         answer:
-            "Nao. A fabrica em Goiania comprova origem e capacidade operacional, mas a estrategia comercial para postes teleconicos e nacional.",
+            "Não. A fabrica em Goiânia comprova origem e capacidade operacional, mas a estratégia comercial para postes teleconicos e nacional.",
     },
     {
         question: "Quais dados enviar para cotar poste teleconico?",
         answer:
-            "Envie modelo desejado, aplicacao, altura aproximada, quantidade, cidade e UF, tipo de fixacao, acabamento, luminaria, prazo e, se houver, desenho ou memorial tecnico.",
+            "Envie modelo desejado, aplicação, altura aproximada, quantidade, cidade e UF, tipo de fixação, acabamento, luminária, prazo e, se houver, desenho ou memorial técnico.",
     },
     {
         question: "Quando usar poste teleconico galvanizado?",
         answer:
-            "O poste teleconico galvanizado e indicado quando o projeto exige maior protecao contra corrosao e vida util em ambiente externo. A definicao deve considerar local, memorial, manutencao e acabamento desejado.",
+            "O poste teleconico galvanizado e indicado quando o projeto exige maior proteção contra corrosão e vida útil em ambiente externo. A definição deve considerar local, memorial, manutenção e acabamento desejado.",
     },
     {
         question: "A B&B e fabricante de postes teleconicos?",
         answer:
-            "Sim. A B&B fabrica postes metalicos e teleconicos com orientacao para modelo, fixacao, acabamento e aplicacao, usando Goiania como prova fabril e atendimento nacional para projetos B2B.",
+            "Sim. A B&B fabrica postes metálicos e teleconicos com orientação para modelo, fixação, acabamento e aplicação, usando Goiânia como prova fabril e atendimento nacional para projetos B2B.",
     },
 ]
 
@@ -371,25 +371,25 @@ export default function PosteTeleconicoPage() {
                             Poste Teleconico
                         </h1>
                         <p className="mt-8 max-w-3xl text-base font-medium leading-relaxed text-industrial-200 md:text-xl">
-                            Poste teleconico para iluminacao publica, avenidas, pracas, condominios, loteamentos,
-                            estacionamentos e areas industriais, com orientacao tecnica para modelo, fixacao, acabamento e
-                            orcamento.
+                            Poste teleconico para iluminação pública, avenidas, praças, condomínios, loteamentos,
+                            estacionamentos e áreas industriais, com orientação técnica para modelo, fixação, acabamento e
+                            orçamento.
                         </p>
                         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                             <WhatsAppLink
                                 message={whatsappMessage}
                                 className="inline-flex h-14 items-center justify-center gap-3 bg-accent-premium px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-yellow-300 rounded-lg"
-                                aria-label="Solicitar orcamento de poste teleconico pelo WhatsApp"
+                                aria-label="Solicitar orçamento de poste teleconico pelo WhatsApp"
                             >
                                 <MessageCircle className="size-5" aria-hidden="true" />
-                                Solicitar orcamento
+                                Solicitar orçamento
                             </WhatsAppLink>
                             <Link
                                 href="/downloads"
                                 className="inline-flex h-14 items-center justify-center gap-3 border border-white/25 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-white hover:text-industrial-950 rounded-lg"
                             >
                                 <Download className="size-5" aria-hidden="true" />
-                                Baixar catalogos
+                                Baixar catálogos
                             </Link>
                         </div>
                     </div>
@@ -418,18 +418,18 @@ export default function PosteTeleconicoPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
                     <div className="space-y-6">
-                        <SectionLabel>Produto tecnico</SectionLabel>
+                        <SectionLabel>Produto técnico</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
                             Quando usar poste teleconico
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A busca por poste teleconico normalmente ja vem de uma necessidade tecnica: iluminar uma area,
-                            manter padrao urbano, atender memoriais, compatibilizar luminarias e definir fixacao antes da
+                            A busca por poste teleconico normalmente já vem de uma necessidade técnica: iluminar uma área,
+                            manter padrão urbano, atender memoriais, compatibilizar luminárias e definir fixação antes da
                             compra.
                         </p>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            Esta pagina organiza a conversa para compras, engenharia e obras: modelo, aplicacao, fixacao,
-                            acabamento, documentos e informacoes minimas para um orcamento tecnico.
+                            Esta página organiza a conversa para compras, engenharia e obras: modelo, aplicação, fixação,
+                            acabamento, documentos e informações mínimas para um orçamento técnico.
                         </p>
                     </div>
 
@@ -451,13 +451,13 @@ export default function PosteTeleconicoPage() {
             <section className="bg-industrial-50 py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Intencao de busca</SectionLabel>
+                        <SectionLabel>Intenção de busca</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Variacoes que a pagina precisa cobrir
+                            Variações que a página precisa cobrir
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
                             A SERP de teleconicos mistura fabricante, revenda e produto fechado. A B&B precisa responder
-                            as variacoes principais em uma pagina tecnicamente completa, sem depender de texto generico.
+                            as variações principais em uma página tecnicamente completa, sem depender de texto genérico.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 bg-white rounded-2xl">
@@ -483,8 +483,8 @@ export default function PosteTeleconicoPage() {
                             Reto, curvo simples e curvo duplo
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            A geometria do poste deve seguir o ambiente, o posicionamento da luminaria e o objetivo de
-                            iluminacao. A B&B orienta a escolha antes da proposta.
+                            A geometria do poste deve seguir o ambiente, o posicionamento da luminária e o objetivo de
+                            iluminação. A B&B orienta a escolha antes da proposta.
                         </p>
                     </div>
                     <div className="grid gap-5 md:grid-cols-3">
@@ -519,11 +519,11 @@ export default function PosteTeleconicoPage() {
                     <div className="space-y-5">
                         <SectionLabel>Linha Urban</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            TR, TCS e TCD na especificacao de postes teleconicos
+                            TR, TCS e TCD na especificação de postes teleconicos
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Em compra tecnica, o comprador precisa sair da busca ampla por poste teleconico para uma sigla, um modelo,
-                            uma aplicacao e uma forma de fixacao. Este mapa reduz ambiguidade antes do orcamento.
+                            Em compra técnica, o comprador precisa sair da busca ampla por poste teleconico para uma sigla, um modelo,
+                            uma aplicação e uma forma de fixação. Este mapa reduz ambiguidade antes do orçamento.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 rounded-2xl">
@@ -553,12 +553,12 @@ export default function PosteTeleconicoPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Fixacao e escolha</SectionLabel>
+                        <SectionLabel>Fixação e escolha</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Como transformar demanda em especificacao
+                            Como transformar demanda em especificação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Antes de comparar preco, vale confirmar o tipo de uso, o modelo, a fixacao e o acabamento.
+                            Antes de comparar preço, vale confirmar o tipo de uso, o modelo, a fixação e o acabamento.
                             Isso reduz retrabalho entre compras, obra e engenharia.
                         </p>
                     </div>
@@ -585,11 +585,11 @@ export default function PosteTeleconicoPage() {
                     <div className="space-y-5">
                         <SectionLabel>Norma e briefing</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Criterios para especificar poste teleconico
+                            Critérios para especificar poste teleconico
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            O comprador precisa comparar mais que preco. A especificacao correta depende de material,
-                            acabamento, norma aplicavel, fixacao, luminaria, altura e ambiente.
+                            O comprador precisa comparar mais que preço. A especificação correta depende de material,
+                            acabamento, norma aplicável, fixação, luminária, altura e ambiente.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 bg-white rounded-2xl">
@@ -612,10 +612,10 @@ export default function PosteTeleconicoPage() {
                     <div className="space-y-5">
                         <SectionLabel>Acabamento</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Galvanizado, pintado ou sob especificacao
+                            Galvanizado, pintado ou sob especificação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            O acabamento deve considerar ambiente, durabilidade esperada, padrao visual, manutencao e
+                            O acabamento deve considerar ambiente, durabilidade esperada, padrão visual, manutenção e
                             memoriais do projeto.
                         </p>
                     </div>
@@ -641,13 +641,13 @@ export default function PosteTeleconicoPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto px-4">
                     <div className="mb-12 max-w-3xl space-y-5">
-                        <SectionLabel>Aplicacoes</SectionLabel>
+                        <SectionLabel>Aplicações</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
                             Onde o poste teleconico entra no cluster B&B
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Esta pagina aprofunda o produto e distribui o comprador para aplicacoes, fabricante, hub de
-                            postes e catalogos.
+                            Esta página aprofunda o produto e distribui o comprador para aplicações, fabricante, hub de
+                            postes e catálogos.
                         </p>
                     </div>
                     <div className="grid gap-4 md:grid-cols-4">
@@ -667,7 +667,7 @@ export default function PosteTeleconicoPage() {
                                     </h3>
                                     <p className="mt-3 text-sm leading-relaxed text-industrial-600">{card.description}</p>
                                     <span className="mt-5 inline-flex items-center gap-2 text-[11px] font-black uppercase tracking-widest text-industrial-500 group-hover:text-industrial-950">
-                                        Ver aplicacao
+                                        Ver aplicação
                                         <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                                     </span>
                                 </Link>
@@ -682,11 +682,11 @@ export default function PosteTeleconicoPage() {
                     <div className="space-y-5">
                         <SectionLabel>Downloads</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Datasheets e desenhos para iniciar a conversa tecnica
+                            Datasheets e desenhos para iniciar a conversa técnica
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            Use os documentos disponiveis como ponto de partida. A confirmacao final de modelo, altura,
-                            fixacao e acabamento deve acontecer no orcamento tecnico.
+                            Use os documentos disponíveis como ponto de partida. A confirmação final de modelo, altura,
+                            fixação e acabamento deve acontecer no orçamento técnico.
                         </p>
                     </div>
                     <div className="grid gap-3">
@@ -713,7 +713,7 @@ export default function PosteTeleconicoPage() {
                             href="/downloads"
                             className="group flex items-center justify-between gap-4 border border-white/10 bg-white/5 p-5 text-sm font-black uppercase tracking-widest text-white transition-colors hover:border-accent-premium rounded-lg"
                         >
-                            Ver todos os catalogos
+                            Ver todos os catálogos
                             <ArrowRight className="size-4 shrink-0 text-accent-premium transition-transform group-hover:translate-x-1" aria-hidden="true" />
                         </Link>
                     </div>
@@ -728,8 +728,8 @@ export default function PosteTeleconicoPage() {
                             Duvidas comuns sobre poste teleconico
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Respostas objetivas para compradores que precisam sair da busca generica e chegar a um
-                            briefing tecnico.
+                            Respostas objetivas para compradores que precisam sair da busca genérica e chegar a um
+                            briefing técnico.
                         </p>
                     </div>
                     <div className="space-y-4">
@@ -753,8 +753,8 @@ export default function PosteTeleconicoPage() {
                             Envie o projeto para cotar poste teleconico
                         </h2>
                         <p className="mt-4 max-w-3xl text-base font-bold leading-relaxed text-industrial-800">
-                            Informe aplicacao, modelo, altura aproximada, quantidade, cidade/UF, fixacao, acabamento,
-                            luminaria e prazo. A equipe B&B organiza a especificacao para orcamento.
+                            Informe aplicação, modelo, altura aproximada, quantidade, cidade/UF, fixação, acabamento,
+                            luminária e prazo. A equipe B&B organiza a especificação para orçamento.
                         </p>
                     </div>
                     <div className="flex flex-col gap-4 sm:flex-row lg:flex-col">
@@ -771,7 +771,7 @@ export default function PosteTeleconicoPage() {
                             className="inline-flex h-14 items-center justify-center gap-3 border-2 border-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-white rounded-lg"
                         >
                             <Download className="size-5" aria-hidden="true" />
-                            Baixar catalogos
+                            Baixar catálogos
                         </Link>
                     </div>
                 </div>

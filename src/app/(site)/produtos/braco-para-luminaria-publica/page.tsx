@@ -36,55 +36,55 @@ import {
 
 const pageUrl = "https://bebiluminacao.com.br/produtos/braco-para-luminaria-publica"
 const pageDescription =
-    "Braco para luminaria publica em aco: bracos retos, curvos e suportes para postes, ruas, pracas e condominios com orcamento tecnico B&B."
+    "Braço para luminária pública em aço: braços retos, curvos e suportes para postes, ruas, praças e condomínios com orçamento técnico B&B."
 const whatsappMessage =
-    "Ola, vim pela pagina de braco para luminaria publica e quero solicitar um orcamento tecnico."
+    "Olá, vim pela página de braço para luminária pública e quero solicitar um orçamento técnico."
 const heroImage = "https://bebiluminacao.com.br/api/media/file/braco-reto-luminaria.png"
 const backgroundImage = "/images/seo/postes-metalicos/praca-iluminada-luminaria-redonda.jpg"
 const productGallery = [
     {
         src: "https://bebiluminacao.com.br/api/media/file/braco-reto-luminaria.png",
-        alt: "Braco reto metalico para luminaria publica em poste de iluminacao",
-        title: "Braco reto para luminaria",
+        alt: "Braço reto metálico para luminária pública em poste de iluminação",
+        title: "Braço reto para luminária",
     },
     {
         src: "https://bebiluminacao.com.br/api/media/file/braco-curvo-luminaria.png",
-        alt: "Braco curvo metalico para luminaria publica e vias urbanas",
-        title: "Braco curvo para luminaria",
+        alt: "Braço curvo metálico para luminária pública e vias urbanas",
+        title: "Braço curvo para luminária",
     },
     {
         src: "https://bebiluminacao.com.br/api/media/file/suporte-1-luminaria.png",
-        alt: "Suporte metalico para uma luminaria publica",
-        title: "Suporte para uma luminaria",
+        alt: "Suporte metálico para uma luminária pública",
+        title: "Suporte para uma luminária",
     },
     {
         src: "https://bebiluminacao.com.br/api/media/file/suporte-2-luminarias.png",
-        alt: "Suporte metalico para duas luminarias publicas",
-        title: "Suporte para duas luminarias",
+        alt: "Suporte metálico para duas luminárias públicas",
+        title: "Suporte para duas luminárias",
     },
     {
         src: "https://bebiluminacao.com.br/api/media/file/suporte-4-luminarias.png",
-        alt: "Suporte metalico para quatro luminarias em area ampla",
-        title: "Suporte para quatro luminarias",
+        alt: "Suporte metálico para quatro luminárias em área ampla",
+        title: "Suporte para quatro luminárias",
     },
 ]
 
 const heroProofs = [
-    "Braco reto, curvo e suporte",
-    "Compatibilidade com poste e luminaria",
-    "Galvanizado ou pintado sob especificacao",
+    "Braço reto, curvo e suporte",
+    "Compatibilidade com poste e luminária",
+    "Galvanizado ou pintado sob especificação",
 ]
 
 export const metadata: Metadata = {
     title: {
-        absolute: "Braco para Luminaria Publica | Fabricante B&B",
+        absolute: "Braço para Luminária Pública | Fabricante B&B",
     },
     description: pageDescription,
     alternates: {
         canonical: pageUrl,
     },
     openGraph: {
-        title: "Braco para Luminaria Publica | Fabricante B&B",
+        title: "Braço para Luminária Pública | Fabricante B&B",
         description: pageDescription,
         url: pageUrl,
         type: "website",
@@ -93,7 +93,7 @@ export const metadata: Metadata = {
                 url: heroImage,
                 width: 1200,
                 height: 630,
-                alt: "Braco metalico para luminaria publica",
+                alt: "Braço metálico para luminária pública",
             },
         ],
     },
@@ -101,43 +101,43 @@ export const metadata: Metadata = {
 
 const productModels = [
     {
-        title: "Braco reto",
-        use: "Postes, ruas e areas objetivas",
+        title: "Braço reto",
+        use: "Postes, ruas e áreas objetivas",
         description:
-            "Opcao para quando a luminaria precisa de afastamento controlado e leitura visual simples no conjunto.",
+            "Opção para quando a luminária precisa de afastamento controlado e leitura visual simples no conjunto.",
         image: "https://bebiluminacao.com.br/api/media/file/braco-reto-luminaria.png",
     },
     {
-        title: "Braco curvo",
-        use: "Vias, calcadas e pracas",
+        title: "Braço curvo",
+        use: "Vias, calcadas e praças",
         description:
-            "Alternativa para projetos que pedem avanco com desenho curvo e compatibilizacao visual com o poste.",
+            "Alternativa para projetos que pedem avanço com desenho curvo e compatibilização visual com o poste.",
         image: "https://bebiluminacao.com.br/api/media/file/braco-curvo-luminaria.png",
     },
     {
-        title: "Suporte para luminaria",
+        title: "Suporte para luminária",
         use: "Um ou mais pontos de luz",
         description:
-            "Solucao para fixar uma ou mais luminarias conforme poste, carga, posicao e desenho do projeto.",
+            "Solução para fixar uma ou mais luminárias conforme poste, carga, posição e desenho do projeto.",
         image: "https://bebiluminacao.com.br/api/media/file/suporte-2-luminarias.png",
     },
 ]
 
 const supportImages = [
     {
-        title: "Braco reto",
+        title: "Braço reto",
         image: "https://bebiluminacao.com.br/api/media/file/braco-reto-luminaria.png",
     },
     {
-        title: "Braco curvo",
+        title: "Braço curvo",
         image: "https://bebiluminacao.com.br/api/media/file/braco-curvo-luminaria.png",
     },
     {
-        title: "Suporte 1 luminaria",
+        title: "Suporte 1 luminária",
         image: "https://bebiluminacao.com.br/api/media/file/suporte-1-luminaria.png",
     },
     {
-        title: "Suporte 2 luminarias",
+        title: "Suporte 2 luminárias",
         image: "https://bebiluminacao.com.br/api/media/file/suporte-2-luminarias.png",
     },
 ]
@@ -145,65 +145,65 @@ const supportImages = [
 const highlights = [
     {
         title: "Compatibilidade",
-        description: "Definicao por poste, luminaria, diametro, fixacao e necessidade de avanco.",
+        description: "Definição por poste, luminária, diâmetro, fixação e necessidade de avanço.",
         icon: Wrench,
     },
     {
-        title: "Orcamento tecnico",
-        description: "Compra orientada por medida, quantidade, aplicacao, cidade de entrega e prazo.",
+        title: "Orçamento técnico",
+        description: "Compra orientada por medida, quantidade, aplicação, cidade de entrega e prazo.",
         icon: ClipboardCheck,
     },
     {
         title: "Acabamento",
-        description: "Galvanizacao, pintura eletrostatica ou acabamento sob especificacao do projeto.",
+        description: "Galvanização, pintura eletrostática ou acabamento sob especificação do projeto.",
         icon: ShieldCheck,
     },
     {
         title: "Entrega nacional",
-        description: "Fabrica em Goiania como prova operacional, com atendimento para todo o Brasil.",
+        description: "Fabrica em Goiânia como prova operacional, com atendimento para todo o Brasil.",
         icon: Truck,
     },
 ]
 
 const specificationRows = [
-    ["Diametro", "Confirmado conforme poste, encaixe, fixacao e luminaria especificada."],
-    ["Avanco", "Definido pelo afastamento desejado da luminaria e pela area que precisa receber luz."],
-    ["Inclinacao", "Ajustada conforme modelo, luminaria, fotometria e leitura do projeto."],
-    ["Fixacao", "Compatibilizada com poste metalico, base, sapata, parafusos ou suporte indicado."],
-    ["Acabamento", "Galvanizacao, pintura eletrostatica ou pintura sob especificacao do ambiente."],
-    ["Compra", "Orcamento com modelo, quantidade, cidade/UF, prazo, acabamento e memorial quando existir."],
+    ["Diâmetro", "Confirmado conforme poste, encaixe, fixação e luminária especificada."],
+    ["Avanço", "Definido pelo afastamento desejado da luminária e pela área que precisa receber luz."],
+    ["Inclinação", "Ajustada conforme modelo, luminária, fotometria e leitura do projeto."],
+    ["Fixação", "Compatibilizada com poste metálico, base, sapata, parafusos ou suporte indicado."],
+    ["Acabamento", "Galvanização, pintura eletrostática ou pintura sob especificação do ambiente."],
+    ["Compra", "Orçamento com modelo, quantidade, cidade/UF, prazo, acabamento e memorial quando existir."],
 ]
 
 const decisionRows = [
-    ["Braco reto", "Projetos com geometria objetiva", "Quando a luminaria precisa avancar de forma simples em relacao ao poste."],
-    ["Braco curvo", "Ruas, pracas, calcadas e areas urbanas", "Quando o projeto pede avanco com desenho curvo ou leitura visual mais urbana."],
-    ["Com sapata", "Compatibilizacao com poste e fixacao", "Quando a fixacao precisa distribuir carga e facilitar montagem conforme desenho."],
-    ["Suporte multiplo", "Pracas, patios e areas amplas", "Quando ha necessidade de uma ou mais luminarias no mesmo conjunto."],
-    ["Sob medida", "Obras, memoriais e reposicao tecnica", "Quando o projeto exige compatibilidade com poste, luminaria ou padrao ja definido."],
+    ["Braço reto", "Projetos com geometria objetiva", "Quando a luminária precisa avançar de forma simples em relação ao poste."],
+    ["Braço curvo", "Ruas, praças, calcadas e áreas urbanas", "Quando o projeto pede avanço com desenho curvo ou leitura visual mais urbana."],
+    ["Com sapata", "Compatibilização com poste e fixação", "Quando a fixação precisa distribuir carga e facilitar montagem conforme desenho."],
+    ["Suporte múltiplo", "Praças, pátios e áreas amplas", "Quando ha necessidade de uma ou mais luminárias no mesmo conjunto."],
+    ["Sob medida", "Obras, memoriais e reposição técnica", "Quando o projeto exige compatibilidade com poste, luminária ou padrão já definido."],
 ]
 
 const applicationCards = [
     {
-        title: "Iluminacao publica",
-        description: "Ruas, avenidas, pracas e obras urbanas com necessidade de padrao tecnico repetivel.",
+        title: "Iluminação pública",
+        description: "Ruas, avenidas, praças e obras urbanas com necessidade de padrão técnico repetivel.",
         href: "/postes-para-iluminacao-publica",
         icon: Landmark,
     },
     {
-        title: "Condominios",
-        description: "Areas internas, acessos, estacionamentos e circulacao com acabamento padronizado.",
+        title: "Condomínios",
+        description: "Áreas internas, acessos, estacionamentos e circulação com acabamento padronizado.",
         href: "/postes-metalicos",
         icon: ShieldCheck,
     },
     {
         title: "Loteamentos",
-        description: "Fornecimento em volume com suporte para escolha de poste, braco e luminaria.",
+        description: "Fornecimento em volume com suporte para escolha de poste, braço e luminária.",
         href: "/postes-metalicos",
         icon: Building2,
     },
     {
-        title: "Patios e industrias",
-        description: "Areas operacionais que pedem robustez, compatibilidade e manutencao planejada.",
+        title: "Pátios e industrias",
+        description: "Áreas operacionais que pedem robustez, compatibilidade e manutenção planejada.",
         href: "/postes-metalicos",
         icon: Factory,
     },
@@ -212,67 +212,67 @@ const applicationCards = [
 const finishOptions = [
     {
         title: "Galvanizado",
-        description: "Indicado quando o ambiente exige protecao contra corrosao e durabilidade externa.",
+        description: "Indicado quando o ambiente exige proteção contra corrosão e durabilidade externa.",
         icon: ShieldCheck,
     },
     {
-        title: "Pintura eletrostatica",
-        description: "Usada para padronizacao visual, identidade do empreendimento e acabamento adicional.",
+        title: "Pintura eletrostática",
+        description: "Usada para padronização visual, identidade do empreendimento e acabamento adicional.",
         icon: Paintbrush,
     },
     {
-        title: "Sob especificacao",
-        description: "Definido conforme memorial, ambiente, luminaria, volume, prazo e padrao de obra.",
+        title: "Sob especificação",
+        description: "Definido conforme memorial, ambiente, luminária, volume, prazo e padrão de obra.",
         icon: FileText,
     },
 ]
 
 const primaryInternalLinks = [
     {
-        label: "Postes para iluminacao publica",
+        label: "Postes para iluminação pública",
         href: "/postes-para-iluminacao-publica",
         icon: Landmark,
     },
     {
-        label: "Postes metalicos compativeis",
+        label: "Postes metálicos compatíveis",
         href: "/postes-metalicos",
         icon: Zap,
     },
 ]
 
 const secondaryInternalLinks = [
-    ["Suporte para luminaria publica", "/produtos/suporte-para-luminaria-publica"],
-    ["Chumbador para poste metalico", "/produtos/chumbador-para-poste-metalico"],
+    ["Suporte para luminária pública", "/produtos/suporte-para-luminaria-publica"],
+    ["Chumbador para poste metálico", "/produtos/chumbador-para-poste-metalico"],
     ["Poste teleconico", "/produtos/poste-teleconico"],
-    ["Suporte para luminaria publica", "/produtos/suporte-para-luminaria-publica"],
-    ["Catalogos e downloads", "/downloads"],
+    ["Suporte para luminária pública", "/produtos/suporte-para-luminaria-publica"],
+    ["Catálogos e downloads", "/downloads"],
 ]
 
 const faq = [
     {
-        question: "O que e um braco para luminaria publica?",
+        question: "O que é um braço para luminária pública?",
         answer:
-            "E o acessorio metalico que posiciona a luminaria em relacao ao poste, definindo avanco, fixacao, alinhamento e compatibilidade do conjunto de iluminacao.",
+            "E o acessório metálico que posiciona a luminária em relação ao poste, definindo avanço, fixação, alinhamento e compatibilidade do conjunto de iluminação.",
     },
     {
-        question: "A B&B fornece braco reto, curvo e suporte para luminaria?",
+        question: "A B&B fornece braço reto, curvo e suporte para luminária?",
         answer:
-            "Sim. A pagina organiza bracos retos, bracos curvos e suportes para orientar a conversa tecnica antes do orcamento.",
+            "Sim. A página organiza braços retos, braços curvos e suportes para orientar a conversa técnica antes do orçamento.",
     },
     {
-        question: "Como escolher a medida do braco para luminaria?",
+        question: "Como escolher a medida do braço para luminária?",
         answer:
-            "A medida depende do poste, da luminaria, do avanco desejado, da area de cobertura, da fixacao e do memorial tecnico quando existir.",
+            "A medida depende do poste, da luminária, do avanço desejado, da área de cobertura, da fixação e do memorial técnico quando existir.",
     },
     {
-        question: "O braco precisa ser galvanizado?",
+        question: "O braço precisa ser galvanizado?",
         answer:
-            "A galvanizacao e uma opcao importante para ambientes externos e maior durabilidade. A definicao final depende do ambiente, acabamento desejado e especificacao do projeto.",
+            "A galvanização e uma opção importante para ambientes externos e maior durabilidade. A definição final depende do ambiente, acabamento desejado e especificação do projeto.",
     },
     {
         question: "Quais dados enviar para cotar?",
         answer:
-            "Envie modelo desejado, quantidade, cidade e UF, poste onde sera instalado, luminaria, avanco ou medida desejada, acabamento, prazo e, se houver, desenho ou memorial.",
+            "Envie modelo desejado, quantidade, cidade e UF, poste onde será instalado, luminária, avanço ou medida desejada, acabamento, prazo e, se houver, desenho ou memorial.",
     },
 ]
 
@@ -280,17 +280,17 @@ function getSchema() {
     return createSchemaGraph([
         createWebPageSchema({
             url: pageUrl,
-            name: "Braco para Luminaria Publica",
+            name: "Braço para Luminária Pública",
             description: pageDescription,
         }),
         createBreadcrumbSchema(pageUrl, [
             { name: "Inicio", item: SITE_URL },
             { name: "Produtos", item: `${SITE_URL}/produtos` },
-            { name: "Braco para Luminaria Publica", item: pageUrl },
+            { name: "Braço para Luminária Pública", item: pageUrl },
         ]),
         createItemListSchema({
             id: `${pageUrl}#modelos`,
-            name: "Modelos de braco e suporte para luminaria publica",
+            name: "Modelos de braço e suporte para luminária pública",
             items: productModels.map((model) => ({
                 name: model.title,
                 description: model.description,
@@ -347,15 +347,15 @@ export default function BracoParaLuminariaPublicaPage() {
                     <div className="max-w-4xl">
                         <div className="mb-6 inline-flex items-center gap-3 border border-white/15 bg-white/10 px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-white rounded-md">
                             <Wrench className="size-4 text-accent-premium" aria-hidden="true" />
-                            Acessorio para postes e luminarias
+                            Acessório para postes e luminárias
                         </div>
                         <h1 className="max-w-3xl text-4xl font-black uppercase leading-[0.95] tracking-tight text-white md:text-6xl lg:text-7xl">
-                            <span className="block">Braco para</span>
-                            <span className="block">Luminaria Publica</span>
+                            <span className="block">Braço para</span>
+                            <span className="block">Luminária Pública</span>
                         </h1>
                         <p className="mt-8 max-w-3xl text-base font-medium leading-relaxed text-industrial-200 md:text-xl">
-                            Bracos e suportes metalicos para compatibilizar luminarias com postes de iluminacao publica,
-                            ruas, avenidas, pracas, condominios, estacionamentos e areas industriais, com cotacao por
+                            Braços e suportes metálicos para compatibilizar luminárias com postes de iluminação pública,
+                            ruas, avenidas, praças, condomínios, estacionamentos e áreas industriais, com cotação por
                             medida, quantidade e acabamento.
                         </p>
                         <div className="mt-6 flex flex-wrap gap-2">
@@ -372,17 +372,17 @@ export default function BracoParaLuminariaPublicaPage() {
                             <WhatsAppLink
                                 message={whatsappMessage}
                                 className="inline-flex h-14 items-center justify-center gap-3 bg-accent-premium px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-yellow-300 rounded-lg"
-                                aria-label="Solicitar orcamento de braco para luminaria publica pelo WhatsApp"
+                                aria-label="Solicitar orçamento de braço para luminária pública pelo WhatsApp"
                             >
                                 <MessageCircle className="size-5" aria-hidden="true" />
-                                Solicitar orcamento
+                                Solicitar orçamento
                             </WhatsAppLink>
                             <Link
                                 href="/downloads"
                                 className="inline-flex h-14 items-center justify-center gap-3 border border-white/25 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-white hover:text-industrial-950 rounded-lg"
                             >
                                 <Download className="size-5" aria-hidden="true" />
-                                Baixar catalogos
+                                Baixar catálogos
                             </Link>
                         </div>
                     </div>
@@ -424,16 +424,16 @@ export default function BracoParaLuminariaPublicaPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
                     <div className="space-y-6">
-                        <SectionLabel>Produto tecnico</SectionLabel>
+                        <SectionLabel>Produto técnico</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            O braco define avanco, fixacao e compatibilidade
+                            O braço define avanço, fixação e compatibilidade
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            Na pratica, o braco para luminaria publica conecta o poste, a luminaria e a area que precisa
-                            receber luz. A escolha errada gera retrabalho em compra, instalacao e manutencao.
+                            Na prática, o braço para luminária pública conecta o poste, a luminária e a área que precisa
+                            receber luz. A escolha errada gera retrabalho em compra, instalação e manutenção.
                         </p>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A B&B organiza a cotacao com foco no conjunto: tipo de poste, luminaria, avanco, fixacao,
+                            A B&B organiza a cotação com foco no conjunto: tipo de poste, luminária, avanço, fixação,
                             acabamento, quantidade, cidade de entrega e prazo.
                         </p>
                     </div>
@@ -458,10 +458,10 @@ export default function BracoParaLuminariaPublicaPage() {
                     <div className="mb-12 max-w-3xl space-y-5">
                         <SectionLabel>Modelos</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Braco reto, braco curvo e suportes
+                            Braço reto, braço curvo e suportes
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            O modelo deve seguir o poste, a luminaria, a area de cobertura e a forma de fixacao prevista
+                            O modelo deve seguir o poste, a luminária, a área de cobertura e a forma de fixação prevista
                             em obra.
                         </p>
                     </div>
@@ -493,8 +493,8 @@ export default function BracoParaLuminariaPublicaPage() {
             </section>
 
             <SeoProductGallery
-                title="Galeria de bracos e suportes para luminaria"
-                description="Imagens para diferenciar braco reto, braco curvo e suportes de uma ou mais luminarias na compra tecnica do conjunto poste, braco e luminaria."
+                title="Galeria de braços e suportes para luminária"
+                description="Imagens para diferenciar braço reto, braço curvo e suportes de uma ou mais luminárias na compra técnica do conjunto poste, braço e luminária."
                 images={productGallery}
                 imageClassName="object-contain p-5"
             />
@@ -502,13 +502,13 @@ export default function BracoParaLuminariaPublicaPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Escolha tecnica</SectionLabel>
+                        <SectionLabel>Escolha técnica</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Como sair da busca generica para a especificacao
+                            Como sair da busca genérica para a especificação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Antes de comparar preco, vale confirmar o tipo de braco, a fixacao, o acabamento e a
-                            compatibilidade com poste e luminaria.
+                            Antes de comparar preço, vale confirmar o tipo de braço, a fixação, o acabamento e a
+                            compatibilidade com poste e luminária.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 rounded-2xl">
@@ -534,11 +534,11 @@ export default function BracoParaLuminariaPublicaPage() {
                     <div className="space-y-5">
                         <SectionLabel>Compatibilidade</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            O acessorio precisa conversar com o poste e a luminaria
+                            O acessório precisa conversar com o poste e a luminária
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            O braco nao deve ser tratado isoladamente. Ele depende da estrutura onde sera instalado, do
-                            peso e encaixe da luminaria, do avanco desejado e das condicoes do ambiente.
+                            O braço não deve ser tratado isoladamente. Ele depende da estrutura onde será instalado, do
+                            peso e encaixe da luminária, do avanço desejado e das condições do ambiente.
                         </p>
                     </div>
                     <div className="grid gap-4 md:grid-cols-2">
@@ -559,13 +559,13 @@ export default function BracoParaLuminariaPublicaPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto px-4">
                     <div className="mb-12 max-w-3xl space-y-5">
-                        <SectionLabel>Aplicacoes</SectionLabel>
+                        <SectionLabel>Aplicações</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Onde bracos e suportes entram no projeto
+                            Onde braços e suportes entram no projeto
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            A pagina aprofunda o acessorio e conecta o comprador aos hubs de aplicacao, fabricante,
-                            postes e catalogos.
+                            A página aprofunda o acessório e conecta o comprador aos hubs de aplicação, fabricante,
+                            postes e catálogos.
                         </p>
                     </div>
                     <div className="grid gap-4 md:grid-cols-4">
@@ -585,7 +585,7 @@ export default function BracoParaLuminariaPublicaPage() {
                                     </h3>
                                     <p className="mt-3 text-sm leading-relaxed text-industrial-600">{card.description}</p>
                                     <span className="mt-5 inline-flex items-center gap-2 text-[11px] font-black uppercase tracking-widest text-industrial-500 group-hover:text-industrial-950">
-                                        Ver aplicacao
+                                        Ver aplicação
                                         <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                                     </span>
                                 </Link>
@@ -600,10 +600,10 @@ export default function BracoParaLuminariaPublicaPage() {
                     <div className="space-y-5">
                         <SectionLabel>Acabamento</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Galvanizado, pintado ou sob especificacao
+                            Galvanizado, pintado ou sob especificação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            A decisao deve considerar corrosao, ambiente externo, padrao visual, manutencao e memorial do
+                            A decisão deve considerar corrosão, ambiente externo, padrão visual, manutenção e memorial do
                             projeto.
                         </p>
                     </div>
@@ -631,11 +631,11 @@ export default function BracoParaLuminariaPublicaPage() {
                     <div className="space-y-5">
                         <SectionLabel>Downloads</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Catalogo geral e briefing para cotacao
+                            Catalogo geral e briefing para cotação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            Enquanto datasheets especificos de bracos nao forem confirmados no pacote local, o catalogo
-                            geral serve como ponto de partida e a especificacao final fica no orcamento tecnico.
+                            Enquanto datasheets específicos de braços não forem confirmados no pacote local, o catalogo
+                            geral serve como ponto de partida e a especificação final fica no orçamento técnico.
                         </p>
                     </div>
                     <div className="grid gap-3">
@@ -645,7 +645,7 @@ export default function BracoParaLuminariaPublicaPage() {
                         >
                             <span className="inline-flex items-center gap-3">
                                 <Download className="size-5 text-accent-premium" aria-hidden="true" />
-                                Ver catalogos e downloads
+                                Ver catálogos e downloads
                             </span>
                             <ArrowRight className="size-4 shrink-0 text-accent-premium transition-transform group-hover:translate-x-1" aria-hidden="true" />
                         </Link>
@@ -667,10 +667,10 @@ export default function BracoParaLuminariaPublicaPage() {
                     <div className="space-y-5">
                         <SectionLabel>Perguntas frequentes</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Duvidas comuns sobre bracos para luminaria
+                            Duvidas comuns sobre braços para luminária
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Respostas objetivas para compras, engenharia e instalacao antes do pedido de orcamento.
+                            Respostas objetivas para compras, engenharia e instalação antes do pedido de orçamento.
                         </p>
                     </div>
                     <div className="space-y-4">
@@ -691,10 +691,10 @@ export default function BracoParaLuminariaPublicaPage() {
                 <div className="container mx-auto grid gap-8 px-4 lg:grid-cols-[1fr_auto] lg:items-center">
                     <div>
                         <h2 className="text-3xl font-black uppercase leading-tight text-industrial-950 md:text-5xl">
-                            Envie as medidas para cotar bracos e suportes
+                            Envie as medidas para cotar braços e suportes
                         </h2>
                         <p className="mt-4 max-w-3xl text-base font-bold leading-relaxed text-industrial-800">
-                            Informe modelo, quantidade, poste, luminaria, avanco desejado, acabamento, cidade/UF e prazo.
+                            Informe modelo, quantidade, poste, luminária, avanço desejado, acabamento, cidade/UF e prazo.
                             Se houver desenho ou memorial, envie junto.
                         </p>
                     </div>
@@ -702,7 +702,7 @@ export default function BracoParaLuminariaPublicaPage() {
                         <WhatsAppLink
                             message={whatsappMessage}
                             className="inline-flex h-14 items-center justify-center gap-3 bg-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-industrial-800 rounded-lg"
-                            aria-label="Falar com especialista sobre braco para luminaria publica"
+                            aria-label="Falar com especialista sobre braço para luminária pública"
                         >
                             <MessageCircle className="size-5" aria-hidden="true" />
                             Falar com especialista
@@ -712,7 +712,7 @@ export default function BracoParaLuminariaPublicaPage() {
                             className="inline-flex h-14 items-center justify-center gap-3 border-2 border-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-white rounded-lg"
                         >
                             <Download className="size-5" aria-hidden="true" />
-                            Baixar catalogos
+                            Baixar catálogos
                         </Link>
                     </div>
                 </div>

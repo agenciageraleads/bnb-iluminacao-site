@@ -40,21 +40,21 @@ import {
 
 const pageUrl = "https://bebiluminacao.com.br/postes-para-pracas"
 const pageDescription =
-    "Postes para pracas, parques e areas de convivencia: modelos urbanos e ornamentais fabricados pela B&B com acabamento, NBR e orcamento tecnico."
+    "Postes para praças, parques e áreas de convivência: modelos urbanos e ornamentais fabricados pela B&B com acabamento, NBR e orçamento técnico."
 const whatsappMessage =
-    "Ola, vim pela pagina de postes para pracas e quero ajuda para especificar modelos, quantidades e orcamento tecnico."
+    "Olá, vim pela página de postes para praças e quero ajuda para especificar modelos, quantidades e orçamento técnico."
 const heroImage = "/images/seo/iluminacao-publica/praca-iluminada-postes-jardim.webp"
 
 export const metadata: Metadata = {
     title: {
-        absolute: "Postes para Pracas e Parques | Fabrica B&B",
+        absolute: "Postes para Praças e Parques | Fabrica B&B",
     },
     description: pageDescription,
     alternates: {
         canonical: pageUrl,
     },
     openGraph: {
-        title: "Postes para Pracas e Parques | Fabrica B&B",
+        title: "Postes para Praças e Parques | Fabrica B&B",
         description: pageDescription,
         url: pageUrl,
         type: "website",
@@ -63,7 +63,7 @@ export const metadata: Metadata = {
                 url: absoluteUrl(heroImage),
                 width: 1200,
                 height: 630,
-                alt: "Postes metalicos para praca, jardim e area de convivencia iluminada",
+                alt: "Postes metálicos para praça, jardim e área de convivência iluminada",
             },
         ],
     },
@@ -73,253 +73,253 @@ const priorities = [
     {
         title: "Conforto visual",
         description:
-            "Pracas pedem iluminacao agradavel, segura e coerente com paisagismo, mobiliario urbano e circulacao de pessoas.",
+            "Praças pedem iluminação agradável, segura e coerente com paisagismo, mobiliário urbano e circulação de pessoas.",
         icon: Flower2,
     },
     {
-        title: "Seguranca urbana",
+        title: "Segurança urbana",
         description:
-            "A especificacao deve considerar permanencia noturna, visibilidade, caminhos, bancos, playgrounds e travessias.",
+            "A especificação deve considerar permanência noturna, visibilidade, caminhos, bancos, playgrounds e travessias.",
         icon: ShieldCheck,
     },
     {
         title: "Modelo certo",
         description:
-            "Postes ornamentais, retos, teleconicos ou curvos podem fazer sentido conforme area, altura e identidade visual.",
+            "Postes ornamentais, retos, teleconicos ou curvos podem fazer sentido conforme área, altura e identidade visual.",
         icon: Ruler,
     },
     {
         title: "Origem fabril",
         description:
-            "A B&B fabrica postes e orienta acabamento, fixacao, bracos, luminarias e briefing de compra em todo o Brasil.",
+            "A B&B fabrica postes e orienta acabamento, fixação, braços, luminárias e briefing de compra em todo o Brasil.",
         icon: Factory,
     },
 ]
 
 const applicationCards = [
     {
-        title: "Pracas publicas",
+        title: "Praças públicas",
         description:
-            "Postes urbanos ou ornamentais para areas abertas, circulacao de pedestres, bancos, jardins e convivencia.",
+            "Postes urbanos ou ornamentais para áreas abertas, circulação de pedestres, bancos, jardins e convivência.",
         icon: Landmark,
     },
     {
         title: "Parques e jardins",
         description:
-            "Modelos que precisam dialogar com paisagismo, caminhos, areas verdes e manutencao recorrente.",
+            "Modelos que precisam dialogar com paisagismo, caminhos, áreas verdes e manutenção recorrente.",
         icon: Trees,
     },
     {
-        title: "Areas de lazer",
+        title: "Áreas de lazer",
         description:
-            "Quadras, playgrounds, academias ao ar livre e areas de permanencia pedem criterios de seguranca e conforto.",
+            "Quadras, playgrounds, academias ao ar livre e áreas de permanência pedem critérios de segurança e conforto.",
         icon: Users,
     },
     {
-        title: "Condominios e loteamentos",
+        title: "Condomínios e loteamentos",
         description:
-            "Pracas internas precisam manter padrao visual com ruas, portarias, acessos e areas comuns do empreendimento.",
+            "Praças internas precisam manter padrão visual com ruas, portarias, acessos e áreas comuns do empreendimento.",
         icon: Building2,
     },
     {
         title: "Centros urbanos",
         description:
-            "Calçadas, canteiros, praças secas e areas comerciais exigem resistencia, manutencao e boa leitura visual.",
+            "Calçadas, canteiros, praças secas e áreas comerciais exigem resistência, manutenção e boa leitura visual.",
         icon: MapPin,
     },
     {
         title: "Compra sob projeto",
         description:
-            "Quando existe memorial, o orcamento deve partir de desenhos, altura, luminaria, acabamento e fixacao.",
+            "Quando existe memorial, o orçamento deve partir de desenhos, altura, luminária, acabamento e fixação.",
         icon: FileText,
     },
 ]
 
 const decisionRows = [
     [
-        "Praca publica",
+        "Praça pública",
         "Poste ornamental, urbano ou teleconico",
-        "Paisagismo, seguranca, vandalismo, manutencao, altura e distribuicao da luz.",
+        "Paisagismo, segurança, vandalismo, manutenção, altura e distribuição da luz.",
     ],
     [
         "Caminho de pedestres",
         "Poste baixo, urbano ou ornamental",
-        "Conforto visual, continuidade da rota, pontos escuros e interferencia com arvores.",
+        "Conforto visual, continuidade da rota, pontos escuros e interferência com arvores.",
     ],
     [
         "Area de lazer",
-        "Poste reto, curvo ou conjunto com braco",
-        "Uso noturno, quadra, playground, bancos, fluxo de pessoas e orientacao da luminaria.",
+        "Poste reto, curvo ou conjunto com braço",
+        "Uso noturno, quadra, playground, bancos, fluxo de pessoas e orientação da luminária.",
     ],
     [
         "Jardim ou paisagismo",
         "Poste ornamental ou decorativo",
-        "Identidade visual, proporcao, cor, acabamento e manutencao da area verde.",
+        "Identidade visual, proporção, cor, acabamento e manutenção da área verde.",
     ],
     [
-        "Praca de loteamento",
-        "Familia padronizada com ruas internas",
-        "Repetibilidade, acabamento, reposicao futura e compatibilidade com o empreendimento.",
+        "Praça de loteamento",
+        "Família padronizada com ruas internas",
+        "Repetibilidade, acabamento, reposição futura e compatibilidade com o empreendimento.",
     ],
     [
         "Area comercial aberta",
         "Poste reto, teleconico ou urbano",
-        "Fachadas, vitrines, estacionamento, circulacao e seguranca patrimonial.",
+        "Fachadas, vitrines, estacionamento, circulação e segurança patrimonial.",
     ],
 ]
 
 const processSteps = [
     {
-        title: "1. Defina a area",
+        title: "1. Defina a área",
         description:
-            "Separe praca, jardim, parque, caminho, area de lazer, quadra, estacionamento ou canteiro.",
+            "Separe praça, jardim, parque, caminho, área de lazer, quadra, estacionamento ou canteiro.",
         icon: MapPin,
     },
     {
         title: "2. Escolha o efeito visual",
         description:
-            "A decisao nao e so tecnica: modelo, altura, luminaria e cor precisam conversar com o ambiente.",
+            "A decisão não é só técnica: modelo, altura, luminária e cor precisam conversar com o ambiente.",
         icon: Flower2,
     },
     {
-        title: "3. Revise fixacao",
+        title: "3. Revise fixação",
         description:
-            "Confirme base, chumbadores, engastamento, fundacao, piso, jardins e interferencias no local.",
+            "Confirme base, chumbadores, engastamento, fundação, piso, jardins e interferências no local.",
         icon: Wrench,
     },
     {
         title: "4. Envie memorial ou fotos",
         description:
-            "Projeto, planta, referencia visual e fotos ajudam a transformar a demanda em orcamento comparavel.",
+            "Projeto, planta, referencia visual e fotos ajudam a transformar a demanda em orçamento comparável.",
         icon: ClipboardCheck,
     },
 ]
 
 const quoteData = [
-    ["Local", "Nome da praca, parque, condominio, loteamento, cidade, UF e responsavel pelo contato."],
-    ["Tipo de area", "Praca publica, jardim, parque, caminho, area de lazer, quadra, canteiro ou area comercial."],
-    ["Quantidade", "Quantidade total e separacao por area, modelo, fase ou prioridade de instalacao."],
+    ["Local", "Nome da praça, parque, condomínio, loteamento, cidade, UF e responsável pelo contato."],
+    ["Tipo de área", "Praça pública, jardim, parque, caminho, área de lazer, quadra, canteiro ou área comercial."],
+    ["Quantidade", "Quantidade total e separação por área, modelo, fase ou prioridade de instalação."],
     ["Modelo e altura", "Poste ornamental, reto, teleconico, curvo simples, curvo duplo ou modelo indefinido."],
-    ["Luminaria e braco", "Tipo de luminaria, quantidade por poste, orientacao da luz, avanco e suporte desejado."],
-    ["Fixacao", "Flangeado, engastado, base com chumbador, fundacao existente, piso pronto ou decisao pendente."],
+    ["Luminária e braço", "Tipo de luminária, quantidade por poste, orientação da luz, avanço e suporte desejado."],
+    ["Fixação", "Flangeado, engastado, base com chumbador, fundação existente, piso pronto ou decisão pendente."],
     ["Acabamento", "Galvanizado, pintado, galvanizado com pintura ou cor definida pelo projeto urbano/paisagistico."],
     ["Documentos", "Memorial, planta, desenho, fotos, referencia visual, edital ou projeto luminotecnico."],
 ]
 
 const relatedPages = [
     {
-        title: "Postes metalicos",
-        description: "Hub para comparar modelos, acabamento, fixacao e aplicacoes de postes metalicos.",
+        title: "Postes metálicos",
+        description: "Hub para comparar modelos, acabamento, fixação e aplicações de postes metálicos.",
         href: "/postes-metalicos",
         icon: Trees,
     },
     {
-        title: "Postes para iluminacao publica",
-        description: "Base para vias, pracas, parques, areas institucionais e obras urbanas.",
+        title: "Postes para iluminação pública",
+        description: "Base para vias, praças, parques, áreas institucionais e obras urbanas.",
         href: "/postes-para-iluminacao-publica",
         icon: Landmark,
     },
     {
-        title: "Postes para condominios",
-        description: "Referencia para pracas internas, jardins, portarias e areas comuns.",
+        title: "Postes para condomínios",
+        description: "Referencia para praças internas, jardins, portarias e áreas comuns.",
         href: "/postes-para-condominios",
         icon: Building2,
     },
     {
         title: "Poste flangeado ou engastado",
-        description: "Compare fixacao, base, chumbadores e fundacao antes da proposta.",
+        description: "Compare fixação, base, chumbadores e fundação antes da proposta.",
         href: "/blog/poste-flangeado-ou-engastado",
         icon: Wrench,
     },
     {
         title: "Poste galvanizado ou pintado",
-        description: "Ajuda a decidir durabilidade, acabamento visual e manutencao.",
+        description: "Ajuda a decidir durabilidade, acabamento visual e manutenção.",
         href: "/blog/poste-galvanizado-ou-pintado",
         icon: ShieldCheck,
     },
 ]
 
 const heroProofs = [
-    "Pracas publicas e privadas",
+    "Praças públicas e privadas",
     "Modelos urbanos e ornamentais",
-    "Cotacao por altura, luminaria e acabamento",
+    "Cotação por altura, luminária e acabamento",
 ]
 
 const gallery = [
     createSeoImage("pracaIluminadaPostesJardim", {
-        alt: "Postes metalicos para praca e area de convivencia",
-        title: "Pracas e convivencia",
+        alt: "Postes metálicos para praça e área de convivência",
+        title: "Praças e convivência",
     }),
     createSeoImage("pracaPublicaPostesIluminacaoDia", {
-        alt: "Postes para praca publica, caminhos e areas de lazer",
-        title: "Praca publica",
+        alt: "Postes para praça pública, caminhos e áreas de lazer",
+        title: "Praça pública",
     }),
     createSeoImage("pracaBelaVistaPostesOrnamentais", {
-        alt: "Postes ornamentais em praca ajardinada com circulacao urbana",
-        title: "Praca ajardinada",
+        alt: "Postes ornamentais em praça ajardinada com circulação urbana",
+        title: "Praça ajardinada",
     }),
     createSeoImage("pracaEstacaoFerroviariaPosteUrbano", {
-        alt: "Poste urbano em caminho de praca com area aberta para pedestres",
+        alt: "Poste urbano em caminho de praça com área aberta para pedestres",
         title: "Caminhos e calçadas",
     }),
     createSeoImage("pracaGoiatubaIluminacaoNoturna", {
-        alt: "Praca iluminada a noite com postes em area de convivencia",
-        title: "Iluminacao noturna",
+        alt: "Praça iluminada a noite com postes em área de convivência",
+        title: "Iluminação noturna",
     }),
     createSeoImage("quadraAreiaIluminadaPostes", {
-        alt: "Postes para area de lazer com quadra de areia iluminada",
-        title: "Areas de lazer",
+        alt: "Postes para área de lazer com quadra de areia iluminada",
+        title: "Áreas de lazer",
     }),
     createSeoImage("quadraPoliesportivaPostes", {
-        alt: "Postes para quadra poliesportiva e convivencia em areas publicas",
-        title: "Quadra e convivencia",
+        alt: "Postes para quadra poliesportiva e convivência em áreas públicas",
+        title: "Quadra e convivência",
     }),
 ]
 
 const internalLinks = [
-    ["Postes metalicos", "/postes-metalicos"],
-    ["Postes para iluminacao publica", "/postes-para-iluminacao-publica"],
-    ["Postes para condominios", "/postes-para-condominios"],
+    ["Postes metálicos", "/postes-metalicos"],
+    ["Postes para iluminação pública", "/postes-para-iluminacao-publica"],
+    ["Postes para condomínios", "/postes-para-condominios"],
     ["Postes para loteamentos", "/postes-para-loteamentos"],
     ["Postes para estacionamentos", "/postes-para-estacionamentos"],
     ["Poste teleconico", "/produtos/poste-teleconico"],
     ["Poste curvo simples", "/produtos/poste-curvo-simples"],
     ["Poste curvo duplo", "/produtos/poste-curvo-duplo"],
-    ["Poste metalico galvanizado", "/produtos/poste-metalico-galvanizado"],
-    ["Braco para luminaria publica", "/produtos/braco-para-luminaria-publica"],
-    ["Suporte para luminaria publica", "/produtos/suporte-para-luminaria-publica"],
+    ["Poste metálico galvanizado", "/produtos/poste-metalico-galvanizado"],
+    ["Braço para luminária pública", "/produtos/braco-para-luminaria-publica"],
+    ["Suporte para luminária pública", "/produtos/suporte-para-luminaria-publica"],
     ["Poste flangeado ou engastado", "/blog/poste-flangeado-ou-engastado"],
-    ["Chumbador para poste metalico", "/produtos/chumbador-para-poste-metalico"],
+    ["Chumbador para poste metálico", "/produtos/chumbador-para-poste-metalico"],
     ["Poste galvanizado ou pintado", "/blog/poste-galvanizado-ou-pintado"],
-    ["Normas para postes de iluminacao", "/blog/normas-para-postes-de-iluminacao"],
-    ["Catalogos e downloads", "/downloads"],
+    ["Normas para postes de iluminação", "/blog/normas-para-postes-de-iluminacao"],
+    ["Catálogos e downloads", "/downloads"],
 ]
 
 const faq = [
     {
-        question: "A B&B fabrica postes para pracas?",
+        question: "A B&B fabrica postes para praças?",
         answer:
-            "Sim. A B&B fabrica postes metalicos para pracas, parques, jardins, areas de lazer e convivencia, com atendimento nacional e suporte para organizar a cotacao tecnica.",
+            "Sim. A B&B fabrica postes metálicos para praças, parques, jardins, áreas de lazer e convivência, com atendimento nacional e suporte para organizar a cotação técnica.",
     },
     {
-        question: "Qual modelo de poste usar em praca?",
+        question: "Qual modelo de poste usar em praça?",
         answer:
-            "Depende da area, altura desejada, luminaria, paisagismo, fluxo de pessoas, seguranca, acabamento e fixacao. Postes ornamentais, retos, teleconicos e curvos podem ser avaliados conforme o projeto.",
+            "Depende da área, altura desejada, luminária, paisagismo, fluxo de pessoas, segurança, acabamento e fixação. Postes ornamentais, retos, teleconicos e curvos podem ser avaliados conforme o projeto.",
     },
     {
-        question: "Poste ornamental serve para praca publica?",
+        question: "Poste ornamental serve para praça pública?",
         answer:
-            "Pode servir quando o projeto pede identidade visual e compatibilidade com paisagismo, mas a escolha deve considerar resistencia, manutencao, luminaria, fundacao e ambiente.",
+            "Pode servir quando o projeto pede identidade visual e compatibilidade com paisagismo, mas a escolha deve considerar resistência, manutenção, luminária, fundação e ambiente.",
     },
     {
-        question: "A B&B atende projetos de pracas em todo o Brasil?",
+        question: "A B&B atende projetos de praças em todo o Brasil?",
         answer:
-            "Sim. Goiania e Goias comprovam origem fabril, mas a estrategia comercial e nacional para obras urbanas, condominios, loteamentos e areas publicas.",
+            "Sim. Goiânia e Goiás comprovam origem fabril, mas a estratégia comercial e nacional para obras urbanas, condomínios, loteamentos e áreas públicas.",
     },
     {
-        question: "O que enviar para orcar postes para praca?",
+        question: "O que enviar para orçar postes para praça?",
         answer:
-            "Envie cidade, UF, quantidade, area de aplicacao, altura, modelo desejado, luminaria, fixacao, acabamento, prazo, fotos, planta, memorial ou referencia visual.",
+            "Envie cidade, UF, quantidade, área de aplicação, altura, modelo desejado, luminária, fixação, acabamento, prazo, fotos, planta, memorial ou referencia visual.",
     },
 ]
 
@@ -328,17 +328,17 @@ function getSchema() {
         createFactoryOrganizationSchema(),
         createWebPageSchema({
             url: pageUrl,
-            name: "Postes para Pracas",
+            name: "Postes para Praças",
             description: pageDescription,
             image: heroImage,
         }),
         createBreadcrumbSchema(pageUrl, [
             { name: "Inicio", item: SITE_URL },
-            { name: "Postes para Pracas", item: pageUrl },
+            { name: "Postes para Praças", item: pageUrl },
         ]),
         createItemListSchema({
             id: `${pageUrl}#aplicacoes`,
-            name: "Aplicacoes de postes para pracas",
+            name: "Aplicações de postes para praças",
             items: applicationCards.map((application) => ({
                 name: application.title,
                 description: application.description,
@@ -365,7 +365,7 @@ export default function PostesParaPracasPage() {
             <div className="hidden 2xl:block">
                 <FloatingWhatsApp
                     message={whatsappMessage}
-                    eventLabel="Solicitar orcamento de postes para pracas"
+                    eventLabel="Solicitar orçamento de postes para praças"
                     eventSource="floating_postes_pracas"
                 />
             </div>
@@ -389,14 +389,14 @@ export default function PostesParaPracasPage() {
                     <div className="max-w-4xl">
                         <div className="mb-6 inline-flex max-w-full items-center gap-3 border border-white/15 bg-white/10 px-4 py-2 text-[11px] font-black uppercase tracking-[0.2em] text-white rounded-md">
                             <Flower2 className="size-4 shrink-0 text-accent-premium" aria-hidden="true" />
-                            Pracas, parques, jardins e areas de convivencia
+                            Praças, parques, jardins e áreas de convivência
                         </div>
                         <h1 className="max-w-4xl text-4xl font-black uppercase leading-[0.95] text-white md:text-6xl lg:text-7xl">
-                            Postes para Pracas
+                            Postes para Praças
                         </h1>
                         <p className="mt-8 max-w-3xl text-base font-medium leading-relaxed text-industrial-200 md:text-xl">
-                            Postes metalicos para pracas, parques, jardins, caminhos e areas de convivencia. A B&B
-                            fabrica modelos urbanos ou ornamentais e orienta a escolha por altura, luminaria, fixacao e
+                            Postes metálicos para praças, parques, jardins, caminhos e áreas de convivência. A B&B
+                            fabrica modelos urbanos ou ornamentais e orienta a escolha por altura, luminária, fixação e
                             acabamento.
                         </p>
                         <div className="mt-6 flex flex-wrap gap-2">
@@ -412,20 +412,20 @@ export default function PostesParaPracasPage() {
                         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                             <WhatsAppLink
                                 message={whatsappMessage}
-                                eventLabel="Solicitar orcamento de postes para pracas"
+                                eventLabel="Solicitar orçamento de postes para praças"
                                 eventSource="hero_postes_pracas"
                                 className="inline-flex h-14 items-center justify-center gap-3 bg-accent-premium px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-yellow-300 rounded-lg"
-                                aria-label="Solicitar orcamento de postes para pracas pelo WhatsApp"
+                                aria-label="Solicitar orçamento de postes para praças pelo WhatsApp"
                             >
                                 <MessageCircle className="size-5" aria-hidden="true" />
-                                Solicitar orcamento
+                                Solicitar orçamento
                             </WhatsAppLink>
                             <Link
                                 href="/downloads"
                                 className="inline-flex h-14 items-center justify-center gap-3 border border-white/25 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-white hover:text-industrial-950 rounded-lg"
                             >
                                 <Download className="size-5" aria-hidden="true" />
-                                Baixar catalogos
+                                Baixar catálogos
                             </Link>
                         </div>
                     </div>
@@ -454,17 +454,17 @@ export default function PostesParaPracasPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
                     <div className="space-y-6">
-                        <SectionLabel>Aplicacao em pracas</SectionLabel>
+                        <SectionLabel>Aplicação em praças</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Praca precisa iluminar circulacao, permanencia e paisagismo
+                            Praça precisa iluminar circulação, permanência e paisagismo
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A escolha do poste para praca envolve conforto visual, seguranca, distribuicao da luz,
-                            resistencia, manutencao, fundacao, interferencia com arvores e identidade urbana.
+                            A escolha do poste para praça envolve conforto visual, segurança, distribuição da luz,
+                            resistência, manutenção, fundação, interferência com arvores e identidade urbana.
                         </p>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A pagina organiza o briefing para prefeituras, construtoras, condominios, loteadoras e
-                            equipes de engenharia que precisam transformar uma area aberta em cotacao tecnica.
+                            A página organiza o briefing para prefeituras, construtoras, condomínios, loteadoras e
+                            equipes de engenharia que precisam transformar uma área aberta em cotação técnica.
                         </p>
                     </div>
 
@@ -492,10 +492,10 @@ export default function PostesParaPracasPage() {
                     <div className="mb-12 max-w-3xl space-y-5">
                         <SectionLabel>Escolha por contexto</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Cada trecho da praca pede um criterio diferente
+                            Cada trecho da praça pede um critério diferente
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            A tabela ajuda a separar modelo, aplicacao e criterio tecnico antes do pedido de preco.
+                            A tabela ajuda a separar modelo, aplicação e critério técnico antes do pedido de preço.
                         </p>
                     </div>
 
@@ -522,11 +522,11 @@ export default function PostesParaPracasPage() {
                     <div className="mb-12 max-w-3xl space-y-5">
                         <SectionLabel>Fluxo de compra</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Como preparar uma cotacao para praca
+                            Como preparar uma cotação para praça
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Quanto mais clara a separacao por area e efeito visual, mais objetiva fica a proposta de
-                            poste, luminaria, acabamento e fixacao.
+                            Quanto mais clara a separação por área e efeito visual, mais objetiva fica a proposta de
+                            poste, luminária, acabamento e fixação.
                         </p>
                     </div>
                     <div className="grid gap-5 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
@@ -551,13 +551,13 @@ export default function PostesParaPracasPage() {
             <section className="bg-industrial-50 py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Dados para cotacao</SectionLabel>
+                        <SectionLabel>Dados para cotação</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            O que enviar para cotar postes para pracas
+                            O que enviar para cotar postes para praças
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Se ainda nao existe projeto completo, fotos e referencias ja ajudam a orientar modelos
-                            provaveis e lacunas de especificacao.
+                            Se ainda não existe projeto completo, fotos e referencias já ajudam a orientar modelos
+                            prováveis e lacunas de especificação.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 bg-white rounded-2xl">
@@ -578,13 +578,13 @@ export default function PostesParaPracasPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto px-4">
                     <div className="mb-12 max-w-3xl space-y-5">
-                        <SectionLabel>Cluster tecnico</SectionLabel>
+                        <SectionLabel>Cluster técnico</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Paginas que ajudam a fechar modelo, acabamento e fixacao
+                            Paginas que ajudam a fechar modelo, acabamento e fixação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Pracas conectam paisagismo, iluminacao publica, modelo ornamental, manutencao e obra civil.
-                            Estes caminhos mantem a especificacao dentro do cluster certo.
+                            Praças conectam paisagismo, iluminação pública, modelo ornamental, manutenção e obra civil.
+                            Estes caminhos mantem a especificação dentro do cluster certo.
                         </p>
                     </div>
                     <div className="grid gap-4 md:grid-cols-4">
@@ -602,7 +602,7 @@ export default function PostesParaPracasPage() {
                                     </h3>
                                     <p className="mt-3 text-sm leading-relaxed text-industrial-600">{item.description}</p>
                                     <span className="mt-5 inline-flex items-center gap-2 text-[11px] font-black uppercase tracking-widest text-industrial-500 group-hover:text-industrial-950">
-                                        Ver pagina
+                                        Ver página
                                         <ArrowRight className="size-4 transition-transform group-hover:translate-x-1" aria-hidden="true" />
                                     </span>
                                 </Link>
@@ -617,11 +617,11 @@ export default function PostesParaPracasPage() {
                     <div className="mb-12 max-w-3xl space-y-5">
                         <SectionLabel>Galeria indexavel</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Referencias visuais para pracas, jardins e caminhos
+                            Referencias visuais para praças, jardins e caminhos
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
                             Imagens por contexto reduzem ambiguidade entre poste ornamental, urbano, reto, curvo e
-                            aplicacoes de convivencia.
+                            aplicações de convivência.
                         </p>
                     </div>
                     <div className="grid gap-5 md:grid-cols-4">
@@ -651,11 +651,11 @@ export default function PostesParaPracasPage() {
                     <div className="space-y-5">
                         <SectionLabel>Interlinking P1</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Caminhos para especificar pracas com menos retrabalho
+                            Caminhos para especificar praças com menos retrabalho
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            A pagina conecta aplicacao publica, loteamentos, condominios, produto, acabamento, fixacao e
-                            catalogos para transformar referencia visual em cotacao comparavel.
+                            A página conecta aplicação pública, loteamentos, condomínios, produto, acabamento, fixação e
+                            catálogos para transformar referencia visual em cotação comparável.
                         </p>
                     </div>
                     <div className="grid gap-3 sm:grid-cols-2">
@@ -678,11 +678,11 @@ export default function PostesParaPracasPage() {
                     <div className="space-y-5">
                         <SectionLabel>Perguntas frequentes</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Duvidas comuns antes de cotar postes para pracas
+                            Duvidas comuns antes de cotar postes para praças
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Respostas para transformar uma demanda urbana, paisagistica ou condominial em briefing
-                            tecnico de compra.
+                            Respostas para transformar uma demanda urbana, paisagística ou condominial em briefing
+                            técnico de compra.
                         </p>
                     </div>
                     <div className="space-y-4">
@@ -703,20 +703,20 @@ export default function PostesParaPracasPage() {
                 <div className="container mx-auto grid gap-8 px-4 lg:grid-cols-[1fr_auto] lg:items-center">
                     <div>
                         <h2 className="text-3xl font-black uppercase leading-tight text-industrial-950 md:text-5xl">
-                            Envie o projeto ou fotos da praca
+                            Envie o projeto ou fotos da praça
                         </h2>
                         <p className="mt-4 max-w-3xl text-base font-bold leading-relaxed text-industrial-800">
-                            Informe cidade, area de aplicacao, quantidade, modelo desejado, altura, luminaria, fixacao,
-                            acabamento e prazo. A B&B ajuda a organizar o orcamento tecnico.
+                            Informe cidade, área de aplicação, quantidade, modelo desejado, altura, luminária, fixação,
+                            acabamento e prazo. A B&B ajuda a organizar o orçamento técnico.
                         </p>
                     </div>
                     <div className="flex flex-col gap-4 sm:flex-row lg:flex-col">
                         <WhatsAppLink
                             message={whatsappMessage}
-                            eventLabel="Enviar dados de postes para praca"
+                            eventLabel="Enviar dados de postes para praça"
                             eventSource="final_postes_pracas"
                             className="inline-flex h-14 items-center justify-center gap-3 bg-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-industrial-800 rounded-lg"
-                            aria-label="Enviar dados de postes para praca pelo WhatsApp"
+                            aria-label="Enviar dados de postes para praça pelo WhatsApp"
                         >
                             <MessageCircle className="size-5" aria-hidden="true" />
                             Falar com especialista
@@ -726,7 +726,7 @@ export default function PostesParaPracasPage() {
                             className="inline-flex h-14 items-center justify-center gap-3 border-2 border-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-white rounded-lg"
                         >
                             <FileText className="size-5" aria-hidden="true" />
-                            Ver catalogos
+                            Ver catálogos
                         </Link>
                     </div>
                 </div>
@@ -736,11 +736,11 @@ export default function PostesParaPracasPage() {
                 <div className="container mx-auto grid gap-4 px-4 md:grid-cols-3">
                     <Link href="/postes-para-iluminacao-publica" className="flex items-center gap-4 border border-industrial-200 p-5 hover:border-industrial-950 rounded-lg">
                         <Landmark className="size-6 text-accent-dark" aria-hidden="true" />
-                        <span className="text-sm font-black uppercase tracking-widest">Ver iluminacao publica</span>
+                        <span className="text-sm font-black uppercase tracking-widest">Ver iluminação pública</span>
                     </Link>
                     <Link href="/postes-metalicos" className="flex items-center gap-4 border border-industrial-200 p-5 hover:border-industrial-950 rounded-lg">
                         <Trees className="size-6 text-accent-dark" aria-hidden="true" />
-                        <span className="text-sm font-black uppercase tracking-widest">Comparar postes metalicos</span>
+                        <span className="text-sm font-black uppercase tracking-widest">Comparar postes metálicos</span>
                     </Link>
                     <Link href="/postes-metalicos" className="flex items-center gap-4 border border-industrial-200 p-5 hover:border-industrial-950 rounded-lg">
                         <Factory className="size-6 text-accent-dark" aria-hidden="true" />

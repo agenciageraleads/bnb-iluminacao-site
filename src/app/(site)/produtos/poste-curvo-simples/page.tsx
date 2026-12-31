@@ -39,39 +39,39 @@ import {
 
 const pageUrl = "https://bebiluminacao.com.br/produtos/poste-curvo-simples"
 const pageDescription =
-    "Poste curvo simples para iluminacao publica, ruas, pracas, condominios e estacionamentos. Consulte modelos, fixacao, acabamento e orcamento."
+    "Poste curvo simples para iluminação pública, ruas, praças, condomínios e estacionamentos. Consulte modelos, fixação, acabamento e orçamento."
 const whatsappMessage =
-    "Ola, vim pela pagina de poste curvo simples e quero solicitar um orcamento tecnico."
+    "Olá, vim pela página de poste curvo simples e quero solicitar um orçamento técnico."
 const heroImage = "/images/produtos/poste-curvo-simples-rua-noite.png"
 const productGallery = [
     createSeoImage("posteCurvoSimplesRuaNoite", {
-        alt: "Poste curvo simples para rua iluminada com avanco unico",
+        alt: "Poste curvo simples para rua iluminada com avanço único",
         title: "Poste curvo simples em rua",
     }),
     createSeoImage("posteCurvoSimplesAvenidaNoite", {
-        alt: "Poste curvo simples em avenida com iluminacao noturna",
+        alt: "Poste curvo simples em avenida com iluminação noturna",
         title: "Poste curvo simples em avenida",
     }),
     createSeoImage("viaUrbanaPostesCurvos", {
-        alt: "Postes metalicos curvos em via urbana com iluminacao noturna",
-        title: "Aplicacao urbana do curvo simples",
+        alt: "Postes metálicos curvos em via urbana com iluminação noturna",
+        title: "Aplicação urbana do curvo simples",
     }),
     createSeoImage("posteMetalicoCurvoInstaladoViaUrbana", {
-        alt: "Poste metalico curvo instalado em via urbana com rede aerea ao fundo",
+        alt: "Poste metálico curvo instalado em via urbana com rede aérea ao fundo",
         title: "Poste curvo instalado",
     }),
 ]
 
 export const metadata: Metadata = {
     title: {
-        absolute: "Poste Curvo Simples Galvanizado | B&B Iluminacao",
+        absolute: "Poste Curvo Simples Galvanizado | B&B Iluminação",
     },
     description: pageDescription,
     alternates: {
         canonical: pageUrl,
     },
     openGraph: {
-        title: "Poste Curvo Simples Galvanizado | B&B Iluminacao",
+        title: "Poste Curvo Simples Galvanizado | B&B Iluminação",
         description: pageDescription,
         url: pageUrl,
         type: "website",
@@ -80,7 +80,7 @@ export const metadata: Metadata = {
                 url: `https://bebiluminacao.com.br${heroImage}`,
                 width: 1200,
                 height: 630,
-                alt: "Poste curvo simples para iluminacao publica",
+                alt: "Poste curvo simples para iluminação pública",
             },
         ],
     },
@@ -88,70 +88,70 @@ export const metadata: Metadata = {
 
 const highlights = [
     {
-        title: "Avanco unico",
-        description: "Modelo para quando a luminaria precisa avancar para um lado da via, calcada ou area de circulacao.",
+        title: "Avanço único",
+        description: "Modelo para quando a luminária precisa avançar para um lado da via, calcada ou área de circulação.",
         icon: Zap,
     },
     {
-        title: "Fixacao definida em projeto",
-        description: "Engastado, flangeado, base e chumbadores conforme obra, fundacao e condicao de instalacao.",
+        title: "Fixação definida em projeto",
+        description: "Engastado, flangeado, base e chumbadores conforme obra, fundação e condição de instalação.",
         icon: Wrench,
     },
     {
-        title: "Acabamento tecnico",
-        description: "Galvanizacao, pintura eletrostatica ou acabamento combinado conforme ambiente e memorial.",
+        title: "Acabamento técnico",
+        description: "Galvanização, pintura eletrostática ou acabamento combinado conforme ambiente e memorial.",
         icon: ShieldCheck,
     },
     {
         title: "Atendimento nacional",
-        description: "Fabrica em Goiania como prova operacional, com atendimento comercial para todo o Brasil.",
+        description: "Fabrica em Goiânia como prova operacional, com atendimento comercial para todo o Brasil.",
         icon: Truck,
     },
 ]
 
 const specificationRows = [
-    ["Produto", "Poste curvo simples para luminaria com avanco unico, conforme aplicacao e especificacao do projeto."],
-    ["Aplicacoes", "Ruas, acessos, pracas, estacionamentos, condominios, loteamentos e iluminacao publica."],
-    ["Avanco", "Definido conforme luminaria, area de cobertura, largura da via e memoriais tecnicos disponiveis."],
-    ["Fixacao", "Engastado, flangeado, base e chumbadores conforme projeto civil e condicao de instalacao."],
-    ["Acabamento", "Galvanizado, pintado ou sob especificacao conforme ambiente, durabilidade esperada e padrao visual."],
-    ["Compra", "Orcamento com modelo, altura, avanco, quantidade, cidade/UF, prazo, acabamento e documentos disponiveis."],
+    ["Produto", "Poste curvo simples para luminária com avanço único, conforme aplicação e especificação do projeto."],
+    ["Aplicações", "Ruas, acessos, praças, estacionamentos, condomínios, loteamentos e iluminação pública."],
+    ["Avanço", "Definido conforme luminária, área de cobertura, largura da via e memoriais técnicos disponíveis."],
+    ["Fixação", "Engastado, flangeado, base e chumbadores conforme projeto civil e condição de instalação."],
+    ["Acabamento", "Galvanizado, pintado ou sob especificação conforme ambiente, durabilidade esperada e padrão visual."],
+    ["Compra", "Orçamento com modelo, altura, avanço, quantidade, cidade/UF, prazo, acabamento e documentos disponíveis."],
 ]
 
 const comparisonRows = [
     [
         "Curvo simples",
-        "Um ponto de avanco para luminaria.",
-        "Ruas, acessos, calcadas, estacionamentos e areas que precisam iluminar um lado predominante.",
+        "Um ponto de avanço para luminária.",
+        "Ruas, acessos, calcadas, estacionamentos e áreas que precisam iluminar um lado predominante.",
     ],
     [
         "Curvo duplo",
-        "Dois avancos ou dois pontos de iluminacao.",
-        "Avenidas, canteiros centrais e areas que precisam iluminar dois sentidos.",
+        "Dois avanços ou dois pontos de iluminação.",
+        "Avenidas, canteiros centrais e áreas que precisam iluminar dois sentidos.",
     ],
     [
         "Reto",
-        "Poste vertical com luminaria no topo ou suporte dedicado.",
-        "Patios, estacionamentos, galpoes e aplicacoes com geometria mais objetiva.",
+        "Poste vertical com luminária no topo ou suporte dedicado.",
+        "Pátios, estacionamentos, galpões e aplicações com geometria mais objetiva.",
     ],
 ]
 
 const useCases = [
     {
         title: "Ruas e acessos",
-        description: "Poste curvo simples para direcionar a luminaria sobre a via, acesso ou area de passagem.",
+        description: "Poste curvo simples para direcionar a luminária sobre a via, acesso ou área de passagem.",
         href: "/postes-para-iluminacao-publica",
         icon: Landmark,
     },
     {
-        title: "Condominios",
-        description: "Aplicacoes residenciais e comerciais com necessidade de padrao visual e iluminacao lateral.",
+        title: "Condomínios",
+        description: "Aplicações residenciais e comerciais com necessidade de padrão visual e iluminação lateral.",
         href: "/postes-metalicos",
         icon: Building2,
     },
     {
         title: "Estacionamentos",
-        description: "Areas de manobra e circulacao que pedem poste com avanco e compatibilidade com luminaria.",
+        description: "Áreas de manobra e circulação que pedem poste com avanço e compatibilidade com luminária.",
         href: "/postes-metalicos",
         icon: Ruler,
     },
@@ -159,37 +159,37 @@ const useCases = [
 
 const buyingSteps = [
     {
-        title: "1. Informar aplicacao",
-        description: "Rua, praca, acesso, condominio, estacionamento, loteamento ou area industrial.",
+        title: "1. Informar aplicação",
+        description: "Rua, praça, acesso, condomínio, estacionamento, loteamento ou área industrial.",
     },
     {
-        title: "2. Indicar altura e avanco",
+        title: "2. Indicar altura e avanço",
         description: "Use o memorial ou estudo luminotecnico como referencia. Sem isso, a equipe orienta a conversa inicial.",
     },
     {
-        title: "3. Definir fixacao",
-        description: "Engastado ou flangeado conforme fundacao, base, chumbadores e local de instalacao.",
+        title: "3. Definir fixação",
+        description: "Engastado ou flangeado conforme fundação, base, chumbadores e local de instalação.",
     },
     {
         title: "4. Confirmar acabamento",
-        description: "Galvanizado, pintado ou combinado conforme ambiente, padrao visual e prazo do projeto.",
+        description: "Galvanizado, pintado ou combinado conforme ambiente, padrão visual e prazo do projeto.",
     },
 ]
 
 const finishOptions = [
     {
-        title: "Galvanizacao",
-        description: "Opcao para ambientes externos e projetos que pedem maior protecao contra corrosao.",
+        title: "Galvanização",
+        description: "Opção para ambientes externos e projetos que pedem maior proteção contra corrosão.",
         icon: ShieldCheck,
     },
     {
         title: "Pintura",
-        description: "Acabamento para padronizacao visual, cor e identidade do empreendimento.",
+        description: "Acabamento para padronização visual, cor e identidade do empreendimento.",
         icon: Paintbrush,
     },
     {
-        title: "Memorial tecnico",
-        description: "Especificacao final conforme projeto, luminaria, fixacao, ambiente e volume.",
+        title: "Memorial técnico",
+        description: "Especificação final conforme projeto, luminária, fixação, ambiente e volume.",
         icon: FileText,
     },
 ]
@@ -212,39 +212,39 @@ const downloadLinks = [
 const internalLinks = [
     ["Poste curvo duplo", "/produtos/poste-curvo-duplo"],
     ["Poste teleconico", "/produtos/poste-teleconico"],
-    ["Poste metalico galvanizado", "/produtos/poste-metalico-galvanizado"],
-    ["Postes para iluminacao publica", "/postes-para-iluminacao-publica"],
-    ["Suporte para luminaria publica", "/produtos/suporte-para-luminaria-publica"],
-    ["Chumbador para poste metalico", "/produtos/chumbador-para-poste-metalico"],
-    ["Postes metalicos", "/postes-metalicos"],
-    ["Catalogos e downloads", "/downloads"],
+    ["Poste metálico galvanizado", "/produtos/poste-metalico-galvanizado"],
+    ["Postes para iluminação pública", "/postes-para-iluminacao-publica"],
+    ["Suporte para luminária pública", "/produtos/suporte-para-luminaria-publica"],
+    ["Chumbador para poste metálico", "/produtos/chumbador-para-poste-metalico"],
+    ["Postes metálicos", "/postes-metalicos"],
+    ["Catálogos e downloads", "/downloads"],
 ]
 
 const faq = [
     {
-        question: "O que e um poste curvo simples?",
+        question: "O que é um poste curvo simples?",
         answer:
-            "E um poste metalico com um unico avanco para luminaria, usado quando o ponto de luz precisa ser projetado para um lado da via, acesso, calcada ou area de circulacao.",
+            "E um poste metálico com um único avanço para luminária, usado quando o ponto de luz precisa ser projetado para um lado da via, acesso, calcada ou área de circulação.",
     },
     {
-        question: "Qual a diferenca entre poste curvo simples e curvo duplo?",
+        question: "Qual a diferença entre poste curvo simples e curvo duplo?",
         answer:
-            "O curvo simples direciona a luminaria para um lado. O curvo duplo atende dois sentidos ou lados opostos, comum em avenidas e canteiros centrais.",
+            "O curvo simples direciona a luminária para um lado. O curvo duplo atende dois sentidos ou lados opostos, comum em avenidas e canteiros centrais.",
     },
     {
         question: "O poste curvo simples pode ser galvanizado?",
         answer:
-            "Pode receber acabamento galvanizado quando a especificacao pedir maior protecao contra corrosao. A confirmacao do acabamento deve ocorrer no orcamento tecnico.",
+            "Pode receber acabamento galvanizado quando a especificação pedir maior proteção contra corrosão. A confirmação do acabamento deve ocorrer no orçamento técnico.",
     },
     {
         question: "Quais dados enviar para cotar poste curvo simples?",
         answer:
-            "Envie aplicacao, altura aproximada, avanco desejado, quantidade, cidade e UF, tipo de fixacao, acabamento, luminaria, prazo e desenho ou memorial se houver.",
+            "Envie aplicação, altura aproximada, avanço desejado, quantidade, cidade e UF, tipo de fixação, acabamento, luminária, prazo e desenho ou memorial se houver.",
     },
     {
-        question: "A pagina substitui o projeto luminotecnico?",
+        question: "A página substitui o projeto luminotecnico?",
         answer:
-            "Nao. A pagina orienta a compra e a especificacao inicial. Altura, avanco, luminaria e fixacao devem seguir projeto, memoriais e condicoes da obra.",
+            "Não. A página orienta a compra e a especificação inicial. Altura, avanço, luminária e fixação devem seguir projeto, memoriais e condições da obra.",
     },
 ]
 
@@ -263,7 +263,7 @@ function getSchema() {
         ]),
         createItemListSchema({
             id: `${pageUrl}#aplicacoes`,
-            name: "Aplicacoes de poste curvo simples",
+            name: "Aplicações de poste curvo simples",
             items: useCases.map((item) => ({
                 name: item.title,
                 description: item.description,
@@ -291,7 +291,7 @@ export default function PosteCurvoSimplesPage() {
             <div className="hidden md:block">
                 <FloatingWhatsApp
                     message={whatsappMessage}
-                    eventLabel="Solicitar orcamento de poste curvo simples"
+                    eventLabel="Solicitar orçamento de poste curvo simples"
                     eventSource="floating_poste_curvo_simples"
                 />
             </div>
@@ -315,25 +315,25 @@ export default function PosteCurvoSimplesPage() {
                     <div className="max-w-4xl">
                         <div className="mb-6 inline-flex items-center gap-3 border border-white/15 bg-white/10 px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-white rounded-md">
                             <Zap className="size-4 text-accent-premium" aria-hidden="true" />
-                            Um avanco para luminaria publica
+                            Um avanço para luminária pública
                         </div>
                         <h1 className="max-w-4xl text-4xl font-black uppercase leading-[0.95] tracking-tight text-white md:text-6xl lg:text-7xl">
                             Poste Curvo Simples
                         </h1>
                         <p className="mt-8 max-w-3xl text-base font-medium leading-relaxed text-industrial-200 md:text-xl">
-                            Poste curvo simples para iluminacao publica, ruas, pracas, condominios, estacionamentos e
-                            acessos, com orientacao para altura, avanco, fixacao, acabamento e orcamento tecnico.
+                            Poste curvo simples para iluminação pública, ruas, praças, condomínios, estacionamentos e
+                            acessos, com orientação para altura, avanço, fixação, acabamento e orçamento técnico.
                         </p>
                         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                             <WhatsAppLink
                                 message={whatsappMessage}
-                                eventLabel="Solicitar orcamento de poste curvo simples"
+                                eventLabel="Solicitar orçamento de poste curvo simples"
                                 eventSource="hero_poste_curvo_simples"
                                 className="inline-flex h-14 items-center justify-center gap-3 bg-accent-premium px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-yellow-300 rounded-lg"
-                                aria-label="Solicitar orcamento de poste curvo simples pelo WhatsApp"
+                                aria-label="Solicitar orçamento de poste curvo simples pelo WhatsApp"
                             >
                                 <MessageCircle className="size-5" aria-hidden="true" />
-                                Solicitar orcamento
+                                Solicitar orçamento
                             </WhatsAppLink>
                             <Link
                                 href="/downloads"
@@ -369,17 +369,17 @@ export default function PosteCurvoSimplesPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
                     <div className="space-y-6">
-                        <SectionLabel>Modelo e aplicacao</SectionLabel>
+                        <SectionLabel>Modelo e aplicação</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
                             Quando usar poste curvo simples
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            O curvo simples e indicado quando o projeto precisa posicionar a luminaria com avanco para
-                            um lado, mantendo o poste em uma borda, calcada, passeio, canteiro lateral ou area de acesso.
+                            O curvo simples e indicado quando o projeto precisa posicionar a luminária com avanço para
+                            um lado, mantendo o poste em uma borda, calcada, passeio, canteiro lateral ou área de acesso.
                         </p>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A decisao deve considerar altura, avanco, tipo de luminaria, fixacao, acabamento, largura da
-                            via e memoriais do projeto. Por isso a cotacao precisa nascer de especificacao tecnica.
+                            A decisão deve considerar altura, avanço, tipo de luminária, fixação, acabamento, largura da
+                            via e memoriais do projeto. Por isso a cotação precisa nascer de especificação técnica.
                         </p>
                     </div>
 
@@ -406,7 +406,7 @@ export default function PosteCurvoSimplesPage() {
                             Curvo simples, curvo duplo ou reto
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            A geometria do poste deve seguir o lado iluminado, o posicionamento da luminaria e a area de
+                            A geometria do poste deve seguir o lado iluminado, o posicionamento da luminária e a área de
                             cobertura. O modelo errado aumenta retrabalho na obra e na compra.
                         </p>
                     </div>
@@ -431,13 +431,13 @@ export default function PosteCurvoSimplesPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto px-4">
                     <div className="mb-12 max-w-3xl space-y-5">
-                        <SectionLabel>Aplicacoes</SectionLabel>
+                        <SectionLabel>Aplicações</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
                             Onde o curvo simples costuma resolver melhor
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            O modelo e especialmente util quando o ponto de instalacao fica lateralizado em relacao a
-                            area iluminada.
+                            O modelo e especialmente útil quando o ponto de instalação fica lateralizado em relação a
+                            área iluminada.
                         </p>
                     </div>
                     <div className="grid gap-4 md:grid-cols-4">
@@ -469,7 +469,7 @@ export default function PosteCurvoSimplesPage() {
 
             <SeoProductGallery
                 title="Galeria de poste curvo simples"
-                description="Imagens que mostram o uso do poste curvo simples em rua, avenida e aplicacoes urbanas com avanco de luminaria para um lado."
+                description="Imagens que mostram o uso do poste curvo simples em rua, avenida e aplicações urbanas com avanço de luminária para um lado."
                 images={productGallery}
             />
 
@@ -478,10 +478,10 @@ export default function PosteCurvoSimplesPage() {
                     <div className="space-y-5">
                         <SectionLabel>Briefing de compra</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Dados minimos para cotar sem retrabalho
+                            Dados mínimos para cotar sem retrabalho
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Quanto mais claro o briefing, mais rapido o time comercial consegue separar modelo, fixacao,
+                            Quanto mais claro o briefing, mais rápido o time comercial consegue separar modelo, fixação,
                             acabamento e prazo de fornecimento.
                         </p>
                     </div>
@@ -506,11 +506,11 @@ export default function PosteCurvoSimplesPage() {
                     <div className="space-y-5">
                         <SectionLabel>Acabamento</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Galvanizado, pintado ou sob especificacao
+                            Galvanizado, pintado ou sob especificação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            O acabamento acompanha o ambiente. A B&B orienta a escolha entre galvanizacao, pintura ou
-                            combinacao conforme memorial, agressividade do local, padrao visual e prazo.
+                            O acabamento acompanha o ambiente. A B&B orienta a escolha entre galvanização, pintura ou
+                            combinação conforme memorial, agressividade do local, padrão visual e prazo.
                         </p>
                     </div>
                     <div className="grid gap-4 md:grid-cols-3">
@@ -537,10 +537,10 @@ export default function PosteCurvoSimplesPage() {
                     <div className="space-y-5">
                         <SectionLabel>Downloads</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Datasheets para iniciar a especificacao
+                            Datasheets para iniciar a especificação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            Use os materiais como ponto de partida e confirme medidas, avanco e acabamento no orcamento.
+                            Use os materiais como ponto de partida e confirme medidas, avanço e acabamento no orçamento.
                         </p>
                     </div>
                     <div className="grid gap-4">
@@ -589,24 +589,24 @@ export default function PosteCurvoSimplesPage() {
                 <div className="container mx-auto px-4">
                     <div className="grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-start">
                         <div className="space-y-5">
-                            <SectionLabel>Proximo passo</SectionLabel>
+                            <SectionLabel>Próximo passo</SectionLabel>
                             <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                                Solicite cotacao do poste curvo simples
+                                Solicite cotação do poste curvo simples
                             </h2>
                             <p className="text-base leading-relaxed text-industrial-600">
-                                Envie aplicacao, altura, avanco, quantidade, cidade/UF, fixacao, acabamento e prazo. Se
+                                Envie aplicação, altura, avanço, quantidade, cidade/UF, fixação, acabamento e prazo. Se
                                 tiver memorial ou desenho, envie junto para acelerar a proposta.
                             </p>
                             <div className="flex flex-col gap-4 sm:flex-row">
                                 <WhatsAppLink
                                     message={whatsappMessage}
-                                    eventLabel="Solicitar cotacao de poste curvo simples"
+                                    eventLabel="Solicitar cotação de poste curvo simples"
                                     eventSource="final_poste_curvo_simples"
                                     className="inline-flex h-14 items-center justify-center gap-3 bg-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-accent-premium hover:text-industrial-950 rounded-lg"
-                                    aria-label="Solicitar cotacao de poste curvo simples pelo WhatsApp"
+                                    aria-label="Solicitar cotação de poste curvo simples pelo WhatsApp"
                                 >
                                     <MessageCircle className="size-5" aria-hidden="true" />
-                                    Solicitar cotacao
+                                    Solicitar cotação
                                 </WhatsAppLink>
                                 <Link
                                     href="/produtos/poste-curvo-duplo"

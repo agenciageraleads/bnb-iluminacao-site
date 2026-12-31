@@ -37,47 +37,47 @@ import {
 
 const pageUrl = "https://bebiluminacao.com.br/produtos/poste-metalico-galvanizado"
 const pageDescription =
-    "Poste metalico galvanizado e poste de aco galvanizado para iluminacao publica, condominios, loteamentos e industrias. Solicite orcamento tecnico."
+    "Poste metálico galvanizado e poste de aço galvanizado para iluminação pública, condomínios, loteamentos e industrias. Solicite orçamento técnico."
 const whatsappMessage =
-    "Ola, vim pela pagina de poste metalico galvanizado e quero solicitar um orcamento tecnico."
+    "Olá, vim pela página de poste metálico galvanizado e quero solicitar um orçamento técnico."
 const heroImage = "/images/seo/postes-metalicos/estacionamento-industrial-postes-retos.jpg"
 const productGallery = [
     createSeoImage("posteMetalicoGalvanizadoInstaladoAreaExterna", {
-        alt: "Poste metalico galvanizado instalado em area externa com luminaria",
+        alt: "Poste metálico galvanizado instalado em área externa com luminária",
         title: "Poste galvanizado instalado",
     }),
     createSeoImage("posteMetalicoGalvanizadoSuporteEquipamentoUrbano", {
-        alt: "Poste metalico galvanizado com suporte para equipamento em area urbana",
+        alt: "Poste metálico galvanizado com suporte para equipamento em área urbana",
         title: "Poste galvanizado com suporte",
     }),
     createSeoImage("posteRetoAvenidaDia", {
-        alt: "Poste metalico galvanizado reto para avenida e iluminacao publica",
+        alt: "Poste metálico galvanizado reto para avenida e iluminação pública",
         title: "Poste galvanizado reto",
     }),
     createSeoImage("posteRetoAvenidaNoite", {
-        alt: "Poste metalico galvanizado em avenida iluminada a noite",
+        alt: "Poste metálico galvanizado em avenida iluminada a noite",
         title: "Poste galvanizado em avenida",
     }),
     createSeoImage("viaPublicaPostesRetosDoisLados", {
-        alt: "Postes metalicos galvanizados em via publica com iluminacao nos dois sentidos",
-        title: "Postes galvanizados em via publica",
+        alt: "Postes metálicos galvanizados em via pública com iluminação nos dois sentidos",
+        title: "Postes galvanizados em via pública",
     }),
     createSeoImage("estacionamentoNoturnoPosteReto", {
-        alt: "Poste metalico galvanizado para estacionamento externo durante a noite",
+        alt: "Poste metálico galvanizado para estacionamento externo durante a noite",
         title: "Postes galvanizados em estacionamento",
     }),
 ]
 
 export const metadata: Metadata = {
     title: {
-        absolute: "Poste Metalico Galvanizado e de Aco | B&B",
+        absolute: "Poste Metálico Galvanizado e de Aço | B&B",
     },
     description: pageDescription,
     alternates: {
         canonical: pageUrl,
     },
     openGraph: {
-        title: "Poste Metalico Galvanizado e de Aco | B&B",
+        title: "Poste Metálico Galvanizado e de Aço | B&B",
         description: pageDescription,
         url: pageUrl,
         type: "website",
@@ -86,7 +86,7 @@ export const metadata: Metadata = {
                 url: `https://bebiluminacao.com.br${heroImage}`,
                 width: 1200,
                 height: 630,
-                alt: "Postes metalicos galvanizados para iluminacao",
+                alt: "Postes metálicos galvanizados para iluminação",
             },
         ],
     },
@@ -94,105 +94,105 @@ export const metadata: Metadata = {
 
 const highlights = [
     {
-        title: "Protecao contra corrosao",
-        description: "Acabamento indicado para projetos externos e ambientes que exigem maior resistencia operacional.",
+        title: "Proteção contra corrosão",
+        description: "Acabamento indicado para projetos externos e ambientes que exigem maior resistência operacional.",
         icon: ShieldCheck,
     },
     {
-        title: "Compra sob especificacao",
-        description: "Modelo, altura, fixacao e acabamento devem seguir aplicacao, memorial tecnico e condicao da obra.",
+        title: "Compra sob especificação",
+        description: "Modelo, altura, fixação e acabamento devem seguir aplicação, memorial técnico e condição da obra.",
         icon: ClipboardCheck,
     },
     {
-        title: "Aplicacao B2B",
-        description: "Postes para iluminacao publica, loteamentos, condominios, estacionamentos e areas industriais.",
+        title: "Aplicação B2B",
+        description: "Postes para iluminação pública, loteamentos, condomínios, estacionamentos e áreas industriais.",
         icon: Building2,
     },
     {
         title: "Atendimento nacional",
-        description: "Fabrica em Goiania como prova operacional, com atendimento comercial para todo o Brasil.",
+        description: "Fabrica em Goiânia como prova operacional, com atendimento comercial para todo o Brasil.",
         icon: Truck,
     },
 ]
 
 const useCases = [
     {
-        title: "Iluminacao publica",
-        description: "Vias, avenidas, pracas e obras urbanas que exigem padrao tecnico, repetibilidade e durabilidade.",
+        title: "Iluminação pública",
+        description: "Vias, avenidas, praças e obras urbanas que exigem padrão técnico, repetibilidade e durabilidade.",
         href: "/postes-para-iluminacao-publica",
         icon: Landmark,
     },
     {
-        title: "Loteamentos e condominios",
-        description: "Projetos em volume que precisam combinar padrao visual, acabamento e prazo de fornecimento.",
+        title: "Loteamentos e condomínios",
+        description: "Projetos em volume que precisam combinar padrão visual, acabamento e prazo de fornecimento.",
         href: "/postes-metalicos",
         icon: Building2,
     },
     {
-        title: "Areas industriais",
-        description: "Patios, docas, estacionamentos, galpoes e circulacao interna em ambientes de uso intenso.",
+        title: "Áreas industriais",
+        description: "Pátios, docas, estacionamentos, galpões e circulação interna em ambientes de uso intenso.",
         href: "/postes-metalicos",
         icon: Factory,
     },
 ]
 
 const specificationRows = [
-    ["Produto", "Poste metalico ou poste de aco com acabamento galvanizado, definido conforme modelo, aplicacao e memorial tecnico."],
-    ["Modelos", "Reto, teleconico, curvo simples, curvo duplo ou solucao sob especificacao do projeto."],
-    ["Fixacao", "Engastado, flangeado, base e chumbadores conforme projeto civil e condicao de instalacao."],
-    ["Uso", "Iluminacao publica, loteamentos, condominios, industrias, patios, estacionamentos e areas externas."],
-    ["Acabamento", "Galvanizacao e, quando necessario, pintura complementar conforme padrao visual e ambiente."],
-    ["Compra", "Orcamento com modelo, quantidade, cidade/UF, prazo, fixacao, acabamento e documentos disponiveis."],
+    ["Produto", "Poste metálico ou poste de aço com acabamento galvanizado, definido conforme modelo, aplicação e memorial técnico."],
+    ["Modelos", "Reto, teleconico, curvo simples, curvo duplo ou solução sob especificação do projeto."],
+    ["Fixação", "Engastado, flangeado, base e chumbadores conforme projeto civil e condição de instalação."],
+    ["Uso", "Iluminação pública, loteamentos, condomínios, industrias, pátios, estacionamentos e áreas externas."],
+    ["Acabamento", "Galvanização e, quando necessário, pintura complementar conforme padrão visual e ambiente."],
+    ["Compra", "Orçamento com modelo, quantidade, cidade/UF, prazo, fixação, acabamento e documentos disponíveis."],
 ]
 
 const searchIntentRows = [
-    ["Poste metalico galvanizado", "Busca produto/acabamento; precisa explicar durabilidade, ambiente, modelos e cotacao."],
-    ["Poste de aco galvanizado", "Busca material e protecao; precisa conectar aco, galvanizacao e uso externo."],
-    ["Postes metalicos galvanizados", "Busca compra em volume; precisa organizar modelos, aplicacoes e entrega nacional."],
-    ["Poste galvanizado para iluminacao publica", "Busca aplicacao urbana; precisa conectar luminaria, altura, fixacao e memorial."],
-    ["Galvanizacao NBR 6323", "Busca referencia tecnica; confirmar aplicacao no memorial e no escopo do acabamento."],
+    ["Poste metálico galvanizado", "Busca produto/acabamento; precisa explicar durabilidade, ambiente, modelos e cotação."],
+    ["Poste de aço galvanizado", "Busca material e proteção; precisa conectar aço, galvanização e uso externo."],
+    ["Postes metálicos galvanizados", "Busca compra em volume; precisa organizar modelos, aplicações e entrega nacional."],
+    ["Poste galvanizado para iluminação pública", "Busca aplicação urbana; precisa conectar luminária, altura, fixação e memorial."],
+    ["Galvanização NBR 6323", "Busca referencia técnica; confirmar aplicação no memorial e no escopo do acabamento."],
 ]
 
 const standardsRows = [
-    ["NBR 6323", "Referencia para galvanizacao a fogo quando o projeto especifica esse acabamento em produto de aco."],
-    ["NBR 14744", "Referencia para postes de aco quando aplicavel ao escopo do produto e especificacao da obra."],
-    ["Memorial tecnico", "Documento que deve prevalecer para altura, fixacao, acabamento, luminaria, cargas e padrao visual."],
-    ["Ambiente externo", "Umidade, intemperies, agentes corrosivos e manutencao esperada ajudam a decidir o acabamento."],
-    ["Compatibilidade", "Base, chumbador, braco, luminaria e pintura complementar precisam ser avaliados como conjunto."],
+    ["NBR 6323", "Referencia para galvanização a fogo quando o projeto específica esse acabamento em produto de aço."],
+    ["NBR 14744", "Referencia para postes de aço quando aplicável ao escopo do produto e especificação da obra."],
+    ["Memorial técnico", "Documento que deve prevalecer para altura, fixação, acabamento, luminária, cargas e padrão visual."],
+    ["Ambiente externo", "Umidade, intempéries, agentes corrosivos e manutenção esperada ajudam a decidir o acabamento."],
+    ["Compatibilidade", "Base, chumbador, braço, luminária e pintura complementar precisam ser avaliados como conjunto."],
 ]
 
 const comparisonRows = [
     [
         "Galvanizado",
-        "Quando o projeto prioriza protecao contra corrosao em ambiente externo.",
+        "Quando o projeto prioriza proteção contra corrosão em ambiente externo.",
         "Indicado para obras que precisam de maior durabilidade operacional.",
     ],
     [
         "Pintado",
-        "Quando a prioridade e padronizacao visual, cor ou identidade do empreendimento.",
-        "Pode ser suficiente em ambientes menos agressivos, conforme especificacao tecnica.",
+        "Quando a prioridade e padronização visual, cor ou identidade do empreendimento.",
+        "Pode ser suficiente em ambientes menos agressivos, conforme especificação técnica.",
     ],
     [
         "Galvanizado + pintura",
-        "Quando o projeto combina protecao e acabamento visual.",
-        "Deve ser definido conforme memorial, compatibilidade de processo e padrao da obra.",
+        "Quando o projeto combina proteção e acabamento visual.",
+        "Deve ser definido conforme memorial, compatibilidade de processo e padrão da obra.",
     ],
 ]
 
 const modelOptions = [
     {
         title: "Poste reto galvanizado",
-        description: "Opcao objetiva para patios, estacionamentos, areas industriais e layouts de iluminacao direta.",
+        description: "Opção objetiva para pátios, estacionamentos, áreas industriais e layouts de iluminação direta.",
         href: "/postes-metalicos",
     },
     {
         title: "Poste teleconico galvanizado",
-        description: "Modelo usado em vias, loteamentos, condominios e aplicacoes urbanas com exigencia tecnica.",
+        description: "Modelo usado em vias, loteamentos, condomínios e aplicações urbanas com exigência técnica.",
         href: "/produtos/poste-teleconico",
     },
     {
         title: "Poste curvo duplo galvanizado",
-        description: "Aplicacao para avenidas, canteiros e areas que precisam iluminar dois sentidos.",
+        description: "Aplicação para avenidas, canteiros e áreas que precisam iluminar dois sentidos.",
         href: "/produtos/poste-curvo-duplo",
     },
 ]
@@ -200,36 +200,36 @@ const modelOptions = [
 const buyingSteps = [
     {
         title: "1. Definir ambiente",
-        description: "Informe se o poste sera usado em via, condominio, loteamento, estacionamento, industria ou area externa.",
+        description: "Informe se o poste será usado em via, condomínio, loteamento, estacionamento, industria ou área externa.",
     },
     {
         title: "2. Escolher modelo",
         description: "Reto, teleconico, curvo simples, curvo duplo ou outro formato conforme necessidade luminotecnica.",
     },
     {
-        title: "3. Confirmar fixacao",
-        description: "Engastado ou flangeado conforme fundacao, base, chumbadores e condicao civil da instalacao.",
+        title: "3. Confirmar fixação",
+        description: "Engastado ou flangeado conforme fundação, base, chumbadores e condição civil da instalação.",
     },
     {
         title: "4. Validar acabamento",
-        description: "Galvanizado, pintado ou combinado conforme ambiente, padrao visual, memorial e prazo.",
+        description: "Galvanizado, pintado ou combinado conforme ambiente, padrão visual, memorial e prazo.",
     },
 ]
 
 const internalLinks = [
-    ["Postes metalicos", "/postes-metalicos"],
+    ["Postes metálicos", "/postes-metalicos"],
     ["Poste curvo simples", "/produtos/poste-curvo-simples"],
     ["Poste curvo duplo", "/produtos/poste-curvo-duplo"],
     ["Poste teleconico", "/produtos/poste-teleconico"],
-    ["Postes para iluminacao publica", "/postes-para-iluminacao-publica"],
-    ["Suporte para luminaria publica", "/produtos/suporte-para-luminaria-publica"],
-    ["Chumbador para poste metalico", "/produtos/chumbador-para-poste-metalico"],
+    ["Postes para iluminação pública", "/postes-para-iluminacao-publica"],
+    ["Suporte para luminária pública", "/produtos/suporte-para-luminaria-publica"],
+    ["Chumbador para poste metálico", "/produtos/chumbador-para-poste-metalico"],
     ["Poste galvanizado ou pintado", "/blog/poste-galvanizado-ou-pintado"],
     ["Poste flangeado ou engastado", "/blog/poste-flangeado-ou-engastado"],
-    ["Altura de poste para iluminacao publica", "/blog/altura-de-poste-para-iluminacao-publica"],
-    ["Normas para postes de iluminacao", "/blog/normas-para-postes-de-iluminacao"],
-    ["Pintura eletrostatica", "/servicos/pintura-eletrostatica"],
-    ["Catalogos e downloads", "/downloads"],
+    ["Altura de poste para iluminação pública", "/blog/altura-de-poste-para-iluminacao-publica"],
+    ["Normas para postes de iluminação", "/blog/normas-para-postes-de-iluminacao"],
+    ["Pintura eletrostática", "/servicos/pintura-eletrostatica"],
+    ["Catálogos e downloads", "/downloads"],
     ["Obras realizadas", "/obras"],
 ]
 
@@ -250,29 +250,29 @@ const downloadLinks = [
 
 const faq = [
     {
-        question: "O que e um poste metalico galvanizado?",
+        question: "O que é um poste metálico galvanizado?",
         answer:
-            "E um poste de aco que recebe acabamento galvanizado para aumentar a protecao contra corrosao, especialmente em aplicacoes externas e ambientes mais exigentes.",
+            "E um poste de aço que recebe acabamento galvanizado para aumentar a proteção contra corrosão, especialmente em aplicações externas e ambientes mais exigentes.",
     },
     {
         question: "Poste galvanizado e melhor que poste pintado?",
         answer:
-            "Depende do ambiente e do objetivo do projeto. A galvanizacao prioriza protecao contra corrosao. A pintura prioriza padrao visual e pode ser complementar quando o memorial pedir acabamento especifico.",
+            "Depende do ambiente e do objetivo do projeto. A galvanização prioriza proteção contra corrosão. A pintura prioriza padrão visual e pode ser complementar quando o memorial pedir acabamento especifico.",
     },
     {
         question: "A B&B fabrica postes galvanizados sob medida?",
         answer:
-            "A B&B fabrica postes metalicos sob especificacao. A confirmacao de modelo, acabamento, fixacao e prazos deve ser feita no orcamento tecnico.",
+            "A B&B fabrica postes metálicos sob especificação. A confirmação de modelo, acabamento, fixação e prazos deve ser feita no orçamento técnico.",
     },
     {
-        question: "Quais dados enviar para cotar poste metalico galvanizado?",
+        question: "Quais dados enviar para cotar poste metálico galvanizado?",
         answer:
-            "Envie aplicacao, modelo desejado, altura aproximada, quantidade, cidade e UF, tipo de fixacao, acabamento esperado, prazo e desenho ou memorial tecnico se houver.",
+            "Envie aplicação, modelo desejado, altura aproximada, quantidade, cidade e UF, tipo de fixação, acabamento esperado, prazo e desenho ou memorial técnico se houver.",
     },
     {
-        question: "A pagina substitui uma especificacao de engenharia?",
+        question: "A página substitui uma especificação de engenharia?",
         answer:
-            "Nao. A pagina orienta a compra e a conversa comercial. A especificacao final deve respeitar projeto, memoriais, local de instalacao e requisitos tecnicos da obra.",
+            "Não. A página orienta a compra e a conversa comercial. A especificação final deve respeitar projeto, memoriais, local de instalação e requisitos técnicos da obra.",
     },
 ]
 
@@ -280,18 +280,18 @@ function getSchema() {
     return createSchemaGraph([
         createWebPageSchema({
             url: pageUrl,
-            name: "Poste Metalico Galvanizado",
+            name: "Poste Metálico Galvanizado",
             description: pageDescription,
             image: heroImage,
         }),
         createBreadcrumbSchema(pageUrl, [
             { name: "Inicio", item: SITE_URL },
             { name: "Produtos", item: `${SITE_URL}/produtos` },
-            { name: "Poste Metalico Galvanizado", item: pageUrl },
+            { name: "Poste Metálico Galvanizado", item: pageUrl },
         ]),
         createItemListSchema({
             id: `${pageUrl}#aplicacoes`,
-            name: "Aplicacoes de poste metalico galvanizado",
+            name: "Aplicações de poste metálico galvanizado",
             items: useCases.map((item) => ({
                 name: item.title,
                 description: item.description,
@@ -319,7 +319,7 @@ export default function PosteMetalicoGalvanizadoPage() {
             <div className="hidden md:block">
                 <FloatingWhatsApp
                     message={whatsappMessage}
-                    eventLabel="Solicitar orcamento de poste metalico galvanizado"
+                    eventLabel="Solicitar orçamento de poste metálico galvanizado"
                     eventSource="floating_poste_metalico_galvanizado"
                 />
             </div>
@@ -343,33 +343,33 @@ export default function PosteMetalicoGalvanizadoPage() {
                     <div className="max-w-4xl">
                         <div className="mb-6 inline-flex items-center gap-3 border border-white/15 bg-white/10 px-4 py-2 text-[11px] font-black uppercase tracking-[0.22em] text-white rounded-md">
                             <ShieldCheck className="size-4 text-accent-premium" aria-hidden="true" />
-                            Acabamento tecnico para uso externo
+                            Acabamento técnico para uso externo
                         </div>
                         <h1 className="max-w-4xl text-4xl font-black uppercase leading-[0.95] tracking-tight text-white md:text-6xl lg:text-7xl">
-                            Poste Metalico Galvanizado
+                            Poste Metálico Galvanizado
                         </h1>
                         <p className="mt-8 max-w-3xl text-base font-medium leading-relaxed text-industrial-200 md:text-xl">
-                            Poste metalico galvanizado para iluminacao publica, loteamentos, condominios,
-                            estacionamentos e areas industriais, com orientacao para modelo, fixacao, acabamento e
-                            orcamento tecnico.
+                            Poste metálico galvanizado para iluminação pública, loteamentos, condomínios,
+                            estacionamentos e áreas industriais, com orientação para modelo, fixação, acabamento e
+                            orçamento técnico.
                         </p>
                         <div className="mt-10 flex flex-col gap-4 sm:flex-row">
                             <WhatsAppLink
                                 message={whatsappMessage}
-                                eventLabel="Solicitar orcamento de poste metalico galvanizado"
+                                eventLabel="Solicitar orçamento de poste metálico galvanizado"
                                 eventSource="hero_poste_metalico_galvanizado"
                                 className="inline-flex h-14 items-center justify-center gap-3 bg-accent-premium px-7 text-xs font-black uppercase tracking-widest text-industrial-950 transition-colors hover:bg-yellow-300 rounded-lg"
-                                aria-label="Solicitar orcamento de poste metalico galvanizado pelo WhatsApp"
+                                aria-label="Solicitar orçamento de poste metálico galvanizado pelo WhatsApp"
                             >
                                 <MessageCircle className="size-5" aria-hidden="true" />
-                                Solicitar orcamento
+                                Solicitar orçamento
                             </WhatsAppLink>
                             <Link
                                 href="/downloads"
                                 className="inline-flex h-14 items-center justify-center gap-3 border border-white/25 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-white hover:text-industrial-950 rounded-lg"
                             >
                                 <Download className="size-5" aria-hidden="true" />
-                                Baixar catalogos
+                                Baixar catálogos
                             </Link>
                         </div>
                     </div>
@@ -398,18 +398,18 @@ export default function PosteMetalicoGalvanizadoPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.85fr_1.15fr] lg:items-start">
                     <div className="space-y-6">
-                        <SectionLabel>Acabamento e especificacao</SectionLabel>
+                        <SectionLabel>Acabamento e especificação</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
                             Quando escolher poste galvanizado
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A galvanizacao entra quando o projeto precisa aumentar a protecao do aco contra corrosao,
-                            principalmente em aplicacoes externas, areas expostas e ambientes que pedem maior cuidado de
+                            A galvanização entra quando o projeto precisa aumentar a proteção do aço contra corrosão,
+                            principalmente em aplicações externas, áreas expostas e ambientes que pedem maior cuidado de
                             durabilidade.
                         </p>
                         <p className="text-base leading-relaxed text-industrial-600 md:text-lg">
-                            A decisao final deve considerar modelo do poste, ambiente, fixacao, padrao visual,
-                            especificacao da obra e prazo. Por isso a pagina trata o tema como compra tecnica, nao como
+                            A decisão final deve considerar modelo do poste, ambiente, fixação, padrão visual,
+                            especificação da obra e prazo. Por isso a página trata o tema como compra técnica, não como
                             produto de prateleira.
                         </p>
                     </div>
@@ -432,13 +432,13 @@ export default function PosteMetalicoGalvanizadoPage() {
             <section className="bg-industrial-50 py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.75fr_1.25fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Intencao comercial</SectionLabel>
+                        <SectionLabel>Intenção comercial</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Buscas que a pagina de galvanizado precisa responder
+                            Buscas que a página de galvanizado precisa responder
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            O termo galvanizado mistura produto, material, acabamento e norma. A pagina precisa separar
-                            cada intencao para orientar compras, engenharia e obra sem criar pagina duplicada.
+                            O termo galvanizado mistura produto, material, acabamento e norma. A página precisa separar
+                            cada intenção para orientar compras, engenharia e obra sem criar página duplicada.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 bg-white rounded-2xl">
@@ -461,11 +461,11 @@ export default function PosteMetalicoGalvanizadoPage() {
                     <div className="space-y-5">
                         <SectionLabel>Norma e memorial</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Galvanizacao precisa ser confirmada no escopo tecnico
+                            Galvanização precisa ser confirmada no escopo técnico
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            A decisao de galvanizar deve vir do ambiente, do memorial e do uso esperado. A B&B orienta a
-                            compra, mas a especificacao final precisa respeitar os documentos da obra.
+                            A decisão de galvanizar deve vir do ambiente, do memorial e do uso esperado. A B&B orienta a
+                            compra, mas a especificação final precisa respeitar os documentos da obra.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-industrial-200 rounded-2xl">
@@ -491,8 +491,8 @@ export default function PosteMetalicoGalvanizadoPage() {
                             Galvanizado, pintado ou combinado
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
-                            A melhor escolha nao e uma regra unica. O acabamento precisa seguir ambiente, memoriais,
-                            padrao visual, manutencao esperada e requisitos do projeto.
+                            A melhor escolha não é uma regra única. O acabamento precisa seguir ambiente, memoriais,
+                            padrão visual, manutenção esperada e requisitos do projeto.
                         </p>
                     </div>
                     <div className="overflow-hidden border border-white/15 rounded-2xl">
@@ -516,13 +516,13 @@ export default function PosteMetalicoGalvanizadoPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto px-4">
                     <div className="mb-12 max-w-3xl space-y-5">
-                        <SectionLabel>Modelos aplicaveis</SectionLabel>
+                        <SectionLabel>Modelos aplicáveis</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
                             O acabamento acompanha o projeto do poste
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            A pagina de galvanizado nao substitui as paginas de modelo. Ela ajuda a definir o acabamento
-                            correto depois que a geometria, a aplicacao e a fixacao estao encaminhadas.
+                            A página de galvanizado não substitui as páginas de modelo. Ela ajuda a definir o acabamento
+                            correto depois que a geometria, a aplicação e a fixação estão encaminhadas.
                         </p>
                     </div>
                     <div className="grid gap-5 md:grid-cols-3">
@@ -547,21 +547,21 @@ export default function PosteMetalicoGalvanizadoPage() {
             </section>
 
             <SeoProductGallery
-                title="Galeria de poste metalico galvanizado"
-                description="Imagens para reforcar aplicacoes externas em vias, estacionamentos e areas industriais, onde o acabamento galvanizado costuma entrar como requisito de durabilidade."
+                title="Galeria de poste metálico galvanizado"
+                description="Imagens para reforçar aplicações externas em vias, estacionamentos e áreas industriais, onde o acabamento galvanizado costuma entrar como requisito de durabilidade."
                 images={productGallery}
             />
 
             <section className="bg-industrial-50 py-20 md:py-28">
                 <div className="container mx-auto grid gap-12 px-4 lg:grid-cols-[0.8fr_1.2fr] lg:items-start">
                     <div className="space-y-5">
-                        <SectionLabel>Compra tecnica</SectionLabel>
+                        <SectionLabel>Compra técnica</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Dados minimos para cotacao
+                            Dados mínimos para cotação
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            Para evitar comparacao errada de preco, a B&B precisa entender uso, quantidade, local de
-                            entrega, modelo, acabamento e fixacao antes de fechar a proposta.
+                            Para evitar comparação errada de preço, a B&B precisa entender uso, quantidade, local de
+                            entrega, modelo, acabamento e fixação antes de fechar a proposta.
                         </p>
                     </div>
                     <div className="grid gap-4 md:grid-cols-2">
@@ -583,13 +583,13 @@ export default function PosteMetalicoGalvanizadoPage() {
             <section className="py-20 md:py-28">
                 <div className="container mx-auto px-4">
                     <div className="mb-12 max-w-3xl space-y-5">
-                        <SectionLabel>Aplicacoes</SectionLabel>
+                        <SectionLabel>Aplicações</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
                             Onde o galvanizado costuma entrar
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-600">
-                            O acabamento galvanizado e mais relevante quando a obra combina exposicao externa, exigencia
-                            de durabilidade e necessidade de reduzir riscos de corrosao ao longo do uso.
+                            O acabamento galvanizado e mais relevante quando a obra combina exposição externa, exigência
+                            de durabilidade e necessidade de reduzir riscos de corrosão ao longo do uso.
                         </p>
                     </div>
                     <div className="grid gap-4 md:grid-cols-4">
@@ -609,7 +609,7 @@ export default function PosteMetalicoGalvanizadoPage() {
                                     </h3>
                                     <p className="mt-3 text-sm leading-relaxed text-industrial-600">{card.description}</p>
                                     <span className="mt-5 inline-flex items-center gap-2 text-[10px] font-black uppercase tracking-widest text-industrial-950">
-                                        Ver aplicacao
+                                        Ver aplicação
                                         <ArrowRight className="size-4 text-accent-dark transition-transform group-hover:translate-x-1" aria-hidden="true" />
                                     </span>
                                 </Link>
@@ -624,11 +624,11 @@ export default function PosteMetalicoGalvanizadoPage() {
                     <div className="space-y-5">
                         <SectionLabel>Downloads</SectionLabel>
                         <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                            Catalogos para conversa tecnica
+                            Catálogos para conversa técnica
                         </h2>
                         <p className="text-base leading-relaxed text-industrial-300">
                             Use os materiais como ponto de partida. O acabamento galvanizado deve ser confirmado no
-                            orcamento conforme modelo e especificacao.
+                            orçamento conforme modelo e especificação.
                         </p>
                     </div>
                     <div className="grid gap-4">
@@ -677,24 +677,24 @@ export default function PosteMetalicoGalvanizadoPage() {
                 <div className="container mx-auto px-4">
                     <div className="grid gap-10 lg:grid-cols-[1fr_1fr] lg:items-start">
                         <div className="space-y-5">
-                            <SectionLabel>Proximo passo</SectionLabel>
+                            <SectionLabel>Próximo passo</SectionLabel>
                             <h2 className="text-3xl font-black uppercase leading-tight md:text-5xl">
-                                Solicite cotacao com especificacao clara
+                                Solicite cotação com especificação clara
                             </h2>
                             <p className="text-base leading-relaxed text-industrial-600">
-                                Envie modelo, quantidade, cidade/UF, tipo de fixacao, acabamento esperado e prazo. Se
-                                houver memorial, desenho ou luminaria definida, envie tambem.
+                                Envie modelo, quantidade, cidade/UF, tipo de fixação, acabamento esperado e prazo. Se
+                                houver memorial, desenho ou luminária definida, envie também.
                             </p>
                             <div className="flex flex-col gap-4 sm:flex-row">
                                 <WhatsAppLink
                                     message={whatsappMessage}
-                                    eventLabel="Solicitar cotacao de poste metalico galvanizado"
+                                    eventLabel="Solicitar cotação de poste metálico galvanizado"
                                     eventSource="final_poste_metalico_galvanizado"
                                     className="inline-flex h-14 items-center justify-center gap-3 bg-industrial-950 px-7 text-xs font-black uppercase tracking-widest text-white transition-colors hover:bg-accent-premium hover:text-industrial-950 rounded-lg"
-                                    aria-label="Solicitar cotacao de poste metalico galvanizado pelo WhatsApp"
+                                    aria-label="Solicitar cotação de poste metálico galvanizado pelo WhatsApp"
                                 >
                                     <MessageCircle className="size-5" aria-hidden="true" />
-                                    Solicitar cotacao
+                                    Solicitar cotação
                                 </WhatsAppLink>
                                 <Link
                                     href="/postes-metalicos"
