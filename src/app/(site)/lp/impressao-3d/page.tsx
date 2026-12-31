@@ -55,6 +55,12 @@ function Titulo({ id, children, sub, escuro = false }: { id: string; children: R
     )
 }
 
+// Fotos reais de encomendas, com nome e logo trocados para não identificar o cliente.
+const ENCOMENDAS = [
+    { src: "encomenda-boneco-pessoa.jpg", alt: "Boneco de uma chef de cozinha impresso em 3D, com chapéu, avental com logo e base com nome", title: "Boneco da pessoa", desc: "Feito a partir da foto, com roupa, profissão, logo e nome na base." },
+    { src: "encomenda-kimono-nome.jpg", alt: "Miniatura de kimono branco com faixa preta impressa em 3D, sobre base com nome", title: "Kimono com nome", desc: "Miniatura para graduação ou campeonato, com a faixa e o nome na base." },
+]
+
 const GALERIA = [
     { src: "pecas-tecnicas.jpg", alt: "Engrenagens, hélice e peças técnicas impressas em 3D", title: "Peças técnicas", desc: "Engrenagens, suportes, buchas, tampas e encaixes." },
     { src: "boneco-raposa.jpg", alt: "Boneco de raposa colorido impresso em 3D", title: "Bonecos e mascotes", desc: "Personagem próprio, mascote da empresa ou presente." },
@@ -65,7 +71,7 @@ const GALERIA = [
 ]
 
 const FAQ = [
-    { q: "Quanto custa?", a: "Depende do tamanho, do tempo de máquina e do material. Mande a foto ou o arquivo pelo WhatsApp e você recebe o orçamento com o valor e o prazo antes de qualquer produção." },
+    { q: "Quanto custa?", a: "Encomendas a partir de R$ 100. O valor final depende do tamanho, do tempo de máquina e do material. Mande a foto ou o arquivo pelo WhatsApp e você recebe o orçamento com o valor e o prazo antes de qualquer produção." },
     { q: "Preciso ter o arquivo 3D?", a: "Não. Uma foto da peça com as medidas principais (de preferência com uma régua ou paquímetro na foto) já serve para avaliar. Se a peça precisar ser desenhada, a gente faz a modelagem e ela entra no orçamento." },
     { q: "Vocês vendem filamento ou impressora?", a: "Não. Não vendemos impressora 3D, filamento, resina, peças de impressora nem consumíveis. Fazemos apenas impressões 3D personalizadas sob encomenda." },
     { q: "Qual o tamanho máximo?", a: "256 x 256 x 256 mm por peça. Peça maior só é feita dividida em partes e montada, quando o desenho permite." },
@@ -113,6 +119,9 @@ export default function Impressao3DLP() {
                             <Phone className="size-5" aria-hidden="true" />
                             Pedir orçamento no WhatsApp
                         </CtaLink>
+                        <p className="text-industrial-600 text-sm font-bold mt-4">
+                            Encomendas a partir de R$ 100. Você aprova o valor antes de produzir.
+                        </p>
                     </div>
                     <figure className="relative">
                         <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border-4 border-white ring-1 ring-industrial-200">
@@ -130,6 +139,38 @@ export default function Impressao3DLP() {
                             <span className="text-[11px] font-black uppercase tracking-widest">Camada por camada, a partir do seu arquivo</span>
                         </figcaption>
                     </figure>
+                </div>
+            </section>
+
+            {/* Encomendas reais */}
+            <section className="py-20 bg-industrial-950" aria-labelledby="encomendas-3d">
+                <div className="container mx-auto px-4 max-w-4xl">
+                    <Titulo id="encomendas-3d" escuro sub="Peças que clientes pediram e saíram da nossa impressora.">
+                        Encomendas que já fizemos
+                    </Titulo>
+                    <div className="grid sm:grid-cols-2 gap-6">
+                        {ENCOMENDAS.map((e) => (
+                            <figure key={e.src} className="bg-white rounded-2xl overflow-hidden">
+                                <div className="relative aspect-square">
+                                    <Image src={`${IMG}/${e.src}`} alt={e.alt} fill sizes="(min-width: 1024px) 440px, (min-width: 640px) 50vw, 100vw" className="object-cover" />
+                                </div>
+                                <figcaption className="p-6">
+                                    <h3 className="font-black text-industrial-950 uppercase mb-2 text-sm">{e.title}</h3>
+                                    <p className="text-industrial-600 text-sm leading-relaxed">{e.desc}</p>
+                                </figcaption>
+                            </figure>
+                        ))}
+                    </div>
+                    <p className="text-center text-xs text-industrial-300 mt-6">
+                        Fotos reais. Trocamos o nome e a logo para preservar os clientes.
+                    </p>
+                    <div className="text-center mt-10">
+                        <CtaLink source="lp_impressao_3d_encomendas" label="Encomendas" className={CTA_AMARELO}>
+                            <Phone className="size-5" aria-hidden="true" />
+                            Quero uma peça assim
+                        </CtaLink>
+                        <p className="text-white text-sm font-bold mt-4">A partir de R$ 100. Mande a foto e receba o valor e o prazo.</p>
+                    </div>
                 </div>
             </section>
 
@@ -179,7 +220,7 @@ export default function Impressao3DLP() {
                             </figure>
                         ))}
                     </div>
-                    <p className="text-center text-[11px] text-industrial-400 mt-6">Fotos ilustrativas, exceto a peça marcada como feita na B&amp;B 3D.</p>
+                    <p className="text-center text-[11px] text-industrial-400 mt-6">Fotos ilustrativas. As peças feitas por nós estão marcadas ou na seção de encomendas.</p>
                 </div>
             </section>
 
@@ -270,6 +311,31 @@ export default function Impressao3DLP() {
                                 ))}
                             </ol>
                             <p className="text-industrial-500 text-sm leading-relaxed">A modelagem entra no mesmo orçamento da impressão.</p>
+                        </div>
+                    </div>
+                    <div className="grid lg:grid-cols-5 gap-10 items-center mt-16">
+                        <figure className="relative lg:col-span-3 lg:order-2">
+                            <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-xl ring-1 ring-industrial-200">
+                                <Image
+                                    src={`${IMG}/modelagem-barco.jpg`}
+                                    alt="Modelo 3D de um barco com casco creme, teto vermelho e corrimãos, sobre base com o nome"
+                                    fill
+                                    sizes="(min-width: 1024px) 680px, 100vw"
+                                    className="object-cover"
+                                />
+                            </div>
+                            <span className="absolute top-4 left-4 bg-accent-premium text-black text-[10px] font-black uppercase tracking-widest px-3 py-1.5 rounded-md">
+                                Modelado na B&amp;B 3D
+                            </span>
+                        </figure>
+                        <div className="lg:col-span-2">
+                            <h3 className="font-black text-industrial-950 uppercase mb-3">Barco em miniatura, 35 cm</h3>
+                            <p className="text-industrial-600 font-medium leading-relaxed mb-4">
+                                Projeto feito a partir de uma única foto: casco, cabine, corrimãos e o nome no casco e na base.
+                            </p>
+                            <p className="text-industrial-500 text-sm leading-relaxed">
+                                Maior que a mesa da impressora, foi dividido em peças para imprimir e montar. Imagem do modelo 3D, antes da impressão.
+                            </p>
                         </div>
                     </div>
                 </div>
